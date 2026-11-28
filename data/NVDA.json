@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-11-28T15:37:23.707747+00:00",
+ "updated_at": "2026-11-28T22:29:45.658558+00:00",
  "daily_done": "2026-11-28",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-11-28T15:37:23.704266+00:00"
+  "checked": "2026-11-28T22:29:45.655840+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -13034,8 +13034,14 @@
     "published": "2026-11-28T02:15:24+00:00",
     "provider": "yahoo",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4f8b29218fd1": {
     "id": "4f8b29218fd1",
@@ -13066,8 +13072,14 @@
     "published": "2026-11-28T01:11:20+00:00",
     "provider": "yahoo",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a2892dd30ae3": {
     "id": "a2892dd30ae3",
@@ -13098,8 +13110,14 @@
     "published": "2026-11-28T00:58:50+00:00",
     "provider": "yahoo",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "455582e53f25": {
     "id": "455582e53f25",
@@ -13130,8 +13148,14 @@
     "published": "2026-11-28T00:29:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "cb649b0ac15f": {
     "id": "cb649b0ac15f",
@@ -13143,8 +13167,14 @@
     "published": "2026-11-27T23:23:55+00:00",
     "provider": "yahoo",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "bd61fd412baf": {
     "id": "bd61fd412baf",
@@ -13156,8 +13186,14 @@
     "published": "2026-11-27T21:18:40+00:00",
     "provider": "yahoo",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "b6b650b9b0f5": {
     "id": "b6b650b9b0f5",
@@ -13169,8 +13205,14 @@
     "published": "2026-11-23T21:28:00+00:00",
     "provider": "google",
     "first_seen": "2026-11-28T04:45:48.443293+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "b5eedbc6e77a": {
     "id": "b5eedbc6e77a",
@@ -13202,7 +13244,7 @@
     "provider": "yahoo",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "b6bce62fe68a": {
     "id": "b6bce62fe68a",
@@ -13272,7 +13314,7 @@
     "provider": "yahoo",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1e22bfb6539e": {
     "id": "1e22bfb6539e",
@@ -13304,7 +13346,7 @@
     "provider": "yahoo",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "36afe4492786": {
     "id": "36afe4492786",
@@ -13317,7 +13359,7 @@
     "provider": "yahoo",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8398394ff4da": {
     "id": "8398394ff4da",
@@ -13330,7 +13372,7 @@
     "provider": "yahoo",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "facc1e7b16d3": {
     "id": "facc1e7b16d3",
@@ -13381,7 +13423,7 @@
     "provider": "yahoo",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3c84e2c8fbba": {
     "id": "3c84e2c8fbba",
@@ -13489,7 +13531,7 @@
     "provider": "google",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "79f0e6d3f811": {
     "id": "79f0e6d3f811",
@@ -13502,7 +13544,7 @@
     "provider": "google",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "eace5c7d82ca": {
     "id": "eace5c7d82ca",
@@ -13515,7 +13557,7 @@
     "provider": "google",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "ea024cd0cb11": {
     "id": "ea024cd0cb11",
@@ -13528,7 +13570,7 @@
     "provider": "google",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "417bc7a74a1c": {
     "id": "417bc7a74a1c",
@@ -13540,6 +13582,313 @@
     "published": "2026-11-23T08:00:00+00:00",
     "provider": "google",
     "first_seen": "2026-11-28T15:37:23.707747+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "bdd731f70974": {
+    "id": "bdd731f70974",
+    "headline": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
+    "summary": "The hot IPO stock is already dropping.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/prediction-this-will-be-anthropic-stock-s-price-in-1-year/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "de6d41393ef9": {
+    "id": "de6d41393ef9",
+    "headline": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
+    "summary": "This ETF's shareholders are about to own the Claude maker, whether they buy it on purpose or not.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/anthropic-is-headed-for-the-nasdaq-100-here-s-what-that-means-for-qqq-investors/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:41:51+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "5c854ef53eef": {
+    "id": "5c854ef53eef",
+    "headline": "Nvidia's $950 billion comeback hides a 2028 retirement test",
+    "summary": "Millions of retirement savers benefited from Nvidia’s rebound, but the next big test is still ahead.",
+    "source": "Yahoo Finance",
+    "url": "https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:33:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "1e9927700c4b": {
+    "id": "1e9927700c4b",
+    "headline": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
+    "summary": "Huang's reinstatement is great news for the chipmaker, but issues remain.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/jensen-huang-s-return-as-ceo-doesn-t-fix-all-of-nvidia-s-problems-but-it-gives-it-a-fighting-chance/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:31:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "7a7ad761e8e0": {
+    "id": "7a7ad761e8e0",
+    "headline": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding",
+    "summary": "It’s better to beat low expectations than fall short of high ones.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "914de6634323": {
+    "id": "914de6634323",
+    "headline": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
+    "summary": "The sell-off has dragged down two leaders with years of growth still ahead.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/2-stocks-to-buy-in-the-ai-chip-stock-sell-off-and-hold-for-5-years/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "d1e69b9c2e54": {
+    "id": "d1e69b9c2e54",
+    "headline": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+    "summary": "Instead of Walmart or Costco, the reemergence of Target likely offers higher return potential.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T18:05:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "9b1c665b2ed7": {
+    "id": "9b1c665b2ed7",
+    "headline": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?",
+    "summary": "It depends on whether you think the company’s massive spending is worth it.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/coreweave-is-down-40-this-year-is-this-a-once-in-a-lifetime-buying-opportunity/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c5ec86f8512a": {
+    "id": "c5ec86f8512a",
+    "headline": "4 ETFs I'm Holding for the Next 20 Years -- Even If the Market Crashes",
+    "summary": "Ignore the short-term noise and build your portfolio for the long term.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/4-etfs-holding-for-next-20-years-even-if-market-crashes/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:35:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "714e2284ae7a": {
+    "id": "714e2284ae7a",
+    "headline": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
+    "summary": "Jensen Huang’s return turned November 23 into a relief rally for the AI trade. The chipmaker he co-founded announced his reinstatement as chief executive, president, and director, reversing its leadership upheaval. Its shares finished 31.48% higher, while the S&P 500 gained 4.7%. The rebound spread…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:33:47+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "a0de3f061fd2": {
+    "id": "a0de3f061fd2",
+    "headline": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+    "summary": "Jensen Huang’s return turned November 23 into a relief rally for the AI trade. The chipmaker he co-founded announced his reinstatement as chief executive, president, and director, reversing its leadership upheaval. Its shares finished 31.48% higher, while the S&P 500 gained 4.7%. The rebound spread…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:29:43+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ecd7b94448d4": {
+    "id": "ecd7b94448d4",
+    "headline": "Spelling Out Intrinsic Value Using the Alphabet",
+    "summary": "The team tackles the complicated and nuanced topic of intrinsic value, the “logical” valuation equalizer championed by famed investor Warren Buffett.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/spelling-out-intrinsic-value-using-the-alphabet/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "6813bc607041": {
+    "id": "6813bc607041",
+    "headline": "Meta Soars 12% in a Week as Talks With Amazon Could Reopen Its Store to Muse. Time to Buy?",
+    "summary": "Key TakeawaysThe stock rose 12% in the past week as Amazon reportedly held talks to let the company’s Muse agent back into its store. A deal would show that Muse has grown too big for Amazon to keep out.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/meta-soars-12-in-a-week-as-talks-with-amazon-could-reopen-its-store-to-muse-time-to-buy?ref=yahoofinance&tlnk=yf-261128-mx523wcq&.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:06:05+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "e76882932669": {
+    "id": "e76882932669",
+    "headline": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
+    "summary": "Amazon's $220 billion AI spending plan looks less risky when you see the cloud business and the $578 billion backlog behind it.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/tech-stock-sell-off-down-13-is-amazon-a-buy-now/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T17:05:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "afb353a3990c": {
+    "id": "afb353a3990c",
+    "headline": "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing",
+    "summary": "Jensen Huang's testimony is about export controls, not just one executive. Here is what an owner of the stock can listen for.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/what-nvidia-investors-should-watch-during-jensen-huang-s-senate-hearing/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T16:55:06+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "86129714085c": {
+    "id": "86129714085c",
+    "headline": "Alphabet Stock Is Near a 52-Week Low. Here's Why I'd Buy the Dip.",
+    "summary": "Wall Street is fixated on Alphabet's capex spending, but it may be overlooking what that money is building.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/alphabet-stock-near-52-week-low-why-i-d-buy-the-dip/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T16:55:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "8d273bc9144a": {
+    "id": "8d273bc9144a",
+    "headline": "A Recession Could Be Coming in 2027. Here's Why I'm Not Worried.",
+    "summary": "A common-sense plan can help you prepare for the next recession.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/11/28/a-recession-could-be-coming-in-2027-heres-why-im-not-worried/?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T16:35:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "da434eaa6a98": {
+    "id": "da434eaa6a98",
+    "headline": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
+    "summary": "More bad news for the embattled neoclouds.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-11-28T16:31:53+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "216a6aa89561": {
+    "id": "216a6aa89561",
+    "headline": "Analysts comment on market impact of Huang's return as Nvidia CEO",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2ItQmQwVDh3N0RBcExzLXhjZTd2NkpzcXRYZS1pUVJLRzU4dXpNTW9mYkZReWpPTUxLR3VWZ1h5QjJSWUtaZlJjLXkteGxvQzdpTW1uNE5wbi1PekdNb3V3cFIxb3ViMDZxSlRTb05mcUZCV29PbWwtaWstR1BIZzBsX3hHYWhoc2VHSTd2Z3lJYnlueThLY3lFVmtVeEpfUEE?oc=5",
+    "image": null,
+    "published": "2026-11-24T02:33:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-11-28T22:29:45.658558+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -13555,12 +13904,111 @@
   "by_provider": {},
   "market": [
    {
+    "id": "b18fa9645d09",
+    "headline": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+    "summary": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+    "published": "2026-11-28T20:31:27+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "a7f3f74695f3",
+    "headline": "Iran urges Iraq to reject US interference in cross-border trade - Reuters",
+    "summary": "Iran urges Iraq to reject US interference in cross-border trade Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1NMHRUbmFQa3FDWHFrSEZ0X3N6cldaeS1XU0lJaHV4c2prYnZqaTJicnpxZkNHbHdXWXFjUG9GTkRFYjdjTG9ENTNuX253QUZRSXNFN3l0SjZUZlhLTm8xSmJIVWhSM1h0anhNcERKbllCalhvWkZYREpZQ0VrbjZybkpDTkpkSWtEQ3B2V0RHMDA3TjB6MmQtMnc1OFVhV1cyMHdpVzhwN3Blc2RYSg?oc=5",
+    "published": "2026-11-28T19:33:26+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "d37f050c7700",
+    "headline": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
+    "summary": "Eight countries urge Palestinian Authority to hold elections by early 2027 Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
+    "published": "2026-11-28T19:30:30+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "5d7b57373af2",
+    "headline": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot - Reuters",
+    "summary": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+    "published": "2026-11-28T18:54:39+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "06c4c224b7a8",
+    "headline": "Turnout down sharply at largely peaceful marches across France - Reuters",
+    "summary": "Turnout down sharply at largely peaceful marches across France Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
+    "published": "2026-11-28T18:50:53+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "c1a1125494be",
+    "headline": "Indian police disperse protest outside Meta offices with water cannon - Reuters",
+    "summary": "Indian police disperse protest outside Meta offices with water cannon Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+    "published": "2026-11-28T18:49:20+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "52900eb0d80a",
+    "headline": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
+    "summary": "Greece retrieves two dead migrants, rescues 41 near Crete Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWdvQy0tbTFzc1NpOThzZHp6T1lkRE9QM0J6QjRHMEx4MkY2cTBJMHowNG9NQlpURE1uRlp3dEo1QVpHLUxWdHhrQkNmTUEwSnI4dEl0YktpOG8zNEJ2OWZScFlNeUNTNlUtTTRTdFRjSkdCYVZhVGNORkZzS21XSHZYUHEwNWc1aXNZY2ZFb2c5QVNwdlhNS2ZNREtJYU0?oc=5",
+    "published": "2026-11-28T17:16:28+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "47bd0667f214",
+    "headline": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh - Reuters",
+    "summary": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+    "published": "2026-11-28T17:03:43+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "b1d10806593d",
+    "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic - Reuters",
+    "summary": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+    "published": "2026-11-28T17:02:37+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "18a158331ceb",
+    "headline": "Student-led protest against government turns violent in Albania - Reuters",
+    "summary": "Student-led protest against government turns violent in Albania Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+    "published": "2026-11-28T16:48:01+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "d73d548666b5",
     "headline": "Armed individuals exit ship off Yemen with crew safe, says UK agency - Reuters",
     "summary": "Armed individuals exit ship off Yemen with crew safe, says UK agency Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5",
     "published": "2026-11-28T14:35:47+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "4f97d7936d02",
+    "headline": "Afghanistan school blast kills 7 students, injures up to 99 - Reuters",
+    "summary": "Afghanistan school blast kills 7 students, injures up to 99 Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
+    "published": "2026-11-28T14:25:38+00:00",
     "provider": "finnhub"
    },
    {
@@ -13573,21 +14021,30 @@
     "provider": "finnhub"
    },
    {
-    "id": "b1d10806593d",
-    "headline": "MSF charity condemns Israeli strike that killed two staff outside Gaza clinic - Reuters",
-    "summary": "MSF charity condemns Israeli strike that killed two staff outside Gaza clinic Reuters",
+    "id": "be64989ac230",
+    "headline": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti - Reuters",
+    "summary": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-    "published": "2026-11-28T12:29:10+00:00",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVG5tNU9PTks4UTdSZzZyYmZxX1lvSE03STBBZ0NkRWJhSUdTY3lXUWJFdFdjZnFXc3BuOGw0cVUycXA4b29tbjFPel9FVDFjOE55bTJjXzZzdmk1OGd6VWxMaS1VY1RnZlo1cFNNS1FVTDVrb1k0cVNGa2dtZW5KdEtpWkJTWFQxemhHa0tsc3NXelhrcDJXN2dGdE5NZG5KSWhfNUdRTWswSE9nZi13TnZmc3IyWlBnWXBrOQ?oc=5",
+    "published": "2026-11-28T11:05:43+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "4f97d7936d02",
-    "headline": "Explosion reported at school in Afghanistan, official says - Reuters",
-    "summary": "Explosion reported at school in Afghanistan, official says Reuters",
+    "id": "475ef481df87",
+    "headline": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
+    "summary": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
-    "published": "2026-11-28T08:05:25+00:00",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
+    "published": "2026-11-28T09:38:10+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "83eb63890615",
+    "headline": "Weather, supply uncertainties may accelerate India inflation, report says - Reuters",
+    "summary": "Weather, supply uncertainties may accelerate India inflation, report says Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQnFCVFNaUTFCYVRvQ2t2Wi1oeG1zUWdkQnpqT1R1MG1sQy10cHZ6SmpycF9tSG05dV9fV2EtbUJrR1lhUEtYVWt1N0lzWnFSdlYwdVRpTFNPXzJVQjhHc2c4S1ZnN004UE9ydk05VjFxUDZVT2h0UWxEdXZtamxqSlkwS0hJdTFkTHRaaFhJYXBoMmZldHBuUmNaYjJSQkhiYTZPVlZqWVE5VWdDdFVoX1RhRjBRYnpLa2l3?oc=5",
+    "published": "2026-11-28T09:05:43+00:00",
     "provider": "finnhub"
    },
    {
@@ -13609,129 +14066,21 @@
     "provider": "finnhub"
    },
    {
+    "id": "fe8029023a37",
+    "headline": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria - Reuters",
+    "summary": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVVo0MmV3VWE5bkFxdlExTW5Qa1VRUm4tcHZnbmJKbmNwSjJiNjVuRFlwbHZqcFJYR2pHekJKdFptbDJlekZ0Z0VSRTV3bm5ydUNNNmdLMU5sZkFMLU95SVpnNW9MaXNPNllyZFJleUFWcHEteFZGczZzNHdBY1o3bERlTVp6a3lvd0E1RjFZNXNmRVFpdVVkNVR3MVpJa1dsVW0zcGVTM1I5UmRBVU5icmdB?oc=5",
+    "published": "2026-11-28T05:09:00+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "e7d5b2114361",
     "headline": "Son of Hamas chief survives Israeli strike, Hamas says - Reuters",
     "summary": "Son of Hamas chief survives Israeli strike, Hamas says Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQXhxUTlzbVROVWJBME9JOGtIQnZUczNMMXdBTUV0QlByWWRCWThyeXlfcDA0T2MyaHlVbFlFSW0wbkpjbGd1WXVjQkZQaDNuZFM1VFkxaU9fN2lXUGtwa0xmQ0xHZHVaYko0M3FfVmdmd0l1LUpJOVhrNF9vTzk2OUJ0bVB4MU9JNnFCWFdESncyd0NBbHJodGpyUlRLNXRRRjhDYXJTRQ?oc=5",
     "published": "2026-11-27T23:26:36+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d908ac8278a7",
-    "headline": "US disables ship trying to leave Iran, as Tehran vows to confront blockade - Reuters",
-    "summary": "US disables ship trying to leave Iran, as Tehran vows to confront blockade Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzhtZElCdnJJN0hCYkdsQ1lTWHc5UDRtNGE4cF9sWE14dlpacmk2blU5cXJMTHp0MGNaMElaQzdSem91dXNpNVRtd1k4ekZza09jVEpubTh3cjlpbE9CNWdMSU1seV9vNDFEeGQ1aDZBY1J1R0JoNVdlcjJaQnlWcU5Ib3ZISHVmNHA4eklQclI2WDIzR0VtNVp0NEJjaDZfcTlKNHRNbW54bGF2TExrR1NaSFJvLUxRcnc?oc=5",
-    "published": "2026-11-27T20:06:57+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "6c48b6b88eca",
-    "headline": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-    "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-    "published": "2026-11-27T18:46:20+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "24d62f8250a3",
-    "headline": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction - Reuters",
-    "summary": "Kenyan starvation cult leader guilty of manslaughter for 123 deaths in latest conviction Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM0xwNFVEWnAyNUxEdzNWcUR2X2tPbDZtLTZyTUNKMFY0VlpIaHFMV2ZuT2ZfeEJCcHpjQk9JU1dyeEpRZDZQSnJIbWRGWEZqZEJfQnZyYmNadGJneDNhUnVoUVFYOC1PZXVydXFQOFVvdFVDTjN4QjhhRU5WbTdEZzZCTkFfd2ZtdmZTVWw0YWhhYTFLU05iZUpNMFR3dk9uUXZnLTQxUUxrYW1rM1RBZDBwYk9FWFJscWF2MS1CN2xjY3FYWHc?oc=5",
-    "published": "2026-11-27T18:26:56+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "48cd1c099a68",
-    "headline": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally - Reuters",
-    "summary": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
-    "published": "2026-11-27T17:16:14+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "a96d83a7f8f4",
-    "headline": "Mexico files complaint with US over DEA tip line on alleged traffickers, official corruption - Reuters",
-    "summary": "Mexico files complaint with US over DEA tip line on alleged traffickers, official corruption Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2lSdWtGZDVPZzFmZWxiRm9aZ2ZkcDhYV2lDUHRfRjhpcVpyNk80a2JRSUdhUXBMT0MyUUFZUDFpUi1LRzVDLTBrTTZaYjhyeDh6OVNmSUhKWlZNdUhQZmZ1U2NBcWhoSE1VSFNRMTRlR2VHa1Zwbm9jcDJPdzRMMEJSSFdsaXVfOGZwRjkxOFp6d1YxdXlJZUdza3oyM21fMnQtTE1SZ01xS094NS1TY1pRRXFmMFE1b1VoN2c5cWI4dw?oc=5",
-    "published": "2026-11-27T16:48:09+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "7f0ffc6a0c7f",
-    "headline": "Fourteen found dead on migrant boat off Spain's Canary Islands - Reuters",
-    "summary": "Fourteen found dead on migrant boat off Spain's Canary Islands Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOFg3b1hQNEFySWI3WEZRY21RRGFIQndWTWhVZkdpYUlVczFmR2hiSnZaemxZTzFqYU1uSThFbEVMSkgyVFR1SXE3UEpBd09jOWNzcW9IaXl0TXZIS3k2VXlEUDBVcEJjc25UOHBEXzhJcFBCX2YtdXpqLVVMN1lmVFliYWJ0QnY0YUhOOWJGblFRaXlmbFFpMUZ0aWdvRHRWQ0E4RFd3?oc=5",
-    "published": "2026-11-27T16:08:00+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "f3a4333dccd4",
-    "headline": "'The Traitors' ended with a $246,300 prize—here's who won and what they told us about spending it",
-    "summary": "Winning prize money can come with some big financial decisions, including how much to set aside for taxes.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/11/27/the-traitors-ends-with-246300-prize-heres-how-much-goes-to-taxes.html",
-    "published": "2026-11-27T15:49:29+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "dfd720a0c351",
-    "headline": "Top 10 things to watch in the stock market on Black Friday",
-    "summary": "Stocks are on pace for a record Black Friday as Anthropic tries to regain its IPO price.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/27/top-10-things-to-watch-in-the-stock-market-on-black-friday.html",
-    "published": "2026-11-27T14:28:36+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "b729fed4aa0e",
-    "headline": "Czech lower house approves windfall tax on refineries, will hit Orlen - Reuters",
-    "summary": "Czech lower house approves windfall tax on refineries, will hit Orlen Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOUZlQzhOdlJaT2pkWWdHWm9wbFE3UVFYOURGS3Q5R2NpTEZyMmRLY3cxZHRSa3pwNHVSWXlTTkYweDZ5V1NMcDNqNHhjZkZ6MjNVbHJIREpBdkhna2hOUTZVNFZ6SDJOdmNxR1RscDhaNURwZFpvc0dqeF94eUxFeWV3TWF3R05OM1RjeFpIbXFZWmhYdF8wVTNtbC1oVEV2cjY5UA?oc=5",
-    "published": "2026-11-27T13:37:42+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "6b03341ee8e5",
-    "headline": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy - Reuters",
-    "summary": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjF6SXBzRmpCeHczaU9VZnNGczNjcWtlMXNCMUFrTUxfbUViN3cxUXpPbFU0YVRTQzU0aEY5MGdLY1hnU2I1R21jd2tYNnIyLVVLeEtoSEY2WjZKNTE0QkdLWWFzcmkySGFYUWE4Vmh3OVpzLWJ3V25LX18zSUJ4TS1TcExrVFFoUUVvOS13NmF1dUZJWVo1S2hLRlZaNmMzTWh1dDFsTHpXUzlzN2lWQ01sc1VVR0hOUzlZSTJ3?oc=5",
-    "published": "2026-11-27T13:37:31+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "a123e4b0492d",
-    "headline": "India's Adani Group targets capex of nearly $24 billion in FY27, CFO Singh says - Reuters",
-    "summary": "India's Adani Group targets capex of nearly $24 billion in FY27, CFO Singh says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOHlTQnpYYzNEZjVsMG9Yb3ViN2hTZEFtNmh0M1cwSktEaTRRdUpJY0owNkZoN1VZeUY0WUdGLUU0dXRCRnJ6NzExTHk3MEpRbUhKQ0Z1QkdocDVYUnowY0JFMFZ3VzZJLUVzSUlYUjMtaGNPelNYVVdvV2xKVFExNG10NXRJbHRKaWpBUVNGRm1fekVseXVqXzlsRUNoZkZqU2hQTGNwQXlEZFJCMHFiSm51MzAtZnZ0c2c?oc=5",
-    "published": "2026-11-27T13:25:37+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "516952eeed98",
-    "headline": "Trump backs Iraqi leader's efforts to assert more state authority - Reuters",
-    "summary": "Trump backs Iraqi leader's efforts to assert more state authority Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdE9aRmVNN0dTb3V4aExjamVrY0F0X3hVb3g5ZWZZY1B1bVNzb2wwQkFXdi1ka3d2RFk1M1FDVGdUSXkwLTlRU3p0Q0RsRHM4cUsxcm5JOVFUN1U5bF9hYWtBVzZRYmhSVHEyaW8tZExhLVhfZmhZWHRXZzRTTXlONm9wTjRwNkxfY2MxVjZUUExpTGdqMU1jSDVxNXRNclIxa1hsRXcxTzhycGcxbW9vRDV0czJ4dw?oc=5",
-    "published": "2026-11-27T13:11:44+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "b0afa8013bf9",
-    "headline": "It’s not just you: Durable goods are getting less reliable, from sputtering cars to glitching smart TVs",
-    "summary": "A wide swath of consumer products are becoming less reliable and durable, even as their prices rise, research shows.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/11/27/durable-goods-reliability-cars-appliances-tvs.html",
-    "published": "2026-11-27T13:05:02+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14079,9 +14428,9 @@
  "usage": {
   "today": {
    "date": "2026-11-28",
-   "runs": 2,
+   "runs": 3,
    "ai_tokens": 0,
-   "filtered_headlines": 17,
+   "filtered_headlines": 27,
    "briefs_written": 0
   }
  },
