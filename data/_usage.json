@@ -2,7 +2,7 @@
  "budget_per_day": 150000,
  "reasoning_effort": "low",
  "reasoning_effort_dropped_for": [],
- "average_last_7_days": 3359,
+ "average_last_7_days": 5024,
  "days": [
   {
    "date": "2026-11-15",
@@ -219,17 +219,17 @@
   },
   {
    "date": "2026-12-01",
-   "runs": 1,
-   "tokens": 10126,
+   "runs": 2,
+   "tokens": 21783,
    "by_job": {
-    "news": 3427,
-    "brief": 1791,
-    "outlook": 4908
+    "news": 7858,
+    "brief": 3574,
+    "outlook": 10351
    },
    "calls_by_job": {
-    "news": 2,
-    "brief": 1,
-    "outlook": 1
+    "news": 4,
+    "brief": 2,
+    "outlook": 2
    },
    "thinking_by_job": {
     "news": 0,

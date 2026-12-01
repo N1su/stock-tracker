@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-01T03:45:06.057729+00:00",
+ "updated_at": "2026-12-01T11:54:42.057097+00:00",
  "daily_done": "2026-12-01",
  "market": {
   "is_open": false,
-  "session": null,
+  "session": "pre-market",
   "holiday": null,
-  "checked": "2026-12-01T03:45:06.053724+00:00"
+  "checked": "2026-12-01T11:54:42.053628+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -12282,6 +12282,633 @@
     "importance": "medium",
     "topic": "regulation",
     "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "9b5ef13b3cc1": {
+    "id": "9b5ef13b3cc1",
+    "headline": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance",
+    "summary": "According to Semafor, President Donald Trump has not yet discussed the idea directly with Nvidia.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:41:17+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Reports indicate President Donald Trump is seriously considering a government equity stake in the company.",
+    "impact": "neutral",
+    "importance": "high",
+    "topic": "regulation",
+    "story": "us-government-stake-proposal"
+   },
+   "df4130371c51": {
+    "id": "df4130371c51",
+    "headline": "Tech Recovery Extends on Wall Street Pre-Bell; Asia, Europe Up",
+    "summary": "Wall Street futures pointed moderately higher pre-bell Tuesday as traders again embraced tech issues",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/tech-recovery-extends-wall-street-113626468.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:36:26+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "e2288b02d940": {
+    "id": "e2288b02d940",
+    "headline": "The Stock Market Is Signaling a Warning for Just the 5th Time This Century, and History Is Crystal Clear About What Happens Next for Stocks",
+    "summary": "A rare stock market valuation warning is flashing again, but history suggests patient investors have little reason to panic.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/the-stock-market-is-signaling-a-warning-for-just-the-5th-time-this-century-and-history-is-crystal-clear-about-what-happens-next-for-stocks/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:35:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "a3d2f2eefdb0": {
+    "id": "a3d2f2eefdb0",
+    "headline": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher",
+    "summary": "The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly advancing hours befor",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-113131385.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:31:31+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "664757fca0a6": {
+    "id": "664757fca0a6",
+    "headline": "Will SpaceX Stock Be Higher or Lower by the End of 2027? Here's My Honest Take.",
+    "summary": "SpaceX is growing faster than almost any company its size, and it's priced as if that will continue for years. That combination makes any prediction risky.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/will-spacex-stock-be-higher-or-lower-by-the-end-of-2027-here-s-my-honest-take/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:31:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c7f33e679e8b": {
+    "id": "c7f33e679e8b",
+    "headline": "Democrats vow to shut the trust loophole Musk, Huang, Nadella and Lisa Su use to park $20B in stock. How the trick works",
+    "summary": "Democratic Senator Ron Wyden called the trusts “yet another example of how the ultra-wealthy escape paying a fair share.”",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/articles/democrats-vow-shut-trust-loophole-113000079.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:30:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "288a90504c27": {
+    "id": "288a90504c27",
+    "headline": "Nvidia Stock: Is It a No-Brainer Buy at $150?",
+    "summary": "The top tech stock is trading at an incredibly low valuation with respect to earnings.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/nvidia-stock-is-it-a-no-brainer-buy-at-150/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "889c53062b21": {
+    "id": "889c53062b21",
+    "headline": "History Says Every Bull Market Ends Eventually. Here's the Portfolio I'm Building to Prepare.",
+    "summary": "Now is a good time to review your portfolio before it's too late.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/history-says-every-bull-market-ends-eventually-here-portfolio-building-to-prepare/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "f6d84186c6c2": {
+    "id": "f6d84186c6c2",
+    "headline": "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
+    "summary": "CrowdStrike is evaluating Nvidia's Groq 3 LPX to accelerate its SafeMind models, which identify threats targeting AI systems such as prompt injection attacks.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-expands-nvidia-partnership-to-bring-high-performance-ai-inference-to-falcon-guardian/cNP6JanR9oQ?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:19:59+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "CrowdStrike broadened its alliance with the company to power artificial intelligence cybersecurity tools.",
+    "impact": "positive",
+    "importance": "low",
+    "topic": "demand",
+    "story": "crowdstrike-partnership-expansion"
+   },
+   "0cff1494a73c": {
+    "id": "0cff1494a73c",
+    "headline": "Prediction: Target Will Raise Its Dividend Again in 2027. Here’s What $10,000 Could Pay.",
+    "summary": "The big-box retailer is all but locked in to deliver its 56th consecutive annual dividend increase in 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/prediction-target-will-raise-its-dividend-again-in-2027-here-s-what-usd10-000-could-pay/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:10:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "8ff122b0c923": {
+    "id": "8ff122b0c923",
+    "headline": "Trump serious about U.S. taking potential stake in Nvidia - Semafor",
+    "summary": "Investing.com - U.S. President Donald Trump’s recent comments about potentially taking a stake in chip giant Nvidia should be taken seriously, Semafor reported on Tuesday.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/trump-serious-u-taking-potential-110648957.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:06:48+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "News outlets report that the Trump administration may genuinely pursue an ownership interest in the business.",
+    "impact": "neutral",
+    "importance": "high",
+    "topic": "regulation",
+    "story": "us-government-stake-proposal"
+   },
+   "5379b41fe09c": {
+    "id": "5379b41fe09c",
+    "headline": "Rich In Nvidia? The Tax Is The Cheap Part",
+    "summary": "Nvidia chief executive Jensen Huang faces Congress twice this week. He is scheduled to sit for a closed-door interview with House committees on Tuesday, Dec 1, and to testify at a public Senate Banking Committee hearing on Thursday, Dec 3. The Senate hearing centres on whether advanced Nvidia AI ch…",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/nvda/articles/629980/rich-in-nvidia-the-tax-is-the-cheap-part/2026-12-01?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:04:58+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Chief Executive Jensen Huang heads to Washington for private House interviews and public Senate testimony.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "87bbd5614c89": {
+    "id": "87bbd5614c89",
+    "headline": "Nvidia Stock At $153: Can Congress Sink It?",
+    "summary": "Nvidia CEO Jensen Huang goes before two House committees behind closed doors today, Tuesday, Dec 1. Nvidia stock closed at $152.55 on Monday, Nov 30. It is down 28.6% in a month. Can Congress sink it? Not on its own, going by past CEO hearings.",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/nvda/articles/629384/nvidia-stock-at-153-can-congress-sink-it/2026-12-01?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:02:53+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "The chief executive begins private discussions with congressional committees as the share price experiences recent declines.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "3022d800b88b": {
+    "id": "3022d800b88b",
+    "headline": "Prediction: $1,000 Invested in Archer Aviation Near $3 Will Be Worth This Much in 10 Years",
+    "summary": "Archer's long-term valuation depends on FAA certification, manufacturing at scale, commercialization, and ultimately the development and certification of autonomous eVTOL.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/prediction-1000-invested-in-archer-aviation-near-3-will-be-worth-this-much-in-10-years/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:02:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "d0cad4824778": {
+    "id": "d0cad4824778",
+    "headline": "Why Did Alphabet Stock Jump 7% On Monday?",
+    "summary": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/googl/articles/629956/why-did-alphabet-stock-jump-7-on-monday/2026-12-01?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:00:46+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "2d6cac5b56ac": {
+    "id": "2d6cac5b56ac",
+    "headline": "Why Did Bloom Energy Stock Jump 18% On Monday?",
+    "summary": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/be/articles/629958/why-did-bloom-energy-stock-jump-18-on-monday/2026-12-01?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:00:46+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "cf4068a4a512": {
+    "id": "cf4068a4a512",
+    "headline": "Why Did Palo Alto Stock Jump 10% On Monday?",
+    "summary": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/panw/articles/629957/why-did-palo-alto-stock-jump-10-on-monday/2026-12-01?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:00:46+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "14197818f955": {
+    "id": "14197818f955",
+    "headline": "Wall Street is wrestling with the ghosts of two Decembers past: Chart of the Day",
+    "summary": "History says December is usually good for stocks after a bad November, with two notable exceptions.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/wall-street-is-wrestling-with-the-ghosts-of-two-decembers-past-chart-of-the-day-110000720.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T11:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "cd9c4d7d29b9": {
+    "id": "cd9c4d7d29b9",
+    "headline": "History Has Vindicated Warren Buffett's Investment Approach. These Buffett Stocks Should Hold Investors in Good Stead Even if the Market Keeps Falling.",
+    "summary": "As AI stocks struggle, consumer names like these stock picks, influenced by Buffett's investment approach, look increasingly attractive.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/01/history-has-vindicated-warren-buffett-s-investment-approach-these-buffett-stocks-should-hold-investors-in-good-stead-even-if-the-market-keeps-falling/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-01T10:51:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "dad444743953": {
+    "id": "dad444743953",
+    "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5",
+    "image": null,
+    "published": "2026-12-01T10:00:01+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "The chipmaker created a specialized graphics processor setup intended for orbit alongside SpaceX next year.",
+    "impact": "positive",
+    "importance": "medium",
+    "topic": "product",
+    "story": "space-gpu-spacex-launch"
+   },
+   "745aa869e92c": {
+    "id": "745aa869e92c",
+    "headline": "Nvidia CEO Jensen Huang’s week on Capitol Hill kicks off with closed-door hearing",
+    "summary": "",
+    "source": "NPR",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUG1ib0VRd1RCbm9HdE9hVTdXT3RqcmpNWm5RYlRSRE9KY01YQWVTVUZ6RFlNb1NkSGNETm5HWTAyYkt0TlVvM3hvUnREYVlLUkxHcE1zb3NJSm1ranBpV0FCWmFuUTFZc3puZzFIc0xlYU5WMDcyeUVNQmxQZGpOdGpPeGE5M250Wnc?oc=5",
+    "image": null,
+    "published": "2026-12-01T10:00:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Jensen Huang started a series of meetings on Capitol Hill with an initial closed session.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "b6937f7e754d": {
+    "id": "b6937f7e754d",
+    "headline": "Nvidia's extraordinary rise from start-up to multi-trillion-dollar company",
+    "summary": "",
+    "source": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkeHJSbkZBTW93MXhSOFNMV2RqQUNWS3Y2SlBaTUNJM0F3LWdlZ1EtazV3ZHBqSmRPOVhNTlVqbG9acjlSS2NzWlBhZXMyeHJpWWFoN0s1MkZ4Rk0?oc=5",
+    "image": null,
+    "published": "2026-12-01T09:19:50+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "3fa12e2addfa": {
+    "id": "3fa12e2addfa",
+    "headline": "Prediction: This Is Where Nvidia Stock Will Go From Here",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcUFtbVNtNUVubkExTTlFTloyYV84SUJzVkFoOF9xYV9YUUVZbGZ0YWNkZ1hIQjRVaWYza3lqRndKalN5c1dwNVIzS2FJbVhoMDBmLXhrY0NsdGN1dU4ySXA5RXlNQWdoOGVSTEV2NzVtUlZtVzVXZmxMY2cyZGV2M3lnUzNIdjhNMHpUbFVUWGZmUFVMZUJyZ2lB?oc=5",
+    "image": null,
+    "published": "2026-12-01T09:15:02+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "5b0506be886a": {
+    "id": "5b0506be886a",
+    "headline": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+    "image": null,
+    "published": "2026-12-01T08:30:21+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Records show thirteen billion dollars in transactions connected to an Alibaba unit and a vendor tied to Inspur.",
+    "impact": "negative",
+    "importance": "high",
+    "topic": "regulation",
+    "story": "chinese-entity-dealings-investigation"
+   },
+   "b5fe0e579d4e": {
+    "id": "b5fe0e579d4e",
+    "headline": "Nvidia names new compliance chief role reporting to Jensen Huang",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5",
+    "image": null,
+    "published": "2026-12-01T02:39:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "A new head of compliance will report directly to chief executive Jensen Huang to oversee rules.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "leadership",
+    "story": "compliance-officer-appointment"
+   },
+   "8d4691604636": {
+    "id": "8d4691604636",
+    "headline": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+    "summary": "",
+    "source": "PBS",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXJFanRqaHJCbjV1T1ZnMUNUNHNvOWJaQTRVc09zd3k3MzdNRE1OSERWR0RORHd4Vm5FdWd6dU04R0JEY0RXZUIwanptYU1MYV9xdlkwa3o2Y3I3Q0VkOWUtdGVPWUNBeGRKcjJBMS11V05YTGNodlB6eFUwUUlMM2V4SW44WDBrSHcyak5ucElITnFjRzFvZXZ2Nm9tclpjbUsxc2hJcFZidw?oc=5",
+    "image": null,
+    "published": "2026-11-30T23:45:45+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Jensen Huang faces questioning on Capitol Hill alongside broader government budget debates.",
+    "impact": "negative",
+    "importance": "high",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "991ae36f0c3c": {
+    "id": "991ae36f0c3c",
+    "headline": "The Nvidia scandal brings scrutiny of Chinese access to American chip technology",
+    "summary": "",
+    "source": "AP News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlU0ZEZhbEdsdi1FSEVjV09lZEpidXhtS0plcTlwTGJpOG5nUzNjSHRxby1fREU0YmR3Tmt5eTFYUFdGQW1ZcXI3eGg5S1FhNS1FR1N1amxFbEhKTjlDYUZMNndqcEpiRE9xUTAySEpBMkF2cjBoS1VOVEZFZ0dMWjJtbEt3eHJrZlhReVNxWDdNTnpsLXdENWJ3?oc=5",
+    "image": null,
+    "published": "2026-11-30T20:55:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Recent company controversies increase political focus on how Chinese groups obtain advanced semiconductors.",
+    "impact": "negative",
+    "importance": "high",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "49218481ea97": {
+    "id": "49218481ea97",
+    "headline": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+    "summary": "",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmFyT1hxUTBQeGVmclh0eklrOEg5TmdNX3JZU0ttS3M4c1NRTml5SGYwM1NHcU9YbkxPWXZWclRfTzJkQ3RGV3FqLTFYVHRTWlpwRjVudkE1cDYzd0RpRk5mcldBUU5jMTdRaGNVbnhRTGJhRXVlQ0xzRHBGTk5VdUZ1bjFPQms?oc=5",
+    "image": null,
+    "published": "2026-11-30T15:42:47+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "The company added a compliance officer and monitoring programs to prevent illicit processor sales.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "export-controls-strengthened"
+   },
+   "7dab2f6c7084": {
+    "id": "7dab2f6c7084",
+    "headline": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History",
+    "summary": "",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
+    "image": null,
+    "published": "2026-11-30T14:12:23+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "cc83809f7469": {
+    "id": "cc83809f7469",
+    "headline": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+    "image": null,
+    "published": "2026-11-30T14:06:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Having the new compliance leader report to Jensen Huang rather than the board is drawing criticism over internal oversight.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "leadership",
+    "story": "compliance-officer-appointment"
+   },
+   "ab844c13a039": {
+    "id": "ab844c13a039",
+    "headline": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ydHdQWUpYRU16SjgyRXBibzZ6UFN4RThEMUV3VkRJV0NCNmk1Nm1wTFlvTnpsLS1VVHdmczlIQjZRN0RKZnlBdm5oSmFUY0lCaWV5dTY2bDBiRHcyV0lfMjk3ZS1TQW1oM3F0TTJFRdIBdEFVX3lxTE1hb0dnX1V6U3RzcVduQUhNcHBONFFMMVVaaThOcEc5dy1EOVMwUXBVM1lSMWljNm12aTJXT0FvMWdkaUdyTEZyZGY0dHJ0R3kxQllKQ2RaMl9MYmxIY2pHcTh6TWVDRkhCSkVqUVUtbVFOam81?oc=5",
+    "image": null,
+    "published": "2026-11-26T15:34:08+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Buyers must agree not to lease processors to Chinese clients in order to secure purchases.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "export-controls-strengthened"
+   },
+   "dc2b4f60219f": {
+    "id": "dc2b4f60219f",
+    "headline": "The Other Nvidia Romance With an Executive at a Company Linked to China",
+    "summary": "",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JKcnNFYk5jM09EUEZXNjdqZ1N6V05CbnNQR1gzd09nUlhzRVpTSlM4ZjM4SG1uVXExci1OWWdCY05oNkpTOVFjbzk5amIyeHNzdHNpejM1THVZNFdYVWw5dGx3MFF6YndNbGVnN0dTbHNuVDdSSlQwVWl4MDRadXVxbkJyV0FnVEhjNDlVN21JRDVKRkpGeQ?oc=5",
+    "image": null,
+    "published": "2026-11-26T02:00:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Personal connections between staff and China linked firms are adding to scrutiny over overseas technology flows.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "chinese-entity-dealings-investigation"
+   },
+   "554b4cb0db78": {
+    "id": "554b4cb0db78",
+    "headline": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
+    "summary": "",
+    "source": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSFRIdWRHVmVac0xGXzEzVnFTZTZzc29qYngwSEtMVENRSlJrOWpuQU43eHJmRTAzWVU5LXZkNktHQmVSQnVzZEFtSDgxOG9YUDVLMWxLdjBzMmRlMVZDZm8zT2pNY1FteHJkT1FLVWYzQlFiQXBKaURmdnktNElHSVdEOFc5X3V5VG1pS2NXYW9GNGJOR3JROU5hLXRUS21DdzUzT0ZIbmhmMndlRFRLdm41eEJLYjUzNHQ4RHhhay1qTEhQRk1IZ3dJNGpBVkNNa1hz?oc=5",
+    "image": null,
+    "published": "2026-11-25T14:19:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "A review of events details how recent corporate troubles led to the departure and return of Jensen Huang.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "leadership",
+    "story": "jensen-huang-reappointment-criticism"
    }
   },
   "story_titles": {
@@ -12293,65 +12920,49 @@
    "ai-inference-market-transition": "AI Market Shifts Toward Inference Chips",
    "ai-chip-rental-prices-decline": "AI Chip Rental Prices Drop Steeply",
    "trump-praises-blackwell-chips": "Trump Praises Nvidia Blackwell Processors",
-   "trump-family-ties-criticism": "Trump Family Ties Draw Public Scrutiny"
+   "trump-family-ties-criticism": "Trump Family Ties Draw Public Scrutiny",
+   "us-government-stake-proposal": "Trump Considers US Stake in Nvidia",
+   "crowdstrike-partnership-expansion": "CrowdStrike Expands AI Cybersecurity Collaboration",
+   "space-gpu-spacex-launch": "Nvidia Designs Space GPUs With SpaceX",
+   "chinese-entity-dealings-investigation": "Records Show Big Chip Sales Tied to China",
+   "compliance-officer-appointment": "Nvidia Appoints New Compliance Officer"
   },
   "stories": [
    {
-    "key": "jensen-huang-reappointment-criticism",
-    "title": "Jensen Huang Return Faces Political Pushback",
-    "summary": "Jensen Huang has resumed leadership at Nvidia with support from the administration.",
-    "impact": "positive",
-    "importance": "high",
-    "topic": "leadership",
-    "latest": "2026-12-01T01:30:06+00:00",
-    "first_seen": "2026-11-29T22:40:33.371675+00:00",
-    "count": 9,
-    "image": null,
-    "sources": [
-     {
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/robert-reich-blasts-trump-nvidia-013006119.html?.tsrc=rss",
-      "headline": "Robert Reich Blasts Trump’s Nvidia Intervention as ‘Rotten,’ Says Jensen Huang Has Become ‘Too Big to Fail’ — but Elon Musk Celebrates",
-      "published": "2026-12-01T01:30:06+00:00"
-     },
-     {
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVVJKQzVEUVhZQkxHM28yQ1paU3Y2ZVhGT25aMFpyYmN6akhuOEVxTVpVT1hpeVk3ZkV1MWNjNlA2NjdZZ3ZMLVlGZVFVbEdqNjlmQ0FodV9mb0lLanNiSVhyX2o2WUdZaXNGSEdWWWFnUnptRG03QXM4N253RkYxXzNKVQ?oc=5",
-      "headline": "Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.",
-      "published": "2026-11-26T00:35:37+00:00"
-     },
-     {
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95MDQ2enUzdlIwVHpBQTRKRG9Gek5jcTVtdGNaclcyRVpzSVVnWUIxRl90OFZoSGpaNS1HZ0N1bGw3TFNqazVDS1JMVVNvOEpRVWgzbnFPZUNfUm8ydVl6cnlkLWJ1M2wxWkNTQk5n?oc=5",
-      "headline": "Trump owned millions in Nvidia stock as he pressed chip giant to reinstate Jensen Huang",
-      "published": "2026-11-25T11:00:00+00:00"
-     },
-     {
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdV9wVm1faXNLVEdEZTRDaVA3TWZPdjlzVGg4UTRfc2JJbDAzYnhQZ1F2QUdmNWhPYk9mTFdvTEJLdEFVbVRBMGtuNzNhNE9tdzUyanNpYS05ak5NZ2Z5NTd6UEs1d1dmcFBfTmkyUmFEOFdjckN4OUl3ZVhZNlNQM25FVDdVbExhSUFhUVgyMUZCeXlFbS1aV3BGUkpMZ28?oc=5",
-      "headline": "What's next for Nvidia and Jensen Huang after Trump's intervention",
-      "published": "2026-11-24T23:50:24+00:00"
-     }
-    ],
-    "score": 47.81
-   },
-   {
     "key": "congressional-hearings-and-political-scrutiny",
     "title": "Jensen Huang Prepares to Testify Before Congress",
-    "summary": "Chief Executive Jensen Huang is scheduled to testify before Congress on Tuesday.",
+    "summary": "Jensen Huang faces questioning on Capitol Hill alongside broader government budget debates.",
     "impact": "negative",
-    "importance": "medium",
+    "importance": "high",
     "topic": "regulation",
-    "latest": "2026-12-01T03:34:22+00:00",
+    "latest": "2026-12-01T11:04:58+00:00",
     "first_seen": "2026-11-29T22:40:33.371675+00:00",
-    "count": 13,
+    "count": 18,
     "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
     "sources": [
      {
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/m/931aa0a7-7c36-3fb3-8c5b-44795d9c2189/dow-jones-futures%3A-anthropic%2C.html?.tsrc=rss",
-      "headline": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
-      "published": "2026-12-01T03:34:22+00:00"
+      "url": "https://www.trefis.com/stock/nvda/articles/629980/rich-in-nvidia-the-tax-is-the-cheap-part/2026-12-01?.tsrc=rss",
+      "headline": "Rich In Nvidia? The Tax Is The Cheap Part",
+      "published": "2026-12-01T11:04:58+00:00"
+     },
+     {
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUG1ib0VRd1RCbm9HdE9hVTdXT3RqcmpNWm5RYlRSRE9KY01YQWVTVUZ6RFlNb1NkSGNETm5HWTAyYkt0TlVvM3hvUnREYVlLUkxHcE1zb3NJSm1ranBpV0FCWmFuUTFZc3puZzFIc0xlYU5WMDcyeUVNQmxQZGpOdGpPeGE5M250Wnc?oc=5",
+      "headline": "Nvidia CEO Jensen Huang’s week on Capitol Hill kicks off with closed-door hearing",
+      "published": "2026-12-01T10:00:00+00:00"
+     },
+     {
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXJFanRqaHJCbjV1T1ZnMUNUNHNvOWJaQTRVc09zd3k3MzdNRE1OSERWR0RORHd4Vm5FdWd6dU04R0JEY0RXZUIwanptYU1MYV9xdlkwa3o2Y3I3Q0VkOWUtdGVPWUNBeGRKcjJBMS11V05YTGNodlB6eFUwUUlMM2V4SW44WDBrSHcyak5ucElITnFjRzFvZXZ2Nm9tclpjbUsxc2hJcFZidw?oc=5",
+      "headline": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+      "published": "2026-11-30T23:45:45+00:00"
+     },
+     {
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdlU0ZEZhbEdsdi1FSEVjV09lZEpidXhtS0plcTlwTGJpOG5nUzNjSHRxby1fREU0YmR3Tmt5eTFYUFdGQW1ZcXI3eGg5S1FhNS1FR1N1amxFbEhKTjlDYUZMNndqcEpiRE9xUTAySEpBMkF2cjBoS1VOVEZFZ0dMWjJtbEt3eHJrZlhReVNxWDdNTnpsLXdENWJ3?oc=5",
+      "headline": "The Nvidia scandal brings scrutiny of Chinese access to American chip technology",
+      "published": "2026-11-30T20:55:00+00:00"
      },
      {
       "source": "Yahoo",
@@ -12372,19 +12983,58 @@
       "published": "2026-11-30T11:54:51+00:00"
      },
      {
-      "source": "PBS",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMjRFaVBwdHljdjkzZHV3Ymc1NnEtRXdEemZqS0hSeFN4czhaaGZwNklZTGduTHZUSjRoX1AwTUZCWXlNNkc4aDNvUHBacGVpSXBIUklxZ1JQbktscnhWd2FCNVRGUFR4SUhHYVVxMTR5YkNYSzEzMWtON1dmZXJ5alJLMXFtVlBBSTJ5cGt5M3pLaHg3MVlpSnFXbXVPMXhiMmVHdmcySmZyVTE0T05JMGhMbW5uWkhYM2c2MGNaWEYtMHE2RWh6ZmpXVdIB0AFBVV95cUxOUjZ3ckc3cFZCbXlTVGNxQXAxODVDR2FOUGZPUWozNGlMMlBEcDVoR1ZFTG5nUmR5NVBJcVdEOWFGRnF3WlpEUERJWlRRUHhxN2E5MlBXVGpDa2lGRnFjQldhR3BPeFliQ3F4eF9QZVBLS0h2N1Jqc0I3amcxclJ0MlN3cUFlWXlhWnZFZzAxb1ktUDRHT2czS2U5NjFYQXFHek5id0VQZE1SZWo4WTNkRUxfSno3X3B4dHRfVk14anktaVdkaWE4OGlqREJ1ZEZs?oc=5",
-      "headline": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
-      "published": "2026-11-29T21:40:21+00:00"
-     },
-     {
       "source": "NBC News",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
       "headline": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
       "published": "2026-11-29T20:56:15+00:00"
      }
     ],
-    "score": 45.98
+    "score": 65.93
+   },
+   {
+    "key": "jensen-huang-reappointment-criticism",
+    "title": "Jensen Huang Return Faces Political Pushback",
+    "summary": "Jensen Huang has resumed leadership at Nvidia with support from the administration.",
+    "impact": "positive",
+    "importance": "high",
+    "topic": "leadership",
+    "latest": "2026-12-01T01:30:06+00:00",
+    "first_seen": "2026-11-29T22:40:33.371675+00:00",
+    "count": 10,
+    "image": null,
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/robert-reich-blasts-trump-nvidia-013006119.html?.tsrc=rss",
+      "headline": "Robert Reich Blasts Trump’s Nvidia Intervention as ‘Rotten,’ Says Jensen Huang Has Become ‘Too Big to Fail’ — but Elon Musk Celebrates",
+      "published": "2026-12-01T01:30:06+00:00"
+     },
+     {
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVVJKQzVEUVhZQkxHM28yQ1paU3Y2ZVhGT25aMFpyYmN6akhuOEVxTVpVT1hpeVk3ZkV1MWNjNlA2NjdZZ3ZMLVlGZVFVbEdqNjlmQ0FodV9mb0lLanNiSVhyX2o2WUdZaXNGSEdWWWFnUnptRG03QXM4N253RkYxXzNKVQ?oc=5",
+      "headline": "Trump Rejoiced in the Market’s Nvidia Surge. It Didn’t Last Long.",
+      "published": "2026-11-26T00:35:37+00:00"
+     },
+     {
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSFRIdWRHVmVac0xGXzEzVnFTZTZzc29qYngwSEtMVENRSlJrOWpuQU43eHJmRTAzWVU5LXZkNktHQmVSQnVzZEFtSDgxOG9YUDVLMWxLdjBzMmRlMVZDZm8zT2pNY1FteHJkT1FLVWYzQlFiQXBKaURmdnktNElHSVdEOFc5X3V5VG1pS2NXYW9GNGJOR3JROU5hLXRUS21DdzUzT0ZIbmhmMndlRFRLdm41eEJLYjUzNHQ4RHhhay1qTEhQRk1IZ3dJNGpBVkNNa1hz?oc=5",
+      "headline": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback",
+      "published": "2026-11-25T14:19:00+00:00"
+     },
+     {
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95MDQ2enUzdlIwVHpBQTRKRG9Gek5jcTVtdGNaclcyRVpzSVVnWUIxRl90OFZoSGpaNS1HZ0N1bGw3TFNqazVDS1JMVVNvOEpRVWgzbnFPZUNfUm8ydVl6cnlkLWJ1M2wxWkNTQk5n?oc=5",
+      "headline": "Trump owned millions in Nvidia stock as he pressed chip giant to reinstate Jensen Huang",
+      "published": "2026-11-25T11:00:00+00:00"
+     },
+     {
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdV9wVm1faXNLVEdEZTRDaVA3TWZPdjlzVGg4UTRfc2JJbDAzYnhQZ1F2QUdmNWhPYk9mTFdvTEJLdEFVbVRBMGtuNzNhNE9tdzUyanNpYS05ak5NZ2Z5NTd6UEs1d1dmcFBfTmkyUmFEOFdjckN4OUl3ZVhZNlNQM25FVDdVbExhSUFhUVgyMUZCeXlFbS1aV3BGUkpMZ28?oc=5",
+      "headline": "What's next for Nvidia and Jensen Huang after Trump's intervention",
+      "published": "2026-11-24T23:50:24+00:00"
+     }
+    ],
+    "score": 49.13
    },
    {
     "key": "export-controls-strengthened",
@@ -12395,7 +13045,7 @@
     "topic": "regulation",
     "latest": "2026-12-01T03:08:01+00:00",
     "first_seen": "2026-11-29T22:40:33.371675+00:00",
-    "count": 6,
+    "count": 8,
     "image": null,
     "sources": [
      {
@@ -12417,13 +13067,67 @@
       "published": "2026-11-30T15:57:17+00:00"
      },
      {
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmFyT1hxUTBQeGVmclh0eklrOEg5TmdNX3JZU0ttS3M4c1NRTml5SGYwM1NHcU9YbkxPWXZWclRfTzJkQ3RGV3FqLTFYVHRTWlpwRjVudkE1cDYzd0RpRk5mcldBUU5jMTdRaGNVbnhRTGJhRXVlQ0xzRHBGTk5VdUZ1bjFPQms?oc=5",
+      "headline": "Nvidia Tightens Chip Controls With Chief Compliance Officer and Tracking Software",
+      "published": "2026-11-30T15:42:47+00:00"
+     },
+     {
       "source": "Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
       "headline": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
       "published": "2026-11-27T19:18:51+00:00"
      }
     ],
-    "score": 41.95
+    "score": 45.27
+   },
+   {
+    "key": "us-government-stake-proposal",
+    "title": "Trump Considers US Stake in Nvidia",
+    "summary": "Reports indicate President Donald Trump is seriously considering a government equity stake in the company.",
+    "impact": "neutral",
+    "importance": "high",
+    "topic": "regulation",
+    "latest": "2026-12-01T11:41:17+00:00",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "count": 2,
+    "image": null,
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi?.tsrc=rss",
+      "headline": "Trump Reportedly ‘Serious’ About US Stake In Nvidia Ahead Of Jensen Huang’s Capitol Hill Appearance",
+      "published": "2026-12-01T11:41:17+00:00"
+     }
+    ],
+    "score": 33.98
+   },
+   {
+    "key": "chinese-entity-dealings-investigation",
+    "title": "Records Show Big Chip Sales Tied to China",
+    "summary": "Records show thirteen billion dollars in transactions connected to an Alibaba unit and a vendor tied to Inspur.",
+    "impact": "negative",
+    "importance": "high",
+    "topic": "regulation",
+    "latest": "2026-12-01T08:30:21+00:00",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "count": 2,
+    "image": null,
+    "sources": [
+     {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
+      "headline": "EXCLUSIVE: Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+      "published": "2026-12-01T08:30:21+00:00"
+     },
+     {
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2JKcnNFYk5jM09EUEZXNjdqZ1N6V05CbnNQR1gzd09nUlhzRVpTSlM4ZjM4SG1uVXExci1OWWdCY05oNkpTOVFjbzk5amIyeHNzdHNpejM1THVZNFdYVWw5dGx3MFF6YndNbGVnN0dTbHNuVDdSSlQwVWl4MDRadXVxbkJyV0FnVEhjNDlVN21JRDVKRkpGeQ?oc=5",
+      "headline": "The Other Nvidia Romance With an Executive at a Company Linked to China",
+      "published": "2026-11-26T02:00:00+00:00"
+     }
+    ],
+    "score": 33.72
    },
    {
     "key": "amazon-ai-chips-competition",
@@ -12444,7 +13148,55 @@
       "published": "2026-11-30T18:22:12+00:00"
      }
     ],
-    "score": 33.22
+    "score": 32.54
+   },
+   {
+    "key": "compliance-officer-appointment",
+    "title": "Nvidia Appoints New Compliance Officer",
+    "summary": "A new head of compliance will report directly to chief executive Jensen Huang to oversee rules.",
+    "impact": "neutral",
+    "importance": "medium",
+    "topic": "leadership",
+    "latest": "2026-12-01T02:39:00+00:00",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "count": 2,
+    "image": null,
+    "sources": [
+     {
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVE9UWXFJNzdXaml0UkZnUV9wX3VaZ0stVWU0ZGgzNmVxRU1MWHp2dDNlUFprZ29YOFpjc3RoLV9iWmhKQ3oxcE9sOXZsODZhV0FHSkhwRkI5WkpuWks0OTFNMTRXSVFVcnNKR3ZqU0ljZnU0VVVteFBPVndNNEdreW9hRdIBiAFBVV95cUxNU1VuZ2RXV0hpcEw5VHhEa3VGY1oyVnV4cHNFSW5Kb1dUY0NBQl9CbTdlUzRaY2hWN2dtTnhMVldPbm5PdjYzUUJRaXpZNmZ5WllPWWxGQTdtTHJncFd4cUpFeXJUZ3hsYkd3bjlwWmVZeElPWGUydzNrazVmeE9jMmVad2tsTlZE?oc=5",
+      "headline": "Nvidia names new compliance chief role reporting to Jensen Huang",
+      "published": "2026-12-01T02:39:00+00:00"
+     },
+     {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+      "headline": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+      "published": "2026-11-30T14:06:00+00:00"
+     }
+    ],
+    "score": 23.23
+   },
+   {
+    "key": "space-gpu-spacex-launch",
+    "title": "Nvidia Designs Space GPUs With SpaceX",
+    "summary": "The chipmaker created a specialized graphics processor setup intended for orbit alongside SpaceX next year.",
+    "impact": "positive",
+    "importance": "medium",
+    "topic": "product",
+    "latest": "2026-12-01T10:00:01+00:00",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "count": 1,
+    "image": null,
+    "sources": [
+     {
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5",
+      "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "published": "2026-12-01T10:00:01+00:00"
+     }
+    ],
+    "score": 21.84
    },
    {
     "key": "ai-chip-rental-prices-decline",
@@ -12465,7 +13217,7 @@
       "published": "2026-12-01T02:41:36+00:00"
      }
     ],
-    "score": 21.91
+    "score": 21.23
    },
    {
     "key": "ai-inference-market-transition",
@@ -12486,7 +13238,28 @@
       "published": "2026-11-30T01:07:49+00:00"
      }
     ],
-    "score": 19.78
+    "score": 19.1
+   },
+   {
+    "key": "crowdstrike-partnership-expansion",
+    "title": "CrowdStrike Expands AI Cybersecurity Collaboration",
+    "summary": "CrowdStrike broadened its alliance with the company to power artificial intelligence cybersecurity tools.",
+    "impact": "positive",
+    "importance": "low",
+    "topic": "demand",
+    "latest": "2026-12-01T11:19:59+00:00",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "count": 1,
+    "image": null,
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-expands-nvidia-partnership-to-bring-high-performance-ai-inference-to-falcon-guardian/cNP6JanR9oQ?.tsrc=rss",
+      "headline": "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
+      "published": "2026-12-01T11:19:59+00:00"
+     }
+    ],
+    "score": 11.95
    },
    {
     "key": "trump-praises-blackwell-chips",
@@ -12507,7 +13280,7 @@
       "published": "2026-12-01T02:30:06+00:00"
      }
     ],
-    "score": 11.9
+    "score": 11.22
    },
    {
     "key": "trump-family-ties-criticism",
@@ -12528,7 +13301,7 @@
       "published": "2026-11-30T16:00:22+00:00"
      }
     ],
-    "score": 11.02
+    "score": 10.34
    },
    {
     "key": "retail-investor-inflows",
@@ -12549,21 +13322,165 @@
       "published": "2026-11-30T02:46:51+00:00"
      }
     ],
-    "score": 9.92
+    "score": 9.24
    }
   ],
   "mood_7d": {
-   "positive": 11,
-   "neutral": 1,
-   "negative": 23
+   "positive": 14,
+   "neutral": 5,
+   "negative": 32
   },
   "sentiment_avg": null,
   "by_provider": {
-   "yahoo": 22,
-   "google": 12,
+   "yahoo": 27,
+   "google": 23,
    "finnhub": 1
   },
   "market": [
+   {
+    "id": "8202606ac67c",
+    "headline": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says - Reuters",
+    "summary": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
+    "published": "2026-12-01T10:36:41+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "57c73dda2d29",
+    "headline": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
+    "summary": "The announcement reinforces Nvidia's role as the biggest corporate backer of open-weight models.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+    "published": "2026-12-01T10:00:01+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "ad8c2c956b3f",
+    "headline": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India - Reuters",
+    "summary": "EXCLUSIVE: UAE in advanced talks to buy $800 million BrahMos missile system from India Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdmdiUmpQQzdwS2h3WHhiekJwRUJ6c3RxanQ2ZkxGTVpuRTdJVzBNMDJkRnNIdHZfZU1Eb3l6ajlsQXZ0RW5lcWYyaWFSZXQ0bkdVbmYteEVNRDRkZ1VFMkN2alRRRUMyWm5XQUpQWEZ3WjlTQ3ZiQU9NV3dMbnpDWFR2WTdrbXFqeEVJd1A4UmZQQlgwaDhHYjR0WXFueVVRbWtUQ05Ia013ZDJOSmxJUg?oc=5",
+    "published": "2026-12-01T08:49:28+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "629f18bda619",
+    "headline": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight - Reuters",
+    "summary": "COMMENTARY: Asia seaborne crude oil imports hit record high, but fuel remains tight Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUZCNVpVdW9yVXlHUDZ6cUdfNXhtQS05TEVreVRHNFM2NlR0WEVSM3FKZ2hROWtVelVwcnhwU1RxRUw5WF9lZG9VV0dqcVRUci1FQUNpeG05U1pOU3FYaVpHTG1sM1EzOFpoVlRuSWxqRlRxXzhlc0ZzVjB4Y3NDZllwVU1TMVQ0RnFKVm1LNXZxRGd6cndQV1ZLU3NmZUctc1E4aTBRR0l2cWlGb2h4SWU5dWIwcnRPRll3QzZVLS1HeFdCUGRydGJCUDNmNUQt?oc=5",
+    "published": "2026-12-01T08:13:19+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "56981f101839",
+    "headline": "Israel's Eisenkot speaks with Trump as coalition talks gain steam - Reuters",
+    "summary": "Israel's Eisenkot speaks with Trump as coalition talks gain steam Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNTdEb0FXd0l0bFpHLXlCOUkxVjBadGJqczF1MTBPZkVoVFJQVzk0bTZWZUZMYU0wRjQtSzJ3MjgwZFFjcjhmeHNPb2NldWFPcWU0blcwcjBhZURlOWx3N3h1TkphYk5FOGF5aUFUb0lWNkkydHRuVUFOSE00MGMwMU9PQmZHYUEzb04xdDY3LUhoVEdtZ3ExZnBpVXliakZLaFNhTEpoT0c4VFZZaUI4eWFvSHhEUQ?oc=5",
+    "published": "2026-12-01T06:15:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "afbe68bdeb2e",
+    "headline": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports - Reuters",
+    "summary": "OpenAI struggles to close $20 billion fundraise as investor doubts grow, FT reports Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa0JPTG1nelJnd2k0SllSRjZPTEtoQXQtTFpBcUtLNjNHWDJfUUZrQlFkSzFFakJTSFZuRzA5RVFDU25PZ1JpUC1CRnRNNzNFbjRUSFBoemZwZXFkM243dWkyaG9HRkVER0hqdkVNREJsSGVrYVlINFdrMWFBeTJHMlpfWWNnbGVZNFJPTGJYb0JTMHQ5ZmRJZnBWMkFYSnNjeFJUNTE4YllUaGFreHdtaGRub0hVaUN0bE41Y0M5QXpEc2JUajQyY3M4cw?oc=5",
+    "published": "2026-12-01T05:13:43+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "8c376e979495",
+    "headline": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars - Reuters",
+    "summary": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k?oc=5",
+    "published": "2026-12-01T03:35:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "624c4030db76",
+    "headline": "Asia's factory activity expands, outlook clouded by AI uncertainty - Reuters",
+    "summary": "Asia's factory activity expands, outlook clouded by AI uncertainty Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWU9sdmVOQXM2Wnh5aFM5d2hCRktUal9WU1ZTNjc2OTVKVnZlaXZtbFAxOThzUU15MmwweHd6ZndFbExJbFc1WWRDV00waTl3djNKREhuSDNfZmI1MUZrY2R0OHRmXzhXbFo1SEN4N1gzOEVZYjZNVTJ2bDJXV1l1MGVJTlg1UWVjVkpDV3NaN3lIaFdsVmczdmtNVFdaamkxZk9WN0kxc2pLNjhHZWpTb1hZUmZSRVptd1ItQjljRDhnVkFsWVE?oc=5",
+    "published": "2026-12-01T03:11:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "946027afd2a1",
+    "headline": "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus - Reuters",
+    "summary": "Asia tech shares edge higher, dollar supported with AI, Fed risks in focus Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
+    "published": "2026-12-01T02:03:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "88fa1f9c73ae",
+    "headline": "China factory activity expands at slowest pace in 3 months, private PMI shows - Reuters",
+    "summary": "China factory activity expands at slowest pace in 3 months, private PMI shows Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFdpekNFel8zcDhSRlM0ZndYWVNrX185SmxWRWFvTXF0MkZmVUlGTjFJWXIxeExjcGRNaHZ5c0FsOU5GZ3hrZUVubVlRdm56N242YThRTnllRERGUEZJTEw2TGxuQnR3NFV3MUNnbzNfbEJmbXdQcDNGVC13Uk9OcGpiamM4T254NU5ncGxOZ1dQSVl5QnBkSU1VczIxZXNGZkROcGZqekdjZ1lWQUVVRE9wbmxYOXgtOGc?oc=5",
+    "published": "2026-12-01T01:49:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "974d74e96430",
+    "headline": "L3Harris blames router incompatibility in US ground stop - Reuters",
+    "summary": "L3Harris blames router incompatibility in US ground stop Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSngyRlFlMVVQbnItR0JBclREbVlncWZMVGNEc2IxcndLd2pMQS0xYmVlcmwzVnFoN0ZmRk1Ka1VsVHBlcmhpX3lyY0tpeDJJUVdIeWg0TjdvQnB4Tnk5a3VsWFVDVW5mVHZhUG5DeEtXTlF3aF9ISkx6RVByS05jV1h3RFMwNUhOV0o5c3hPQnBMYXZNTHRlc0VlYi1zTUY5X0dZM21ILXc1MEh0cWFFSldXcDU2RTg?oc=5",
+    "published": "2026-12-01T01:46:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "54efc221ecb5",
+    "headline": "Oil rises as Mideast disruptions counter supply glut concern - Reuters",
+    "summary": "Oil rises as Mideast disruptions counter supply glut concern Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28?oc=5",
+    "published": "2026-12-01T01:45:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "fba1319e2544",
+    "headline": "South Korea November exports double to record on chip boom - Reuters",
+    "summary": "South Korea November exports double to record on chip boom Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
+    "published": "2026-12-01T00:47:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "ff388058c038",
+    "headline": "US strikes vessel in Caribbean, killing six - Reuters",
+    "summary": "US strikes vessel in Caribbean, killing six Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2VqUUZfcl9JVl9YT2dCVDdjYWtBdGlxclNZUm84SUN2aHl6OEJ3bEFuOEdFQmdLaHR1TEtzUGxzWFVPT2QyZ3R0eHpYaWFiN1Uxa3BlZHIwZ2pLZFNUUzE3MTFkeVpINGtGcmFTSzctR3hNRU80RTczbGFpWVhvcFpZSEFJMHZk?oc=5",
+    "published": "2026-12-01T00:29:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "eaa42906921d",
+    "headline": "UK unveils long-awaited defence finance blueprint, promises reform - Reuters",
+    "summary": "UK unveils long-awaited defence finance blueprint, promises reform Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMFNnNWlmSk9ickktUy1CRzQwSkFXbU5Ua2ZQc05tQ1hTUGJKODB2YWd5Y3FLVVFKcVlGcDFuQXRpZHFRX3l5T3ZJMjNROUtXVlZRMkRiV3VYclNnZkUtZEcxTnZtN1pnRnhrdENkVkRFUmdHcWZPSlBhQXRlVmZrSU5MOE5HRjh4VzU4a2liOGpKU3ZsT3Z4M19RS0cwNnUxMnlrWC1venI5S0xRbnhBVDJTcy1IR1BCRXc?oc=5",
+    "published": "2026-12-01T00:08:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "9b51e34db3a8",
+    "headline": "COMMENTARY: Is the AI bubble deflating, or bursting? - Reuters",
+    "summary": "COMMENTARY: Is the AI bubble deflating, or bursting? Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeXlfX0VjaHdsLXZYdWViYjhJNXNWSjNPeGxKZFMyR1VrLTh4bzVDNmluS2ctVXFjLVl2anpycXI4U2RoUTRuWkk5ZlM3UkpYN3hlaTZtT01oRTlPU2VRRnd5aURjYVNWM2dZOGcxWDUzVm9OTHpHVk8xNHluc1gtUncxVjZGaml4anEyRjZLVXByQmpOeUZob00wZGp1eEJpMjlUaTVB?oc=5",
+    "published": "2026-11-30T23:31:50+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "d5b80fe1cefd",
     "headline": "Airline group Norse Atlantic files for bankruptcy - Reuters",
@@ -12598,150 +13515,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXJ2cTF5QThhQmh5VkRfanZ6S3pxdFZSM3UwT2YyVlNiVHlMSDFETnNPZTJTLTNGQnBSb3dyZkxHOW40bHBUa2ZHem5wTks3dzlxckJqeXNHWGFBbjhjZk9DZ3k4bC1DXzV6RU5laU8wTUY0bExBNjVrWmtweElpWWFOME1wVmFRQjliRjJGOGo3ekpXMTJCb1lJQW0?oc=5",
     "published": "2026-11-30T22:50:58+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "901cd183da03",
-    "headline": "Families divided as Estonia shuts border with Russia - Reuters",
-    "summary": "Families divided as Estonia shuts border with Russia Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
-    "published": "2026-11-30T22:02:45+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "bfd8c6a33fb9",
-    "headline": "Saudi-led coalition says Yemen's Houthis attacked gas facility - Reuters",
-    "summary": "Saudi-led coalition says Yemen's Houthis attacked gas facility Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZlc2Nk9kWklEYjBmdk1udVYtVFJyRjhZaGg2cnN6Q2VVdWhIaVZyWEdNbjhaeVZPZzhCaDQxdHpmdHFENDA2NlRvX0hQVkY3QWhvRTBrOXNncVlmRnFuUlROVzRsS3J1RklzSEltMG9fZm04cnFfUlJPbG4wamluWmFnYXFBYWlTSFVfUmtiTTBYNEFvdjE0bXdVY0szVWN2QjJubFFQckVuZmljOFdHQmk5TkdVdw?oc=5",
-    "published": "2026-11-30T21:27:08+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "b80759d3ec5d",
-    "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-    "summary": "Shoppers turned out in force on Friday, a promising sign for retailers heading into the year's most important sales stretch.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
-    "published": "2026-11-30T20:53:28+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "a13c097e88d2",
-    "headline": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say - Reuters",
-    "summary": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
-    "published": "2026-11-30T20:20:26+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "93048b8bbb76",
-    "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-    "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
-    "published": "2026-11-30T19:51:29+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "20e7fc782b19",
-    "headline": "US farmers won't receive fuel aid until 2027, says farm agency - Reuters",
-    "summary": "US farmers won't receive fuel aid until 2027, says farm agency Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSE1HekgwbElnMEF6a09kWnJacFloLWp6VDVlSjhUQnI1ckljcHpnbUlQanFhbGxJUXZCMFZnbVpwcXBhSjhRREpYX0U0dGhsbXhDSWpDdGtzemhoZ3p1a1VCY2RNTzVtcFRjWWtPdkdjLXVGLVVMWC0zZ1ZwZHpzbWhDazdpVWZDVHV2MEhlX1pqYTlQYTdRQ0I0d0dYbl9Dd29RMW1XTThqUHplMXRtOHZR?oc=5",
-    "published": "2026-11-30T19:32:23+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "8114008140fa",
-    "headline": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
-    "summary": "ECB's Lagarde urges governments to pick female central bankers Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
-    "published": "2026-11-30T19:31:55+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "cc5736bd2688",
-    "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
-    "published": "2026-11-30T19:25:53+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "6998d7dcbf8b",
-    "headline": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say - Reuters",
-    "summary": "Assad adviser wanted over 2013 chemical attacks arrested in Beirut, sources say Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOExVam9SUmV2WHJSOFBFZ3k4dFZxYUYzSjhHb3ZHU1djaFRiNmdab0xITDlPYTMxWHo2RDRNQk5qZi1tdXRHazRJc3RlVm5RektPaWlMekd5VnFsalpvZHZPOVBGcG8zTHpYSEZ6bDhHdVI5clNYSEpOdnIzSEhMN0pQNWl3RFZZcXRkUy1SN01sZHlPbV80Y1hJWU1CbGFLMU1NX0UxOXBLZEd3cXlBS0IySksyMzZLclYxTnJHNkF6YThUTkxsLQ?oc=5",
-    "published": "2026-11-30T18:47:37+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "956bf993e978",
-    "headline": "Netflix taps seasoned WBD execs for new film label",
-    "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-    "published": "2026-11-30T18:42:50+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "6dd417a6cc3a",
-    "headline": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost - Reuters",
-    "summary": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUlRaEpmalQwR19BSUhlVlJXRzFSN1I2dERNNkRzQ1BKaGF4bGpkT09GMG9wRmJ5d2IyWlFKQVdTMld5UkFyOXdqVWxZRFNBaHFpTjFIRXF5WngtbnRVQ0doMElPZ3BIUThaWkVEdkt0VThORWdWQW9oYUpIRDJzS0xQa25fLU5kM1Exb29rRlNqaFl2eURITzZEWWhXU0J0RDlGRmptQ3BnRlF6M2ZHREZMcmszdw?oc=5",
-    "published": "2026-11-30T17:53:11+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "63ce90a5feba",
-    "headline": "Global defence bank launched as other nations given extra time to join - Reuters",
-    "summary": "Global defence bank launched as other nations given extra time to join Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0Q4RENlakh5dFNadjdPREdqWUlNdUVqekh0eGc5bVZmemZ3SkNuMXFjeFhGUmhGcjZ3Q1dZSzJMcXpDN2R6UklRblEzSUp4RmJXbzZDT0dvdlhpejVoQVRVaUVZOTRyQWtxY0tDUzFma0t1OVZrWTBKeGlvRVYzU2tHM1h4czZ6SFJhUlpNRFk1WmpxcnpNX2VZQ0F5N2hrb0tVVTFGVHVyQQ?oc=5",
-    "published": "2026-11-30T17:45:01+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "1a8a5c145b09",
-    "headline": "Golden Pass LNG Train 2 unlikely to meet year-end completion target, sources say - Reuters",
-    "summary": "Golden Pass LNG Train 2 unlikely to meet year-end completion target, sources say Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR0VYU05QcV9GQlB2SEJVS21FLWg1ei1HNnprNjFLa1VpZFZHQWFsRldKbmF6NzRSWmVQQjlpTm1UXzdsU3pWcExSdWV2WjE2dGo0NkxUdnFWcXl3UUw1bkFHU0w5QkpkN2Zxd3Z6R0FucWtSU3hJc0tjOFZxMGJaZDRmUXZHUTU4YjBsR0N2WmpuYk9JclcwcmU3NFRmeXlva2pDY3h3WmdlT1pUa1pVSVFNVmJRd005ckU5RmFka2JyaHNBT05r?oc=5",
-    "published": "2026-11-30T17:26:19+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "c48f2720e857",
-    "headline": "Explainer: Is Israel's Eisenkot close to forming a government? - Reuters",
-    "summary": "Explainer: Is Israel's Eisenkot close to forming a government? Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
-    "published": "2026-11-30T17:19:51+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "e57871842509",
-    "headline": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
-    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
-    "published": "2026-11-30T17:12:47+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "1bdfed74dbd7",
-    "headline": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
-    "summary": "Executive coach Melody Wilding, author of \"Managing Up,\" shares signs you're indispensable — and unpromotable — and how to escape the trap and get ahead.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
-    "published": "2026-11-30T17:05:01+00:00",
     "provider": "finnhub"
    }
   ]
@@ -12942,27 +13715,48 @@
    "title": "Nvidia Tightens AI Chip Export Controls",
    "impact": "negative",
    "url": "https://www.tikr.com/blog/warning-for-tsmc-semianalysis-sees-order-cancellations-and-freezes-after-a-us-rule-on-chinese-chip-designers?ref=yahoofinance&tlnk=yf-261130-53886x73&.tsrc=rss"
+  },
+  {
+   "key": "congressional-hearings-and-political-scrutiny",
+   "date": "2026-12-01",
+   "title": "Jensen Huang Prepares to Testify Before Congress",
+   "impact": "negative",
+   "url": "https://www.trefis.com/stock/nvda/articles/629980/rich-in-nvidia-the-tax-is-the-cheap-part/2026-12-01?.tsrc=rss"
+  },
+  {
+   "key": "us-government-stake-proposal",
+   "date": "2026-12-01",
+   "title": "Trump Considers US Stake in Nvidia",
+   "impact": "neutral",
+   "url": "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi?.tsrc=rss"
+  },
+  {
+   "key": "chinese-entity-dealings-investigation",
+   "date": "2026-12-01",
+   "title": "Records Show Big Chip Sales Tied to China",
+   "impact": "negative",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5"
   }
  ],
  "brief": {
-  "mood": "Modest gain",
+  "mood": "Slight gain",
   "tone": "neutral",
-  "headline": "Nvidia rises slightly as leadership developments balance rising political and regulatory scrutiny.",
+  "headline": "Nvidia rose slightly today while facing rising political scrutiny and tighter export limits.",
   "sentences": [
    {
-    "text": "Nvidia shares rose 1.37 percent today to close at 152.55 dollars, beating the broader tech index but trailing chip peers.",
+    "text": "Nvidia stock gained 1.37 percent to close at 152.55 dollars, beating the QQQ index but trailing broader semiconductor peers.",
     "stories": []
    },
    {
-    "text": "Investors welcomed Jensen Huang resuming leadership with White House backing, even as lawmakers prepare to question him over tightened export rules.",
+    "text": "Trading comes as Jensen Huang prepares for congressional testimony following tighter artificial intelligence chip export rules and scrutiny over past China sales.",
     "stories": [
-     "jensen-huang-reappointment-criticism",
      "congressional-hearings-and-political-scrutiny",
-     "export-controls-strengthened"
+     "export-controls-strengthened",
+     "chinese-entity-dealings-investigation"
     ]
    },
    {
-    "text": "Long term investors should watch how new competition from Amazon and regulatory pressures affect Nvidia's earnings growth over the coming years.",
+    "text": "Long term investors should watch how regulatory actions and competition from rivals like Amazon might affect future earnings growth.",
     "stories": [
      "amazon-ai-chips-competition",
      "congressional-hearings-and-political-scrutiny"
@@ -12970,35 +13764,36 @@
    }
   ],
   "model": "gemini-3.8-flash",
-  "written_at": "2026-12-01T03:45:06.057729+00:00",
+  "written_at": "2026-12-01T11:54:42.057097+00:00",
   "price": 152.55,
   "reason": "new important news"
  },
  "outlook": {
-  "summary": "Nvidia faces mixed signals as Jensen Huang resumes leadership amid political scrutiny and an upcoming congressional testimony. While the company tightens export controls to address regulatory concerns, it also faces new competition from Amazon in the AI chip market and falling rental prices for artificial intelligence processors.",
+  "summary": "Nvidia faces intense political and regulatory scrutiny as CEO Jensen Huang prepares to testify before Congress and the company tightens export controls. Despite these headwinds, analyst sentiment remains strong, and the company continues to secure partnerships, though competition from Amazon and shifting AI market dynamics pose challenges.",
   "what_next": [
    {
-    "point": "Jensen Huang's testimony before Congress will be closely watched for insights into Nvidia's relationship with Washington and its export strategies.",
-    "direction": "mixed",
-    "timeframe": "days",
+    "point": "Jensen Huang's congressional testimony and broader government scrutiny could lead to new regulatory pressures or export restrictions.",
+    "direction": "negative",
+    "timeframe": "weeks",
     "confidence": "high",
     "stories": [
      "congressional-hearings-and-political-scrutiny",
      "export-controls-strengthened",
-     "jensen-huang-reappointment-criticism"
+     "jensen-huang-reappointment-criticism",
+     "us-government-stake-proposal"
     ]
    },
    {
-    "point": "Competition from Amazon selling its Trainium chips to outside clients could pressure Nvidia's market share and pricing power.",
+    "point": "Amazon's introduction of Trainium chips to outside clients will test Nvidia's dominance in the AI hardware market.",
     "direction": "negative",
     "timeframe": "months",
-    "confidence": "medium",
+    "confidence": "high",
     "stories": [
      "amazon-ai-chips-competition"
     ]
    },
    {
-    "point": "The market's shift toward inference tasks over model training presents a new demand dynamic that Nvidia must navigate to maintain its leadership.",
+    "point": "The shift from AI model training to inference tasks may alter the competitive landscape and demand for specific chip types.",
     "direction": "mixed",
     "timeframe": "months",
     "confidence": "medium",
@@ -13007,41 +13802,43 @@
     ]
    },
    {
-    "point": "Falling AI chip rental prices may signal softening demand dynamics or increased availability, which could affect future sales growth.",
+    "point": "Investigations into massive chip sales tied to Chinese entities like Alibaba and Inspur could result in compliance issues or fines.",
     "direction": "negative",
     "timeframe": "weeks",
-    "confidence": "low",
+    "confidence": "medium",
     "stories": [
-     "ai-chip-rental-prices-decline"
+     "chinese-entity-dealings-investigation",
+     "compliance-officer-appointment"
     ]
    }
   ],
   "drivers": [
    {
     "name": "AI demand",
-    "status": "worsening",
-    "reason": "AI chip rental prices have fallen steeply and demand is shifting more toward inference tasks.",
+    "status": "steady",
+    "reason": "Retail investor interest and new partnerships like CrowdStrike are strong, but rental prices for AI processors have dropped 40 percent.",
     "stories": [
-     "ai-chip-rental-prices-decline",
-     "ai-inference-market-transition"
+     "retail-investor-inflows",
+     "crowdstrike-partnership-expansion",
+     "ai-chip-rental-prices-decline"
     ]
    },
    {
     "name": "CUDA software lock",
     "status": "steady",
-    "reason": "No recent news addresses changes to Nvidia's software ecosystem lock-in.",
+    "reason": "There is no new information regarding changes to Nvidia's CUDA software ecosystem.",
     "stories": []
    },
    {
     "name": "Supply lock at TSMC",
     "status": "steady",
-    "reason": "There is no new information regarding Nvidia's supply agreements with TSMC.",
+    "reason": "Upcoming TSMC monthly sales reports will provide further insight, but current supply constraints remain unchanged.",
     "stories": []
    },
    {
     "name": "Market share",
     "status": "worsening",
-    "reason": "Amazon is moving to sell its Trainium chips to outside clients, creating fresh competition.",
+    "reason": "Amazon is directly challenging Nvidia's market share by selling its own AI chips to clients.",
     "stories": [
      "amazon-ai-chips-competition"
     ]
@@ -13049,44 +13846,44 @@
    {
     "name": "Gross margins",
     "status": "steady",
-    "reason": "While rental prices are falling, there are no direct updates on Nvidia's corporate gross margins.",
+    "reason": "Gross margins are currently strong at 74.92 percent, with no immediate news impacting them.",
     "stories": []
    },
    {
     "name": "China",
-    "status": "steady",
-    "reason": "Recent comments highlighted that Blackwell processors are difficult for Chinese rivals to copy, but export restrictions remain in place.",
+    "status": "worsening",
+    "reason": "Nvidia is tightening export controls and facing investigations over 13 billion dollars in transactions tied to Chinese entities.",
     "stories": [
-     "trump-praises-blackwell-chips",
-     "export-controls-strengthened"
+     "export-controls-strengthened",
+     "chinese-entity-dealings-investigation"
     ]
    },
    {
     "name": "Leadership and Washington",
     "status": "worsening",
-    "reason": "Jensen Huang's return faces political pushback and he is set to testify before Congress.",
+    "reason": "Jensen Huang is facing congressional questioning and political pushback regarding his return and company dealings.",
     "stories": [
-     "jensen-huang-reappointment-criticism",
      "congressional-hearings-and-political-scrutiny",
+     "jensen-huang-reappointment-criticism",
      "trump-family-ties-criticism"
     ]
    }
   ],
   "bull_watch": [
-   "Jensen Huang's congressional testimony resolves regulatory concerns without further restrictive actions.",
-   "Major cloud providers like Microsoft or Google report continued high spending plans for Nvidia's AI chips during upcoming earnings."
+   "Strong earnings reports and capital expenditure plans from major tech customers like Microsoft, Meta, Google, and Amazon.",
+   "Successful deployment of new products like the Space GPUs and continued high demand for Blackwell processors."
   ],
   "bear_watch": [
-   "Amazon gains significant traction selling its Trainium chips to outside clients.",
-   "AI chip rental prices continue to drop, indicating a glut in processor availability or a slowdown in end-user AI investment."
+   "Further drops in AI chip rental prices signaling weakening demand.",
+   "Harsh regulatory actions or significant fines arising from congressional hearings and investigations into Chinese sales."
   ],
   "model": "gemini-3.1-pro-preview",
-  "written_at": "2026-12-01T03:45:06.057729+00:00",
+  "written_at": "2026-12-01T11:54:42.057097+00:00",
   "price": 152.55,
-  "reason": "daily update"
+  "reason": "high importance news"
  },
  "outlook_count": {
-  "2026-12-01": 1
+  "2026-12-01": 2
  },
  "drivers": [
   "AI demand",
@@ -13100,16 +13897,16 @@
  "usage": {
   "today": {
    "date": "2026-12-01",
-   "runs": 1,
-   "ai_tokens": 10126,
-   "filtered_headlines": 4,
-   "briefs_written": 1
+   "runs": 2,
+   "ai_tokens": 21783,
+   "filtered_headlines": 12,
+   "briefs_written": 2
   }
  },
  "errors": [],
  "ai_budget": {
   "daily": 150000,
-  "used_today": 10126,
-  "used_pct": 6.8
+  "used_today": 21783,
+  "used_pct": 14.5
  }
 }
