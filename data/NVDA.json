@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-02T10:56:49.010207+00:00",
+ "updated_at": "2026-12-02T11:43:25.882088+00:00",
  "daily_done": "2026-12-02",
  "market": {
   "is_open": false,
   "session": "pre-market",
   "holiday": null,
-  "checked": "2026-12-02T10:56:49.007679+00:00"
+  "checked": "2026-12-02T11:43:25.879183+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -12114,6 +12114,272 @@
     "importance": "medium",
     "topic": "product",
     "story": "nemotron-four-open-models"
+   },
+   "847b374debeb": {
+    "id": "847b374debeb",
+    "headline": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+    "summary": "Druckenmiller Snaps Up Palantir Shares After Selling Nvidia and Exiting the AI Stock",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-got-15-million-113445533.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:34:45+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Billionaire investor Stanley Druckenmiller exited his stake in the company to purchase shares in Palantir.",
+    "impact": "negative",
+    "importance": "low",
+    "topic": "valuation",
+    "story": "druckenmiller-exits-nvidia-stake"
+   },
+   "6e602cab489f": {
+    "id": "6e602cab489f",
+    "headline": "Kepler downgrades U.S. equities on tech uncertainty, upgrades Europe",
+    "summary": "Investing.com -- Kepler Cheuvreux downgraded U.S. stocks to underweight from neutral, citing persistent uncertainty around the outlook for technology heavyweights, and upgraded European equities to overweight.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/kepler-downgrades-u-equities-tech-113022170.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:30:22+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c9492763765a": {
+    "id": "c9492763765a",
+    "headline": "Nvidia's Jensen Huang Calls AI Chip Smuggling A 'Complex Problem' In House Interview, Committee Notes Difference From Earlier Stance",
+    "summary": "The House committee noted that Huang’s remarks differed from his 2025 statement that there was \"no evidence of any AI chip diversion.”",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-calls-ai-chip-smuggling-a-complex-problem-in-house-interview-committee-notes-difference-from-earlier-stance/cN5TiYZR9pJ?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:29:46+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Jensen Huang acknowledged chip smuggling as a complex issue during a House interview, shifting from his previous stance.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "dd978013b934": {
+    "id": "dd978013b934",
+    "headline": "Bitcoin Falls Below $60,000 as Robert Kiyosaki Revives 2008 Lehman Warning",
+    "summary": "Bitcoin slipped back below $60,000 as Robert Kiyosaki called a crash worse than 1929. Here is why he says now.",
+    "source": "Yahoo Finance",
+    "url": "https://beincrypto.com/bitcoin-below-60000-kiyosaki-lehman-warning/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:29:04+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "a8e95564ba12": {
+    "id": "a8e95564ba12",
+    "headline": "AMD makes a major move in its battle with Nvidia",
+    "summary": "The expanded collaboration includes rack-scale AI systems, next-generation servers and advanced storage capabilities.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/amd-makes-major-move-battle-112314459.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:23:14+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Rival AMD is expanding partnerships across rack-scale AI systems, advanced servers, and storage to compete more aggressively.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "competition",
+    "story": "amd-ai-systems-competition"
+   },
+   "4ad1096dadf1": {
+    "id": "4ad1096dadf1",
+    "headline": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+    "summary": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:22:17+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Lawmakers sharply criticized Jensen Huang during congressional testimony, putting downward pressure on technology stocks.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "016702a8f87e": {
+    "id": "016702a8f87e",
+    "headline": "Huang Capitol Hill Show Triggers Tech Slump Pre-Bell; Asia Mixed, Europe Up",
+    "summary": "Wall Street futures pointed lower pre-bell Wednesday after Nvidia (NVDA) CEO Jensen Huang testified",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/huang-capitol-hill-show-triggers-111937247.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:19:37+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Jensen Huang's testimony before Congress weighed on technology sector sentiment in pre-market trading.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "0f21045ca773": {
+    "id": "0f21045ca773",
+    "headline": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+    "summary": "Nvidia (NASDAQ:NVDA) has reportedly received subpoenas from the US Department of Justice (DOJ) in connection with investigations into the alleged diversion of advanced semiconductor chips to China, Bloomberg reported on Wednesday, citing people familiar with the matter. According to the report, Nvi…",
+    "source": "Yahoo Finance",
+    "url": "https://investorshub.advfn.com/market-news/article/41063/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:15:57+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "The US Department of Justice issued subpoenas regarding potential illicit diversion of advanced processors to China.",
+    "impact": "negative",
+    "importance": "high",
+    "topic": "regulation",
+    "story": "doj-subpoenas-china-chip-diversion"
+   },
+   "d68b5e084bc1": {
+    "id": "d68b5e084bc1",
+    "headline": "Commerzbank Says Treasuries Remain Under Pressure, US Equity Futures Lower as Oil Prices Continue Rising",
+    "summary": "Treasuries continued to weaken early Wednesday, while US equity futures edged down and Brent crude a",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/policy/articles/commerzbank-says-treasuries-remain-under-111542022.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:15:42+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "776046651ea3": {
+    "id": "776046651ea3",
+    "headline": "'The game of espionage has changed': How Silicon Valley is increasingly targeted by foreign intelligence",
+    "summary": "Silicon Valley is an increasingly large target for foreign espionage efforts, security experts say.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/the-game-of-espionage-has-changed-how-silicon-valley-is-increasingly-targeted-by-foreign-intelligence-110000697.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T11:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "02b1c4735a06": {
+    "id": "02b1c4735a06",
+    "headline": "Company News for Dec 2, 2026",
+    "summary": "Companies In The Article Are: CBRS,NVDA,CPRT,HOOD and VSTS",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/company-news-dec-2-2026-103100724.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-02T10:31:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "irrelevant"
+   },
+   "fe1b5f41a8fe": {
+    "id": "fe1b5f41a8fe",
+    "headline": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+    "image": null,
+    "published": "2026-12-01T21:02:11+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "The company launched a supercomputer designed specifically for space-based data center deployments.",
+    "impact": "positive",
+    "importance": "medium",
+    "topic": "product",
+    "story": "space-gpu-spacex-launch"
+   },
+   "bc48335c4370": {
+    "id": "bc48335c4370",
+    "headline": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+    "summary": "",
+    "source": "NPR",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUNzbnhnVDRJSUFPaGdBdHFCMmVxZXE4UTI5cDlNRVYxVVpzSEtmOGo0d1FpOHRiOGNZcnRZS0tncnBBV2NJazdvZlp0Y1hjMXZmUG4tWlZRREVMZmg1UGZvU2k2M3hhZEJ5T1VGTEltREs2SnMxcW94U2xIVXR1WjMyYmozQVdTblU5RV92V3dFcm9DU0JmMkxScnFicW1BMWRxOG1NdVRBWVFBRVhQcTd0ci02TDg?oc=5",
+    "image": null,
+    "published": "2026-11-28T12:39:37+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "Jensen Huang traveled to Washington to face questioning from lawmakers following his return to the chief executive role.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "regulation",
+    "story": "congressional-hearings-and-political-scrutiny"
+   },
+   "93d8ef3f52ce": {
+    "id": "93d8ef3f52ce",
+    "headline": "Nvidia agrees to settle 2018 US investor class action for $290 million",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2cwWG1mYkVmSG5oSTgwZmcxcVY5SWg2ak5aTHBtbG1qWHVvcGxjOGQzTFZKZkNSdWgtOHJtbW1BenVtTWc2UmFrOFpHbTV1Mnh5MWgxWk00R0NrVG5PX0hkNWxmczRRLWdnRUtvRFBhMzVzZUlRN0FXRFVJYlNTVUJaT1U3eVY4SUwtNFd2a1MweTlBZW1ReG9mU0pQa2ZUd3RnaEZtMXNyQmhxeDV0SGN1eWRGcDN2UExZ?oc=5",
+    "image": null,
+    "published": "2026-11-25T17:36:16+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "sorted": true,
+    "sort_attempts": 0,
+    "relevant": true,
+    "ai_summary": "The company agreed to pay $290 million to resolve a long-running 2018 investor class action lawsuit.",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "class-action-lawsuit-settlement"
    }
   },
   "story_titles": {
@@ -12140,7 +12406,11 @@
    "board-shakeup-challenges": "Nvidia Plans Changes to Board of Directors",
    "aerial-sense-cellular-networking": "Nvidia Introduces Aerial Sense for Telecom Networks",
    "cerebras-inference-partnership": "Nvidia Partners With Cerebras on Inference",
-   "nemotron-four-open-models": "Nvidia Releases Nemotron 4 AI Models"
+   "nemotron-four-open-models": "Nvidia Releases Nemotron 4 AI Models",
+   "druckenmiller-exits-nvidia-stake": "Stanley Druckenmiller Exits Nvidia Position",
+   "amd-ai-systems-competition": "AMD Expands Server Systems to Challenge Nvidia",
+   "doj-subpoenas-china-chip-diversion": "DOJ Issues Subpoenas Over China Chip Diversion",
+   "class-action-lawsuit-settlement": "Nvidia Settles 2018 Investor Lawsuit for Millions"
   },
   "stories": [
    {
@@ -12150,16 +12420,16 @@
     "impact": "negative",
     "importance": "high",
     "topic": "regulation",
-    "latest": "2026-12-02T10:10:18+00:00",
+    "latest": "2026-12-02T11:29:46+00:00",
     "first_seen": "2026-11-29T22:40:33.371675+00:00",
-    "count": 25,
+    "count": 29,
     "image": "https://s.yimg.com/rz/stage/p/yahoo_finance_en-US_h_p_finance_2.png",
     "sources": [
      {
       "source": "Yahoo Finance",
-      "url": "https://investorshub.advfn.com/market-news/article/41047/us-futures-fall-as-markets-assess-buffetts-reported-death-nvidia-scrutiny-and-rising-ai-spending-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "headline": "US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street",
-      "published": "2026-12-02T10:10:18+00:00"
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-calls-ai-chip-smuggling-a-complex-problem-in-house-interview-committee-notes-difference-from-earlier-stance/cN5TiYZR9pJ?.tsrc=rss",
+      "headline": "Nvidia's Jensen Huang Calls AI Chip Smuggling A 'Complex Problem' In House Interview, Committee Notes Difference From Earlier Stance",
+      "published": "2026-12-02T11:29:46+00:00"
      },
      {
       "source": "Barron's",
@@ -12204,7 +12474,7 @@
       "published": "2026-11-30T17:52:48+00:00"
      }
     ],
-    "score": 79.93
+    "score": 87.98
    },
    {
     "key": "jensen-huang-reappointment-criticism",
@@ -12243,7 +12513,7 @@
       "published": "2026-11-25T11:00:00+00:00"
      }
     ],
-    "score": 45.21
+    "score": 45.15
    },
    {
     "key": "export-controls-strengthened",
@@ -12288,7 +12558,7 @@
       "published": "2026-11-27T19:18:51+00:00"
      }
     ],
-    "score": 43.35
+    "score": 43.28
    },
    {
     "key": "chinese-entity-dealings-investigation",
@@ -12327,7 +12597,7 @@
       "published": "2026-11-26T02:00:00+00:00"
      }
     ],
-    "score": 39.94
+    "score": 39.87
    },
    {
     "key": "us-government-stake-proposal",
@@ -12354,7 +12624,28 @@
       "published": "2026-12-01T11:54:55+00:00"
      }
     ],
-    "score": 36.57
+    "score": 36.5
+   },
+   {
+    "key": "doj-subpoenas-china-chip-diversion",
+    "title": "DOJ Issues Subpoenas Over China Chip Diversion",
+    "summary": "The US Department of Justice issued subpoenas regarding potential illicit diversion of advanced processors to China.",
+    "impact": "negative",
+    "importance": "high",
+    "topic": "regulation",
+    "latest": "2026-12-02T11:15:57+00:00",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "count": 1,
+    "image": null,
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://investorshub.advfn.com/market-news/article/41063/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation?.tsrc=rss",
+      "headline": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+      "published": "2026-12-02T11:15:57+00:00"
+     }
+    ],
+    "score": 31.96
    },
    {
     "key": "amazon-ai-chips-competition",
@@ -12375,7 +12666,40 @@
       "published": "2026-11-30T18:22:12+00:00"
      }
     ],
-    "score": 30.62
+    "score": 30.55
+   },
+   {
+    "key": "space-gpu-spacex-launch",
+    "title": "Nvidia Designs Space GPUs With SpaceX",
+    "summary": "The company launched a supercomputer designed specifically for space-based data center deployments.",
+    "impact": "positive",
+    "importance": "medium",
+    "topic": "product",
+    "latest": "2026-12-01T21:02:11+00:00",
+    "first_seen": "2026-12-01T11:54:42.057097+00:00",
+    "count": 3,
+    "image": null,
+    "sources": [
+     {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5",
+      "headline": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+      "published": "2026-12-01T21:02:11+00:00"
+     },
+     {
+      "source": "NVIDIA Developer",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFhwM3A4YlFCZ2c4RzhFRlBOenMxWmtlLTVVc0RlMHpvNXRwdTBSLUs5VlJIYWpTdll3ZWZjRjFpWlFGcFh3b2lUUjNERDFzRzNINmozdWMxY1l4TVdUYnUzZm9hOTJIMTJoX2tDWHVjUEFCQVlvek04aEJtVU9tR2VjZDJqLVlEd09FbTRmc3dyRkU1TzFmaHRqVjFnREFHUDVzNmk4UHN6cjJmb2JZX3BkcnJ0RF9RdnlZWkEwVi1YVU1HU1E?oc=5",
+      "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+      "published": "2026-12-01T19:47:34+00:00"
+     },
+     {
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5",
+      "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "published": "2026-12-01T10:00:01+00:00"
+     }
+    ],
+    "score": 24.78
    },
    {
     "key": "trump-family-ties-criticism",
@@ -12402,34 +12726,7 @@
       "published": "2026-11-30T16:00:22+00:00"
      }
     ],
-    "score": 23.94
-   },
-   {
-    "key": "space-gpu-spacex-launch",
-    "title": "Nvidia Designs Space GPUs With SpaceX",
-    "summary": "The chipmaker created a specialized graphics processor setup intended for orbit alongside SpaceX next year.",
-    "impact": "positive",
-    "importance": "medium",
-    "topic": "product",
-    "latest": "2026-12-01T19:47:34+00:00",
-    "first_seen": "2026-12-01T11:54:42.057097+00:00",
-    "count": 2,
-    "image": null,
-    "sources": [
-     {
-      "source": "NVIDIA Developer",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOFhwM3A4YlFCZ2c4RzhFRlBOenMxWmtlLTVVc0RlMHpvNXRwdTBSLUs5VlJIYWpTdll3ZWZjRjFpWlFGcFh3b2lUUjNERDFzRzNINmozdWMxY1l4TVdUYnUzZm9hOTJIMTJoX2tDWHVjUEFCQVlvek04aEJtVU9tR2VjZDJqLVlEd09FbTRmc3dyRkU1TzFmaHRqVjFnREFHUDVzNmk4UHN6cjJmb2JZX3BkcnJ0RF9RdnlZWkEwVi1YVU1HU1E?oc=5",
-      "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
-      "published": "2026-12-01T19:47:34+00:00"
-     },
-     {
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5",
-      "headline": "Nvidia develops GPU system for space that will launch next year with SpaceX",
-      "published": "2026-12-01T10:00:01+00:00"
-     }
-    ],
-    "score": 22.74
+    "score": 23.88
    },
    {
     "key": "nemotron-four-open-models",
@@ -12456,7 +12753,28 @@
       "published": "2026-12-01T10:00:01+00:00"
      }
     ],
-    "score": 22.08
+    "score": 22.02
+   },
+   {
+    "key": "amd-ai-systems-competition",
+    "title": "AMD Expands Server Systems to Challenge Nvidia",
+    "summary": "Rival AMD is expanding partnerships across rack-scale AI systems, advanced servers, and storage to compete more aggressively.",
+    "impact": "negative",
+    "importance": "medium",
+    "topic": "competition",
+    "latest": "2026-12-02T11:23:14+00:00",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "count": 1,
+    "image": null,
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amd-makes-major-move-battle-112314459.html?.tsrc=rss",
+      "headline": "AMD makes a major move in its battle with Nvidia",
+      "published": "2026-12-02T11:23:14+00:00"
+     }
+    ],
+    "score": 21.97
    },
    {
     "key": "three-month-stock-drop",
@@ -12477,7 +12795,7 @@
       "published": "2026-12-02T10:29:02+00:00"
      }
     ],
-    "score": 21.96
+    "score": 21.9
    },
    {
     "key": "neocloud-customer-spending-discipline",
@@ -12498,7 +12816,7 @@
       "published": "2026-12-02T10:05:26+00:00"
      }
     ],
-    "score": 21.93
+    "score": 21.86
    },
    {
     "key": "compliance-officer-appointment",
@@ -12525,7 +12843,7 @@
       "published": "2026-11-30T14:06:00+00:00"
      }
     ],
-    "score": 21.31
+    "score": 21.24
    },
    {
     "key": "executive-leave-internal-investigation",
@@ -12546,7 +12864,7 @@
       "published": "2026-12-02T00:04:00+00:00"
      }
     ],
-    "score": 21.09
+    "score": 21.03
    },
    {
     "key": "board-shakeup-challenges",
@@ -12567,7 +12885,7 @@
       "published": "2026-12-01T23:00:00+00:00"
      }
     ],
-    "score": 21.0
+    "score": 20.94
    },
    {
     "key": "cerebras-inference-partnership",
@@ -12588,7 +12906,7 @@
       "published": "2026-12-01T18:23:26+00:00"
      }
     ],
-    "score": 20.62
+    "score": 20.56
    },
    {
     "key": "ai-chip-rental-prices-decline",
@@ -12609,7 +12927,7 @@
       "published": "2026-12-01T02:41:36+00:00"
      }
     ],
-    "score": 19.31
+    "score": 19.25
    },
    {
     "key": "ai-inference-market-transition",
@@ -12630,7 +12948,28 @@
       "published": "2026-11-30T01:07:49+00:00"
      }
     ],
-    "score": 17.18
+    "score": 17.12
+   },
+   {
+    "key": "druckenmiller-exits-nvidia-stake",
+    "title": "Stanley Druckenmiller Exits Nvidia Position",
+    "summary": "Billionaire investor Stanley Druckenmiller exited his stake in the company to purchase shares in Palantir.",
+    "impact": "negative",
+    "importance": "low",
+    "topic": "valuation",
+    "latest": "2026-12-02T11:34:45+00:00",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "count": 1,
+    "image": null,
+    "sources": [
+     {
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-got-15-million-113445533.html?.tsrc=rss",
+      "headline": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+      "published": "2026-12-02T11:34:45+00:00"
+     }
+    ],
+    "score": 11.99
    },
    {
     "key": "lt-technology-medical-digital-twin",
@@ -12651,7 +12990,7 @@
       "published": "2026-12-02T10:45:00+00:00"
      }
     ],
-    "score": 11.98
+    "score": 11.92
    },
    {
     "key": "twenty-trillion-valuation-prediction",
@@ -12672,7 +13011,7 @@
       "published": "2026-12-02T10:32:01+00:00"
      }
     ],
-    "score": 11.96
+    "score": 11.9
    },
    {
     "key": "hpe-ai-agent-management-tools",
@@ -12693,7 +13032,7 @@
       "published": "2026-12-02T10:05:37+00:00"
      }
     ],
-    "score": 11.93
+    "score": 11.86
    },
    {
     "key": "aerial-sense-cellular-networking",
@@ -12714,7 +13053,7 @@
       "published": "2026-12-01T19:05:35+00:00"
      }
     ],
-    "score": 10.68
+    "score": 10.61
    },
    {
     "key": "crowdstrike-partnership-expansion",
@@ -12735,7 +13074,7 @@
       "published": "2026-12-01T11:19:59+00:00"
      }
     ],
-    "score": 10.03
+    "score": 9.97
    },
    {
     "key": "trump-praises-blackwell-chips",
@@ -12756,7 +13095,7 @@
       "published": "2026-12-01T02:30:06+00:00"
      }
     ],
-    "score": 9.3
+    "score": 9.23
    },
    {
     "key": "retail-investor-inflows",
@@ -12777,21 +13116,51 @@
       "published": "2026-11-30T02:46:51+00:00"
      }
     ],
-    "score": 7.32
+    "score": 7.25
+   },
+   {
+    "key": "class-action-lawsuit-settlement",
+    "title": "Nvidia Settles 2018 Investor Lawsuit for Millions",
+    "summary": "The company agreed to pay $290 million to resolve a long-running 2018 investor class action lawsuit.",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "latest": "2026-11-25T17:36:16+00:00",
+    "first_seen": "2026-12-02T11:43:25.882088+00:00",
+    "count": 1,
+    "image": null,
+    "sources": [
+     {
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ2cwWG1mYkVmSG5oSTgwZmcxcVY5SWg2ak5aTHBtbG1qWHVvcGxjOGQzTFZKZkNSdWgtOHJtbW1BenVtTWc2UmFrOFpHbTV1Mnh5MWgxWk00R0NrVG5PX0hkNWxmczRRLWdnRUtvRFBhMzVzZUlRN0FXRFVJYlNTVUJaT1U3eVY4SUwtNFd2a1MweTlBZW1ReG9mU0pQa2ZUd3RnaEZtMXNyQmhxeDV0SGN1eWRGcDN2UExZ?oc=5",
+      "headline": "Nvidia agrees to settle 2018 US investor class action for $290 million",
+      "published": "2026-11-25T17:36:16+00:00"
+     }
+    ],
+    "score": -1.51
    }
   ],
   "mood_7d": {
-   "positive": 25,
-   "neutral": 4,
-   "negative": 46
+   "positive": 26,
+   "neutral": 5,
+   "negative": 53
   },
   "sentiment_avg": null,
   "by_provider": {
-   "yahoo": 35,
-   "google": 39,
+   "yahoo": 41,
+   "google": 42,
    "finnhub": 1
   },
   "market": [
+   {
+    "id": "05da4c07a151",
+    "headline": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
+    "published": "2026-12-02T10:49:20+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "7b0cbf25ac18",
     "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
@@ -12925,15 +13294,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPelY5R1lodG9nOUJWaTZuZm5tNUFCZ255dnVmek9vY3JoT0tiYUprV0xFUW55RVVweGxHRWNrOWpOSTFCbWZ3QU5xamJZRTNqSGV0Vk4xOENNdlZGVnBmVTQwby1kWXBJb0hoS0RGZ0lQd0tTRXRqNldib251Q1Z0bXhPdUFFQkczMUhSdUZTeHBCTW1XZGRwTG9UWGpNakZQZEVsY0RjazhhM3lRd1FFSlhTYjBMN1JYNlByZm5FWQ?oc=5",
     "published": "2026-12-02T00:41:00+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "41044d9fbd4d",
-    "headline": "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for - Reuters",
-    "summary": "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXJQdC1WRDVfVkRnV0RWOEJlSm1tV0RlSTB6UVZKNVNzU1FsVlFVbmRCbHlXMGVyeEpiRUd0RVpOMDJKZWFsV2p2eWNqZENLeU56bk82NVJhYzhqTzJBZG1RbHIwQzhwSnRWLTVUeWlYT1cyWGVKaXBPdl9VazU0UzBwQnp5QUEwRktfMU1aMmlhQml0TkE3R2VYOUNyLURwRENFUDBvLTBrb3JiTms5anlISGg0SlVLMlczWEJod0NEUWc3UDNKWU9ObVE?oc=5",
-    "published": "2026-12-01T23:30:25+00:00",
     "provider": "finnhub"
    },
    {
@@ -13183,7 +13543,7 @@
    "date": "2026-12-02",
    "title": "Jensen Huang Prepares to Testify Before Congress",
    "impact": "negative",
-   "url": "https://investorshub.advfn.com/market-news/article/41047/us-futures-fall-as-markets-assess-buffetts-reported-death-nvidia-scrutiny-and-rising-ai-spending-dow-jones-sp-nasdaq-wall-street?.tsrc=rss"
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-huang-calls-ai-chip-smuggling-a-complex-problem-in-house-interview-committee-notes-difference-from-earlier-stance/cN5TiYZR9pJ?.tsrc=rss"
   },
   {
    "key": "chinese-entity-dealings-investigation",
@@ -13191,152 +13551,164 @@
    "title": "Records Show Big Chip Sales Tied to China",
    "impact": "negative",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5"
+  },
+  {
+   "key": "doj-subpoenas-china-chip-diversion",
+   "date": "2026-12-02",
+   "title": "DOJ Issues Subpoenas Over China Chip Diversion",
+   "impact": "negative",
+   "url": "https://investorshub.advfn.com/market-news/article/41063/nvidia-shares-fall-after-report-of-doj-subpoenas-as-lawmakers-prepare-wider-chip-export-investigation?.tsrc=rss"
   }
  ],
  "brief": {
-  "mood": "Modest gain",
+  "mood": "Recovering slightly",
   "tone": "neutral",
-  "headline": "Nvidia stock rose slightly while facing heavy congressional scrutiny over sales in China.",
+  "headline": "Nvidia stock rose today despite facing heavy political scrutiny and chip diversion investigations.",
   "sentences": [
    {
-    "text": "Nvidia shares gained 2.70 percent to 156.67 dollars, trailing semiconductor peers like AMD and Broadcom.",
+    "text": "Shares gained 2.70 percent to finish at 156.67 dollars, trailing semiconductor peers like AMD and Broadcom.",
     "stories": []
    },
    {
-    "text": "Investor attention remains split between reported government support and intense political pushback as Jensen Huang faces congressional hearings regarding China chip exports.",
+    "text": "Investors balanced reports of potential federal equity investment against severe government pressure over advanced processors reaching Chinese entities.",
     "stories": [
+     "us-government-stake-proposal",
      "congressional-hearings-and-political-scrutiny",
-     "chinese-entity-dealings-investigation",
-     "us-government-stake-proposal"
-    ]
-   },
-   {
-    "text": "Long term investors should watch how stricter regulatory oversight and emerging rivalry from Amazon influence future artificial intelligence market leadership.",
-    "stories": [
-     "amazon-ai-chips-competition",
-     "export-controls-strengthened"
-    ]
-   }
-  ],
-  "model": "gemini-3.8-flash",
-  "written_at": "2026-12-02T10:56:49.010207+00:00",
-  "price": 156.67,
-  "reason": "new important news"
- },
- "outlook": {
-  "summary": "Nvidia faces intense political scrutiny and new export rules regarding chip sales to China, adding pressure alongside executive controversies. However, strong demand expectations remain, supported by new product launches and potential government backing.",
-  "what_next": [
-   {
-    "point": "Congressional hearings will keep political focus on Jensen Huang and Nvidia's sales practices.",
-    "direction": "negative",
-    "timeframe": "days",
-    "confidence": "high",
-    "stories": [
-     "congressional-hearings-and-political-scrutiny",
+     "doj-subpoenas-china-chip-diversion",
      "chinese-entity-dealings-investigation"
     ]
    },
    {
-    "point": "Stricter AI chip export controls may disrupt near-term revenue pipelines, especially concerning China.",
-    "direction": "negative",
-    "timeframe": "weeks",
+    "text": "Long term shareholders should monitor these regulatory battles as the business navigates new trade limits and cloud rival competition.",
+    "stories": [
+     "export-controls-strengthened",
+     "amazon-ai-chips-competition"
+    ]
+   }
+  ],
+  "model": "gemini-3.8-flash",
+  "written_at": "2026-12-02T11:43:25.882088+00:00",
+  "price": 156.67,
+  "reason": "new important news"
+ },
+ "outlook": {
+  "summary": "Nvidia is facing intense political and regulatory scrutiny regarding its chip sales to China and CEO Jensen Huang's leadership. Despite these headwinds, the company is still reporting rapid revenue growth, but rising competition and stricter export controls are adding pressure.",
+  "what_next": [
+   {
+    "point": "Jensen Huang's testimony before Congress will be closely watched for details on how Nvidia plans to prevent chip diversion to China.",
+    "direction": "mixed",
+    "timeframe": "days",
     "confidence": "high",
     "stories": [
+     "congressional-hearings-and-political-scrutiny",
      "export-controls-strengthened",
      "chinese-entity-dealings-investigation"
     ]
    },
    {
-    "point": "A potential federal stake and administration support for Huang could bolster investor confidence.",
-    "direction": "positive",
+    "point": "The DOJ's subpoenas and the ongoing investigation into chip sales tied to China could lead to further regulatory action or fines.",
+    "direction": "negative",
     "timeframe": "weeks",
     "confidence": "medium",
     "stories": [
-     "us-government-stake-proposal",
-     "jensen-huang-reappointment-criticism"
+     "doj-subpoenas-china-chip-diversion",
+     "chinese-entity-dealings-investigation"
     ]
    },
    {
-    "point": "New competition from Amazon's Trainium chips will test Nvidia's market dominance.",
+    "point": "Growing competition from Amazon's Trainium chips and AMD's expanded server systems may challenge Nvidia's market dominance.",
     "direction": "negative",
     "timeframe": "months",
     "confidence": "high",
     "stories": [
-     "amazon-ai-chips-competition"
+     "amazon-ai-chips-competition",
+     "amd-ai-systems-competition"
+    ]
+   },
+   {
+    "point": "Reports that Donald Trump is considering a federal purchase of Nvidia equity could provide a significant boost to the stock if realized.",
+    "direction": "positive",
+    "timeframe": "weeks",
+    "confidence": "low",
+    "stories": [
+     "us-government-stake-proposal"
     ]
    }
   ],
   "drivers": [
    {
     "name": "AI demand",
-    "status": "improving",
-    "reason": "Recent partnerships and open model releases signal continued growth in AI applications.",
+    "status": "steady",
+    "reason": "Demand remains strong, but Nvidia is becoming more selective with specialized cloud customers due to higher financing costs.",
     "stories": [
-     "nemotron-four-open-models",
-     "cerebras-inference-partnership"
+     "neocloud-customer-spending-discipline"
     ]
    },
    {
     "name": "CUDA software lock",
     "status": "steady",
-    "reason": "There are no new developments indicating a shift in CUDA's software ecosystem dominance.",
+    "reason": "There is no new information regarding the CUDA software lock in the current data.",
     "stories": []
    },
    {
     "name": "Supply lock at TSMC",
     "status": "steady",
-    "reason": "Recent news does not address Nvidia's supply chain position at TSMC.",
+    "reason": "There is no new information regarding the supply lock at TSMC in the current data.",
     "stories": []
    },
    {
     "name": "Market share",
     "status": "worsening",
-    "reason": "Amazon is entering the market by offering its Trainium chips to outside clients.",
+    "reason": "Competition is increasing from Amazon's Trainium chips and AMD's expanded server systems.",
     "stories": [
-     "amazon-ai-chips-competition"
+     "amazon-ai-chips-competition",
+     "amd-ai-systems-competition"
     ]
    },
    {
     "name": "Gross margins",
     "status": "steady",
-    "reason": "There is no recent data indicating a change in gross margins.",
+    "reason": "Gross margins remain high at 74.92%, with no immediate signs of deterioration in the current data.",
     "stories": []
    },
    {
     "name": "China",
     "status": "worsening",
-    "reason": "Stricter export rules and investigations into improper diversions complicate Nvidia's business in China.",
+    "reason": "Nvidia is facing Congressional hearings, tightened export controls, and DOJ subpoenas over potential chip diversion to China.",
     "stories": [
+     "congressional-hearings-and-political-scrutiny",
      "export-controls-strengthened",
-     "chinese-entity-dealings-investigation"
+     "chinese-entity-dealings-investigation",
+     "doj-subpoenas-china-chip-diversion"
     ]
    },
    {
     "name": "Leadership and Washington",
     "status": "worsening",
-    "reason": "Jensen Huang faces congressional hearings, and the company is dealing with internal executive probes and board shakeups.",
+    "reason": "Jensen Huang's return faces political pushback, and the company is dealing with an internal investigation and scrutiny over Trump family ties.",
     "stories": [
-     "congressional-hearings-and-political-scrutiny",
+     "jensen-huang-reappointment-criticism",
+     "trump-family-ties-criticism",
      "executive-leave-internal-investigation",
-     "board-shakeup-challenges"
+     "compliance-officer-appointment"
     ]
    }
   ],
   "bull_watch": [
-   "Confirmation of a US government stake in the company.",
-   "Strong early demand indicators from TSMC's monthly sales reports."
+   "Confirmation of a federal purchase of Nvidia equity.",
+   "A successful launch and strong demand for the new space GPUs designed with SpaceX."
   ],
   "bear_watch": [
-   "Further regulatory restrictions on chip exports.",
-   "Signs of slowing AI spending from major cloud customers like MSFT or META."
+   "Further tightening of export controls or significant fines from the DOJ regarding China chip diversion.",
+   "Amazon or AMD making significant inroads into Nvidia's AI chip market share."
   ],
   "model": "gemini-3.1-pro-preview",
-  "written_at": "2026-12-02T10:56:49.010207+00:00",
+  "written_at": "2026-12-02T11:43:25.882088+00:00",
   "price": 156.67,
-  "reason": "daily update"
+  "reason": "high importance news"
  },
  "outlook_count": {
-  "2026-12-02": 1
+  "2026-12-02": 2
  },
  "drivers": [
   "AI demand",
@@ -13350,16 +13722,16 @@
  "usage": {
   "today": {
    "date": "2026-12-02",
-   "runs": 1,
-   "ai_tokens": 13024,
-   "filtered_headlines": 5,
-   "briefs_written": 1
+   "runs": 2,
+   "ai_tokens": 23010,
+   "filtered_headlines": 9,
+   "briefs_written": 2
   }
  },
  "errors": [],
  "ai_budget": {
   "daily": 150000,
-  "used_today": 13024,
-  "used_pct": 8.7
+  "used_today": 23010,
+  "used_pct": 15.3
  }
 }
