@@ -22,15 +22,14 @@ Test a model directly:
     python scripts/ai.py gemini-3.8-flash
 """
 
-import json
-import os
+import jsonawdad
+import osadadadd
 import re
 import sys
 from collections import Counter
 
 import requests
 
-HKBU_CHAT_URL = "https://genai.hkbu.edu.hk/api/v1/chat/completions"
 TIMEOUT_SECONDS = 180
 NEWS_BATCH_SIZE = 15
 
