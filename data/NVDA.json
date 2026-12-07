@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-07T04:18:12.172241+00:00",
+ "updated_at": "2026-12-07T19:41:03.616939+00:00",
  "daily_done": "2026-12-07",
  "market": {
-  "is_open": false,
-  "session": "overnight",
+  "is_open": true,
+  "session": "regular",
   "holiday": null,
-  "checked": "2026-12-07T04:18:12.169104+00:00"
+  "checked": "2026-12-07T19:41:03.614714+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -21,31 +21,31 @@
   "ipo": "1999-01-22"
  },
  "quote": {
-  "price": 138.81,
-  "change": -11.76,
-  "change_pct": -7.8103,
-  "high": 141.18,
-  "low": 136.51,
-  "open": 140.05,
-  "prev_close": 150.57,
-  "time": "2026-12-04T21:00:00+00:00"
+  "price": 129.33,
+  "change": -9.48,
+  "change_pct": -6.8295,
+  "high": 133.375,
+  "low": 126.54,
+  "open": 133.375,
+  "prev_close": 138.81,
+  "time": "2026-12-07T19:40:51+00:00"
  },
  "range_52w": {
   "high": 243.37,
   "low": 124.5,
-  "position_pct": 12.0,
-  "from_high_pct": -43.0
+  "position_pct": 4.1,
+  "from_high_pct": -46.9
  },
  "benchmarks": {
   "QQQ": {
-   "price": 654.41,
-   "change_pct": -2.6407,
-   "relative_pct": -5.17
+   "price": 642.11,
+   "change_pct": -1.8796,
+   "relative_pct": -4.95
   },
   "SOXX": {
-   "price": 137.6,
-   "change_pct": -6.5852,
-   "relative_pct": -1.23
+   "price": 131.46,
+   "change_pct": -4.4622,
+   "relative_pct": -2.37
   }
  },
  "benchmark_names": {
@@ -54,25 +54,25 @@
  },
  "peers": {
   "AMD": {
-   "price": 451.14,
-   "change_pct": -8.0113
+   "price": 427.32,
+   "change_pct": -5.28
   },
   "AVGO": {
-   "price": 317.18,
-   "change_pct": -7.8179
+   "price": 309.06,
+   "change_pct": -2.5601
   },
   "TSM": {
-   "price": 358.41,
-   "change_pct": -4.6909
+   "price": 340.45,
+   "change_pct": -5.011
   },
   "GOOGL": {
-   "price": 285.39,
-   "change_pct": -2.1665
+   "price": 288.77,
+   "change_pct": 1.1843
   }
  },
  "valuation": {
   "forward_eps": 15.68,
-  "forward_pe": 8.9,
+  "forward_pe": 8.2,
   "next_fiscal_year_end": "2028-01-25",
   "next_year_eps": 16.61141,
   "next_year_revision_30d_pct": 5.73,
@@ -80,7 +80,7 @@
   "peg": 0.11394086309553893,
   "fcf_yield_pct": 4.45,
   "ev_ebitda": 12.179277241419374,
-  "target_upside_pct": 84.3,
+  "target_upside_pct": 97.8,
   "target_last_month_avg": 236.67,
   "target_last_month_count": 27
  },
@@ -187,8 +187,8 @@
   },
   {
    "date": "2026-12-07",
-   "price": 138.81,
-   "forward_pe": 8.9
+   "price": 129.33,
+   "forward_pe": 8.2
   }
  ],
  "estimates": {
@@ -4245,6 +4245,10 @@
     [
      "2026-12-04",
      654.41
+    ],
+    [
+     "2026-12-07",
+     642.11
     ]
    ],
    "SOXX": [
@@ -4703,6 +4707,10 @@
     [
      "2026-12-04",
      137.6
+    ],
+    [
+     "2026-12-07",
+     131.46
     ]
    ]
   }
@@ -8749,8 +8757,14 @@
     "published": "2026-12-06T22:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "5d84e61a1bab": {
     "id": "5d84e61a1bab",
@@ -8762,8 +8776,14 @@
     "published": "2026-12-06T22:06:25+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4a125aa4910d": {
     "id": "4a125aa4910d",
@@ -8794,8 +8814,14 @@
     "published": "2026-12-06T21:28:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e629708d9f54": {
     "id": "e629708d9f54",
@@ -8807,8 +8833,14 @@
     "published": "2026-12-06T21:04:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ddf03d0cfc8b": {
     "id": "ddf03d0cfc8b",
@@ -8820,8 +8852,14 @@
     "published": "2026-12-06T20:35:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "9a58fb99c113": {
     "id": "9a58fb99c113",
@@ -8852,8 +8890,14 @@
     "published": "2026-12-06T20:12:30+00:00",
     "provider": "google",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4ad5dd73739b": {
     "id": "4ad5dd73739b",
@@ -8884,8 +8928,14 @@
     "published": "2026-12-06T19:30:06+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "1d233030fc16": {
     "id": "1d233030fc16",
@@ -8897,8 +8947,14 @@
     "published": "2026-12-06T15:53:58+00:00",
     "provider": "google",
     "first_seen": "2026-12-06T22:45:52.199289+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "bf16a8919fd5": {
     "id": "bf16a8919fd5",
@@ -8911,7 +8967,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9e3c67026c05": {
     "id": "9e3c67026c05",
@@ -8943,7 +8999,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "810117566493": {
     "id": "810117566493",
@@ -8975,7 +9031,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3d6b9ea21d8e": {
     "id": "3d6b9ea21d8e",
@@ -8988,7 +9044,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c23aea9911bd": {
     "id": "c23aea9911bd",
@@ -9001,7 +9057,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1559e339a50f": {
     "id": "1559e339a50f",
@@ -9014,7 +9070,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "adb1f12df536": {
     "id": "adb1f12df536",
@@ -9027,7 +9083,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "bc55228fa0a8": {
     "id": "bc55228fa0a8",
@@ -9040,7 +9096,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "75bebc971950": {
     "id": "75bebc971950",
@@ -9072,7 +9128,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "ab50dd636c50": {
     "id": "ab50dd636c50",
@@ -9085,7 +9141,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "fee719af997f": {
     "id": "fee719af997f",
@@ -9117,7 +9173,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "afd9a982bb91": {
     "id": "afd9a982bb91",
@@ -9130,7 +9186,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "5bc3ff6a8cad": {
     "id": "5bc3ff6a8cad",
@@ -9143,7 +9199,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "14e419f224a2": {
     "id": "14e419f224a2",
@@ -9155,6 +9211,385 @@
     "published": "2026-12-06T23:00:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-07T04:18:12.172241+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "11d8a32e3e9e": {
+    "id": "11d8a32e3e9e",
+    "headline": "Nvidia's Secret China Deal Promised to Keep Key Technology Out of America: CBS",
+    "summary": "Nvidia (NASDAQ:NVDA) struck a confidential deal with Beijing in 2020 to secure its $6.9 billion acquisition of Israeli networking company Mellanox, promising not to bring critical technology to the United States, Nvidia’s top lawyer disclosed to Congress last week. China...",
+    "source": "Yahoo Finance",
+    "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63932685/nvidia-secret-china-mellanox-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:30:09+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "dffb62543bcd": {
+    "id": "dffb62543bcd",
+    "headline": "Why Micron Stock Just Dropped",
+    "summary": "Wall Street just sounded the alarm on computer memory stocks.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/07/why-micron-stock-just-dropped/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:29:22+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "1bff53d828e6": {
+    "id": "1bff53d828e6",
+    "headline": "Ouster (OUST) Stock Just Fell With AI Stocks. Here’s What 1,000 Shares Would Be Worth at Five Wall Street Price Targets, and What Needs to Happen to Get There",
+    "summary": "Ouster (OUST) stock fell about 5% on Monday to about $30 with no company news. Five Wall Street price targets run from $45 to $75, which would turn 1,000 shares into $45,000 to $75,000.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/07/ouster-oust-stock-just-fell-with-ai-stocks-heres-what-1000-shares-would-be-worth-at-five-wall-street-price-targets-and-what-needs-to-happen-to-get-there/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:28:17+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "85e7941068b2": {
+    "id": "85e7941068b2",
+    "headline": "Bitcoin Just Had Its Worst Week Since 2022. History Says This Is What Happens Next.",
+    "summary": "Bitcoin’s past crashes have all ended in recoveries, but the road back has rarely been quick or smooth.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/07/bitcoin-just-had-its-worst-week-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:27:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "9a10f18d92f3": {
+    "id": "9a10f18d92f3",
+    "headline": "My Top 5 Stocks to Buy Before 2026 Ends",
+    "summary": "Each of these adds something different to your portfolio.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/07/my-top-5-stocks-to-buy-before-2026-ends/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:25:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "34147643f8db": {
+    "id": "34147643f8db",
+    "headline": "Wall Street Analysts Are Very Bullish on 2027. Will They Be Right?",
+    "summary": "Analysts see the S&P 500 index rising about 16%, on average, next year.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/07/wall-street-analysts-are-very-bullish-on-2027-will-they-be-right/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:24:38+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "d2da06a4c37f": {
+    "id": "d2da06a4c37f",
+    "headline": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
+    "summary": "Investors who want to bet on more Tesla downside while limiting risk can consider a bear put spread.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/5c4375ce-511b-3aed-93a1-ebc0c3955c90/this-tesla-spread-trade-pays.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:23:45+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "56fa194af0b9": {
+    "id": "56fa194af0b9",
+    "headline": "Nvidia 10-Q Delay Likely Signals New Issues, UBS Says as Wedbush Finds Comfort in AG Remarks",
+    "summary": "Nvidia's (NVDA) decision to delay its quarterly filing suggests potential new issues, UBS Securities",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-likely-192231485.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:22:31+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "bb6c571a5c04": {
+    "id": "bb6c571a5c04",
+    "headline": "Suze Orman's $62 Nvidia math reveals a costly December tax trap",
+    "summary": "Cashing out of Nvidia now could backfire badly.",
+    "source": "Yahoo Finance",
+    "url": "https://www.thestreet.com/investing/stocks/suze-orman-nvidia-stock-tax-trap?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:20:54+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "7375de6d0e1d": {
+    "id": "7375de6d0e1d",
+    "headline": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges",
+    "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-nvidia-192021448.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:20:21+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "d07f910c8fd1": {
+    "id": "d07f910c8fd1",
+    "headline": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+    "summary": "",
+    "source": "CBS News",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91d2ZMZ0tPNGNtR0tXZ3NkNldjZ2tNaWhLNWZqa014YjFjYjllRU9mRFJKZGlhaGhBak5QbExlSzJTM085TUxITHhWS0tMWXd6QzJOa3YtUTF2akdyd3FfdTctT2xVa2NxUVpVNWZMLWhUSURlRlh4bGFGNkk?oc=5",
+    "image": null,
+    "published": "2026-12-07T19:17:04+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "4ed941988390": {
+    "id": "4ed941988390",
+    "headline": "Nvidia retains 'buy' rating as UBS cuts price target to $170 after filing delay",
+    "summary": "Nvidia Corp (NASDAQ:NVDA, XETRA:NVD)'s delayed quarterly filing has led UBS to cut its price target on the chipmaker to $170 from $220 while keeping its 'buy' rating. UBS said some investors may reasonably stay on the sidelines while headlines and possible management changes play out. NVIDIA...",
+    "source": "Yahoo Finance",
+    "url": "https://www.proactiveinvestors.com/companies/news/1103092/nvidia-retains-buy-rating-as-ubs-cuts-price-target-to-170-after-filing-delay-1103092.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:15:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ab0dcbd3d490": {
+    "id": "ab0dcbd3d490",
+    "headline": "Anthropic CEO Drops Stark Warning AI Investors Need to Hear",
+    "summary": "Wall Street's biggest technology bet faces another potential complication.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-drops-stark-warning-191457849.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:14:57+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f94485414860": {
+    "id": "f94485414860",
+    "headline": "Nvidia stock sinks as a troubling new development rattles Wall Street",
+    "summary": "Delayed financial disclosure adds to investor uncertainty surrounding the semiconductor giant.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-sinks-troubling-development-191316917.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:13:16+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "eb1f9dce46c0": {
+    "id": "eb1f9dce46c0",
+    "headline": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
+    "summary": "Stock Market Today: The Dow slid Monday after Elon Musk's Tesla and SpaceX ended merger talks. Value stocks ran farther ahead of growth plays.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:12:55+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c5146fec0ce8": {
+    "id": "c5146fec0ce8",
+    "headline": "Attorney General Delivers Major Relief for Nvidia: No Evidence of Criminal Wrongdoing",
+    "summary": "Nvidia's Export Troubles Return as Attorney General Reveals Multiple Federal Probes",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/attorney-general-delivers-major-relief-191014948.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:10:14+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "fcdfcda18150": {
+    "id": "fcdfcda18150",
+    "headline": "Micron Stock Is Waiting on Buybacks. What Happens When They Come.",
+    "summary": "Micron stock is poised for a huge buyback announcement but it isn’t lifting the shares on Monday.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/d844f565-cf59-3013-b5e7-eb1a5e4ce84d/micron-stock-is-waiting-on.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:10:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "3c8526d09171": {
+    "id": "3c8526d09171",
+    "headline": "Why Advanced Micro Devices Stock Was Falling Today",
+    "summary": "Nvidia's late 10-Q filing led to a wipeout in the AI sector.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/07/why-advanced-micro-devices-stock-was-falling-today/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:09:04+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "2ba9d17f2fc9": {
+    "id": "2ba9d17f2fc9",
+    "headline": "Prediction: Broadcom Will Skyrocket After Dec. 9. Here's Why",
+    "summary": "Broadcom is one of the top players in AI computing, and the stock is on sale.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/07/prediction-broadcom-will-skyrocket-after-dec-9-here-s-why/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-07T19:09:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "f80311758420": {
+    "id": "f80311758420",
+    "headline": "How China Exploited a Loophole to Access Nvidia Chips and American Money",
+    "summary": "",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVBlUmNpSkFXZmd4U1VPTFE4MUZLQlNONlI0eFVJZzBwa2FScTgtVzVGLXNyVGJZWmNMUWEtMU1WeXJucEdZaTQzQThhd1RJMGVuYWpVWlN2NWlWWkJwejVKZFFyMmZXRDE5MmkwTUZFZllwTGZOSXVTemcwUjE0Yk5YY05FaU9pRUF2M3BxaEIyc3ppallWdDBGdFE?oc=5",
+    "image": null,
+    "published": "2026-12-07T18:07:03+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "6a89e3e1e49b": {
+    "id": "6a89e3e1e49b",
+    "headline": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
+    "image": null,
+    "published": "2026-12-07T17:59:15+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "a450ffa1327d": {
+    "id": "a450ffa1327d",
+    "headline": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+    "summary": "",
+    "source": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUJhNmZ3NWFsZDJFTTg4cEtTWkNyLVBzdTBnSG9RTFRWVUNxVTFYdi1hOUUyVXRJNXh4LVJKaUI1Nk9uQnE5SUFSSWJZS2I4OFhHWG1TY3NRVGtXSUFDNHhGZWtiMEk2NWtYazdkMVMxQzFydmdUSGw4SzJoWkVCLU0wVm5EME13UmFhMjNjWlpYekRCeHljaWdqcFREVmVwRGQzYkJHR3JKdXZrNnNoalpSMA?oc=5",
+    "image": null,
+    "published": "2026-12-07T16:53:22+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "83f8bb3fc4d0": {
+    "id": "83f8bb3fc4d0",
+    "headline": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
+    "summary": "",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
+    "image": null,
+    "published": "2026-12-07T14:24:43+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "c8e902d942f7": {
+    "id": "c8e902d942f7",
+    "headline": "DOJ investigating Alice Huang for potential foreign agent violations, sources say",
+    "summary": "",
+    "source": "CBS News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0laelRiamZqYnZqWVRJaEFmMW04TE5lT29EN3RlcVM0WnZJc1pGRlo0YTF0VlJhTGZrZFFmT2tobk5ER3d3b1IwSG9rUHVBUTVzZURnR3JXODgyS2JnTGJQdnpBODNqNXVaSktfOVlaV2dSbVk1a1hqTTZhVzEwNjV5ZkNYOWQ3eklXNXlTOTRsc1VTcnJjc1hhUUJENWl3YjZyQ3hxVWR3QQ?oc=5",
+    "image": null,
+    "published": "2026-12-06T23:30:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "9b91b652bb09": {
+    "id": "9b91b652bb09",
+    "headline": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUc0Q2NGOUFKcW9GNEVOU2JFY1cyTGRudHNrc0VMT3dVRURCMnByRzBpc3pXV2ZkOHA1cVM3U0tZU0NDU0xqcHJrX3g3UUcyTTZ5bzdua3loVzNJeE1oNnJpcXhhcTRNVG1uZUF1eGs3Q0dFS1UxWUVZQTIyeXAwRDB4MzBxVHM?oc=5",
+    "image": null,
+    "published": "2026-12-06T20:36:32+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-07T19:41:03.616939+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -9250,7 +9685,7 @@
       "published": "2026-11-30T17:52:48+00:00"
      }
     ],
-    "score": 70.6
+    "score": 69.32
    },
    {
     "key": "chinese-entity-dealings-investigation",
@@ -9283,7 +9718,7 @@
       "published": "2026-12-01T08:30:21+00:00"
      }
     ],
-    "score": 28.49
+    "score": 27.21
    },
    {
     "key": "export-controls-strengthened",
@@ -9322,7 +9757,7 @@
       "published": "2026-11-30T15:42:47+00:00"
      }
     ],
-    "score": 27.9
+    "score": 26.62
    },
    {
     "key": "us-government-stake-proposal",
@@ -9349,7 +9784,7 @@
       "published": "2026-12-01T11:54:55+00:00"
      }
     ],
-    "score": 27.12
+    "score": 25.84
    },
    {
     "key": "doj-subpoenas-china-chip-diversion",
@@ -9370,7 +9805,7 @@
       "published": "2026-12-02T11:15:57+00:00"
      }
     ],
-    "score": 22.58
+    "score": 21.3
    },
    {
     "key": "amazon-ai-chips-competition",
@@ -9391,7 +9826,7 @@
       "published": "2026-11-30T18:22:12+00:00"
      }
     ],
-    "score": 21.17
+    "score": 20.0
    },
    {
     "key": "space-gpu-spacex-launch",
@@ -9424,7 +9859,7 @@
       "published": "2026-12-01T10:00:01+00:00"
      }
     ],
-    "score": 15.39
+    "score": 14.11
    },
    {
     "key": "trump-family-ties-criticism",
@@ -9451,7 +9886,7 @@
       "published": "2026-11-30T16:00:22+00:00"
      }
     ],
-    "score": 14.5
+    "score": 13.21
    },
    {
     "key": "jensen-huang-reappointment-criticism",
@@ -9472,7 +9907,7 @@
       "published": "2026-12-01T01:30:06+00:00"
      }
     ],
-    "score": 13.77
+    "score": 12.48
    },
    {
     "key": "nemotron-four-open-models",
@@ -9499,7 +9934,7 @@
       "published": "2026-12-01T10:00:01+00:00"
      }
     ],
-    "score": 12.63
+    "score": 11.35
    },
    {
     "key": "amd-ai-systems-competition",
@@ -9520,7 +9955,7 @@
       "published": "2026-12-02T11:23:14+00:00"
      }
     ],
-    "score": 12.59
+    "score": 11.31
    },
    {
     "key": "three-month-stock-drop",
@@ -9541,7 +9976,7 @@
       "published": "2026-12-02T10:29:02+00:00"
      }
     ],
-    "score": 12.51
+    "score": 11.23
    },
    {
     "key": "neocloud-customer-spending-discipline",
@@ -9562,7 +9997,7 @@
       "published": "2026-12-02T10:05:26+00:00"
      }
     ],
-    "score": 12.48
+    "score": 11.2
    },
    {
     "key": "compliance-officer-appointment",
@@ -9589,7 +10024,7 @@
       "published": "2026-11-30T14:06:00+00:00"
      }
     ],
-    "score": 11.86
+    "score": 10.58
    },
    {
     "key": "executive-leave-internal-investigation",
@@ -9610,7 +10045,7 @@
       "published": "2026-12-02T00:04:00+00:00"
      }
     ],
-    "score": 11.65
+    "score": 10.36
    },
    {
     "key": "board-shakeup-challenges",
@@ -9631,7 +10066,7 @@
       "published": "2026-12-01T23:00:00+00:00"
      }
     ],
-    "score": 11.56
+    "score": 10.28
    },
    {
     "key": "cerebras-inference-partnership",
@@ -9652,7 +10087,7 @@
       "published": "2026-12-01T18:23:26+00:00"
      }
     ],
-    "score": 11.17
+    "score": 9.89
    },
    {
     "key": "ai-chip-rental-prices-decline",
@@ -9673,7 +10108,7 @@
       "published": "2026-12-01T02:41:36+00:00"
      }
     ],
-    "score": 9.87
+    "score": 8.58
    },
    {
     "key": "ai-inference-market-transition",
@@ -9715,7 +10150,7 @@
       "published": "2026-12-02T11:34:45+00:00"
      }
     ],
-    "score": 2.61
+    "score": 1.32
    },
    {
     "key": "lt-technology-medical-digital-twin",
@@ -9736,7 +10171,7 @@
       "published": "2026-12-02T10:45:00+00:00"
      }
     ],
-    "score": 2.54
+    "score": 1.25
    },
    {
     "key": "twenty-trillion-valuation-prediction",
@@ -9757,7 +10192,7 @@
       "published": "2026-12-02T10:32:01+00:00"
      }
     ],
-    "score": 2.52
+    "score": 1.24
    },
    {
     "key": "hpe-ai-agent-management-tools",
@@ -9778,7 +10213,7 @@
       "published": "2026-12-02T10:05:37+00:00"
      }
     ],
-    "score": 2.48
+    "score": 1.2
    },
    {
     "key": "aerial-sense-cellular-networking",
@@ -9799,7 +10234,7 @@
       "published": "2026-12-01T19:05:35+00:00"
      }
     ],
-    "score": 1.23
+    "score": -0.05
    },
    {
     "key": "crowdstrike-partnership-expansion",
@@ -9820,7 +10255,7 @@
       "published": "2026-12-01T11:19:59+00:00"
      }
     ],
-    "score": 0.59
+    "score": -0.7
    },
    {
     "key": "trump-praises-blackwell-chips",
@@ -9841,7 +10276,7 @@
       "published": "2026-12-01T02:30:06+00:00"
      }
     ],
-    "score": -0.15
+    "score": -1.43
    },
    {
     "key": "retail-investor-inflows",
@@ -10447,9 +10882,9 @@
  "usage": {
   "today": {
    "date": "2026-12-07",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 4,
+   "filtered_headlines": 13,
    "briefs_written": 0
   }
  },
