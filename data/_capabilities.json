@@ -1,82 +1,82 @@
 {
  "finnhub.market_status": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T19:41:03.614733+00:00"
+   "_all": "2026-12-08T02:53:30.009233+00:00"
   }
  },
  "finnhub.quote": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T19:41:04.585504+00:00"
+   "_all": "2026-12-08T02:53:30.451562+00:00"
   }
  },
  "finnhub.profile": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:12.873073+00:00"
+   "_all": "2026-12-08T02:53:30.523121+00:00"
   }
  },
  "finnhub.basic_financials": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:12.982058+00:00"
+   "_all": "2026-12-08T02:53:30.597494+00:00"
   }
  },
  "fmp.ratios_ttm": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:13.366261+00:00"
+   "_all": "2026-12-08T02:53:30.799550+00:00"
   }
  },
  "fmp.key_metrics_ttm": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:13.450480+00:00"
+   "_all": "2026-12-08T02:53:30.846736+00:00"
   }
  },
  "fmp.quarterly_income": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:13.535222+00:00"
+   "_all": "2026-12-08T02:53:30.894053+00:00"
   }
  },
  "finnhub.recommendation_trends": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:13.626105+00:00"
+   "_all": "2026-12-08T02:53:30.950904+00:00"
   }
  },
  "fmp.grades_consensus": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:13.708884+00:00"
+   "_all": "2026-12-08T02:53:30.996560+00:00"
   }
  },
  "fmp.latest_grades": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:13.802717+00:00"
+   "_all": "2026-12-08T02:53:31.053804+00:00"
   }
  },
  "finnhub.upgrades_downgrades": {
@@ -87,66 +87,66 @@
  },
  "fmp.price_target_consensus": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.190923+00:00"
+   "_all": "2026-12-08T02:53:31.097359+00:00"
   }
  },
  "fmp.price_target_summary": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.273673+00:00"
+   "_all": "2026-12-08T02:53:31.141594+00:00"
   }
  },
  "finnhub.earnings_calendar": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:15.221278+00:00"
+   "_all": "2026-12-08T02:53:31.730490+00:00"
   }
  },
  "finnhub.earnings_history": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.453096+00:00"
+   "_all": "2026-12-08T02:53:31.279487+00:00"
   }
  },
  "finnhub.insider_transactions": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.579580+00:00"
+   "_all": "2026-12-08T02:53:31.360757+00:00"
   }
  },
  "finnhub.insider_sentiment": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.663067+00:00"
+   "_all": "2026-12-08T02:53:31.414524+00:00"
   }
  },
  "fmp.analyst_estimates": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.748221+00:00"
+   "_all": "2026-12-08T02:53:31.460401+00:00"
   }
  },
  "fmp.price_history": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:14.837128+00:00"
+   "_all": "2026-12-08T02:53:31.512294+00:00"
   }
  },
  "fmp.price_history_etf": {
@@ -162,54 +162,54 @@
  },
  "finnhub.company_news": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T19:41:04.704641+00:00"
+   "_all": "2026-12-08T02:53:33.506912+00:00"
   }
  },
  "fmp.news": {
   "status": "plan_limited",
-  "checked": "2026-11-30",
+  "checked": "2026-12-08",
   "v": 3,
   "note": "402 Restricted Endpoint: This endpoint is not available under your current subscription please visit our subscription page to upgrade your plan at https://finan"
  },
  "finnhub.market_news": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-07T04:18:38.749000+00:00"
+   "_all": "2026-12-08T02:54:04.376737+00:00"
   }
  },
  "rss.yahoo": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "NVDA": "2026-12-07T19:41:04.871161+00:00"
+   "NVDA": "2026-12-08T02:53:35.298233+00:00"
   }
  },
  "rss.google": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "NVDA": "2026-12-07T19:41:05.406078+00:00"
+   "NVDA": "2026-12-08T02:53:35.839299+00:00"
   }
  },
  "alphavantage.daily": {
   "status": "ok",
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "v": 3,
   "last_ok": {
-   "QQQ": "2026-12-07T04:18:15.406791+00:00",
-   "SOXX": "2026-12-07T04:18:16.987912+00:00"
+   "QQQ": "2026-12-08T02:53:31.898377+00:00",
+   "SOXX": "2026-12-08T02:53:33.443994+00:00"
   }
  },
  "alphavantage.news": {
   "status": "plan_limited",
-  "checked": "2026-11-30",
+  "checked": "2026-12-08",
   "v": 3,
   "note": "Thank you for using Alpha Vantage! This is a premium endpoint. You may subscribe to any of the premium plans at https://www.alphavantage.co/premium/ to instantl"
  }
