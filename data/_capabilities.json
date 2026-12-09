@@ -1,152 +1,152 @@
 {
  "finnhub.market_status": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T23:59:05.029810+00:00"
+   "_all": "2026-12-09T07:42:36.191517+00:00"
   }
  },
  "finnhub.quote": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T23:59:05.613866+00:00"
+   "_all": "2026-12-09T07:42:36.633602+00:00"
   }
  },
  "finnhub.profile": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.523121+00:00"
+   "_all": "2026-12-09T07:42:36.707834+00:00"
   }
  },
  "finnhub.basic_financials": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.597494+00:00"
+   "_all": "2026-12-09T07:42:36.776047+00:00"
   }
  },
  "fmp.ratios_ttm": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.799550+00:00"
+   "_all": "2026-12-09T07:42:36.983541+00:00"
   }
  },
  "fmp.key_metrics_ttm": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.846736+00:00"
+   "_all": "2026-12-09T07:42:37.036592+00:00"
   }
  },
  "fmp.quarterly_income": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.894053+00:00"
+   "_all": "2026-12-09T07:42:37.090536+00:00"
   }
  },
  "finnhub.recommendation_trends": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.950904+00:00"
+   "_all": "2026-12-09T07:42:37.157006+00:00"
   }
  },
  "fmp.grades_consensus": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:30.996560+00:00"
+   "_all": "2026-12-09T07:42:37.207018+00:00"
   }
  },
  "fmp.latest_grades": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.053804+00:00"
+   "_all": "2026-12-09T07:42:37.271662+00:00"
   }
  },
  "finnhub.upgrades_downgrades": {
   "status": "plan_limited",
-  "checked": "2026-12-01",
+  "checked": "2026-12-09",
   "v": 3,
   "note": "403 {\"error\":\"You don't have access to this resource.\"}"
  },
  "fmp.price_target_consensus": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.097359+00:00"
+   "_all": "2026-12-09T07:42:37.390241+00:00"
   }
  },
  "fmp.price_target_summary": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.141594+00:00"
+   "_all": "2026-12-09T07:42:37.439627+00:00"
   }
  },
  "finnhub.earnings_calendar": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.730490+00:00"
+   "_all": "2026-12-09T07:42:38.179966+00:00"
   }
  },
  "finnhub.earnings_history": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.279487+00:00"
+   "_all": "2026-12-09T07:42:37.563661+00:00"
   }
  },
  "finnhub.insider_transactions": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.360757+00:00"
+   "_all": "2026-12-09T07:42:37.679510+00:00"
   }
  },
  "finnhub.insider_sentiment": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.414524+00:00"
+   "_all": "2026-12-09T07:42:37.755633+00:00"
   }
  },
  "fmp.analyst_estimates": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.460401+00:00"
+   "_all": "2026-12-09T07:42:37.807660+00:00"
   }
  },
  "fmp.price_history": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T02:53:31.512294+00:00"
+   "_all": "2026-12-09T07:42:37.865179+00:00"
   }
  },
  "fmp.price_history_etf": {
@@ -156,16 +156,16 @@
  },
  "fmp.press_releases": {
   "status": "plan_limited",
-  "checked": "2026-12-01",
+  "checked": "2026-12-09",
   "v": 3,
   "note": "402 Restricted Endpoint: This endpoint is not available under your current subscription please visit our subscription page to upgrade your plan at https://finan"
  },
  "finnhub.company_news": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T23:59:07.472490+00:00"
+   "_all": "2026-12-09T07:42:38.253948+00:00"
   }
  },
  "fmp.news": {
@@ -176,26 +176,26 @@
  },
  "finnhub.market_news": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "_all": "2026-12-08T23:59:28.031737+00:00"
+   "_all": "2026-12-09T07:42:59.227521+00:00"
   }
  },
  "rss.yahoo": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "NVDA": "2026-12-08T23:59:07.562203+00:00"
+   "NVDA": "2026-12-09T07:42:38.592445+00:00"
   }
  },
  "rss.google": {
   "status": "ok",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "v": 3,
   "last_ok": {
-   "NVDA": "2026-12-08T23:59:08.106363+00:00"
+   "NVDA": "2026-12-09T07:42:39.021814+00:00"
   }
  },
  "alphavantage.daily": {
