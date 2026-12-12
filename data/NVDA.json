@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-12T05:54:48.231568+00:00",
+ "updated_at": "2026-12-12T06:28:17.549129+00:00",
  "daily_done": "2026-12-12",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-12-12T05:54:48.229580+00:00"
+  "checked": "2026-12-12T06:28:17.544746+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -10228,8 +10228,14 @@
     "published": "2026-12-11T11:59:14+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7f8e7cac6cc7": {
     "id": "7f8e7cac6cc7",
@@ -10241,8 +10247,14 @@
     "published": "2026-12-11T11:50:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "0dd1d9bb784d": {
     "id": "0dd1d9bb784d",
@@ -10254,8 +10266,14 @@
     "published": "2026-12-11T11:37:32+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "25c238c3dd35": {
     "id": "25c238c3dd35",
@@ -10362,8 +10380,14 @@
     "published": "2026-12-11T11:13:51+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "323cb380662c": {
     "id": "323cb380662c",
@@ -10413,8 +10437,14 @@
     "published": "2026-12-11T11:10:40+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8de96cf2ae06": {
     "id": "8de96cf2ae06",
@@ -10426,8 +10456,14 @@
     "published": "2026-12-11T11:08:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e2539a448da9": {
     "id": "e2539a448da9",
@@ -10439,8 +10475,14 @@
     "published": "2026-12-11T11:06:56+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a29b4181eabd": {
     "id": "a29b4181eabd",
@@ -10471,8 +10513,14 @@
     "published": "2026-12-11T02:42:20+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "83208bd5ff07": {
     "id": "83208bd5ff07",
@@ -10484,8 +10532,14 @@
     "published": "2026-12-10T20:31:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e3420662851f": {
     "id": "e3420662851f",
@@ -10497,8 +10551,14 @@
     "published": "2026-12-10T16:44:48+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "14b4babe2594": {
     "id": "14b4babe2594",
@@ -10510,8 +10570,14 @@
     "published": "2026-12-10T11:58:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "cfdf1456113b": {
     "id": "cfdf1456113b",
@@ -10523,8 +10589,14 @@
     "published": "2026-12-10T00:38:14+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "602e514c2c94": {
     "id": "602e514c2c94",
@@ -10536,8 +10608,14 @@
     "published": "2026-12-08T11:51:46+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "5ffd4a9c31d7": {
     "id": "5ffd4a9c31d7",
@@ -10549,8 +10627,14 @@
     "published": "2026-12-06T04:07:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "2a4fc007ccec": {
     "id": "2a4fc007ccec",
@@ -10601,7 +10685,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0dac0a0ecf1c": {
     "id": "0dac0a0ecf1c",
@@ -10614,7 +10698,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "21602c0743a7": {
     "id": "21602c0743a7",
@@ -10627,7 +10711,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "262e2e6c29c5": {
     "id": "262e2e6c29c5",
@@ -10659,7 +10743,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8a8771eb6979": {
     "id": "8a8771eb6979",
@@ -10672,7 +10756,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "72aeddef2076": {
     "id": "72aeddef2076",
@@ -10685,7 +10769,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "72bddb1e8895": {
     "id": "72bddb1e8895",
@@ -10698,7 +10782,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "98265fa3b9e7": {
     "id": "98265fa3b9e7",
@@ -10730,7 +10814,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "dadc29e2f16a": {
     "id": "dadc29e2f16a",
@@ -10743,7 +10827,7 @@
     "provider": "google",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "767c8eec0517": {
     "id": "767c8eec0517",
@@ -10756,7 +10840,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "42911668fe49": {
     "id": "42911668fe49",
@@ -10769,7 +10853,7 @@
     "provider": "google",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "66f6888c4bb0": {
     "id": "66f6888c4bb0",
@@ -10782,7 +10866,7 @@
     "provider": "google",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9854c00f5b24": {
     "id": "9854c00f5b24",
@@ -10795,7 +10879,7 @@
     "provider": "google",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "547e494e2439": {
     "id": "547e494e2439",
@@ -10808,7 +10892,7 @@
     "provider": "google",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "478ab13e3d37": {
     "id": "478ab13e3d37",
@@ -10820,6 +10904,32 @@
     "published": "2026-12-08T19:56:45+00:00",
     "provider": "google",
     "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "a2922cf1f506": {
+    "id": "a2922cf1f506",
+    "headline": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+    "summary": "During an interview with CNBC, Ives said concerns around Nvidia, financing challenges and the pullback in data center projects have created a volatile environment for AI stocks.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-12T05:57:57+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T06:28:17.549129+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ead522104382": {
+    "id": "ead522104382",
+    "headline": "Nvidia Lays Out Internal Failures in Communications and Controls",
+    "summary": "",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFpEY2hoZUR0V3B0djdlc1NvUG9DU0Raakc2NFN5N1M5TVE1MUpUckNValN1VnlPaDNNeTctRDBtRTV1RjdYbktWM0pQM2FDTTM5Mmk1ZFA2aEh6RVJVY0x6cHBBQmUwNnBzMDdxWElWSmdmbGRpeEttbzlJZFcyQkFR?oc=5",
+    "image": null,
+    "published": "2026-12-08T08:00:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T06:28:17.549129+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -10850,6 +10960,15 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
     "published": "2026-12-11T22:09:11+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "a072c857b0e8",
+    "headline": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
+    "summary": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+    "published": "2026-12-11T22:01:44+00:00",
     "provider": "finnhub"
    },
    {
@@ -11003,15 +11122,6 @@
     "source": "CNBC",
     "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
     "published": "2026-12-11T14:01:50+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "0d70d246863c",
-    "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
-    "summary": "We want to lighten up on stocks that could struggle with higher rates in 2027.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html",
-    "published": "2026-12-11T13:47:45+00:00",
     "provider": "finnhub"
    }
   ]
@@ -11404,7 +11514,7 @@
  "usage": {
   "today": {
    "date": "2026-12-12",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
    "filtered_headlines": 4,
    "briefs_written": 0
