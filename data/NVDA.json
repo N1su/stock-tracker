@@ -2,50 +2,50 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-11T12:02:57.089105+00:00",
- "daily_done": "2026-12-11",
+ "updated_at": "2026-12-12T05:54:48.231568+00:00",
+ "daily_done": "2026-12-12",
  "market": {
   "is_open": false,
-  "session": "pre-market",
+  "session": null,
   "holiday": null,
-  "checked": "2026-12-11T12:02:57.087336+00:00"
+  "checked": "2026-12-12T05:54:48.229580+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
   "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
   "industry": "Semiconductors",
   "exchange": "NASDAQ NMS - GLOBAL MARKET",
-  "market_cap_musd": 3026237.1668789564,
+  "market_cap_musd": 3060719.992561681,
   "shares_out_m": 24100.0,
   "website": "https://www.nvidia.com",
   "ipo": "1999-01-22"
  },
  "quote": {
-  "price": 125.57,
-  "change": -7.25,
-  "change_pct": -5.4585,
-  "high": 132.89,
-  "low": 125.08,
-  "open": 130.735,
-  "prev_close": 132.82,
-  "time": "2026-12-10T21:00:00+00:00"
+  "price": 127.53,
+  "change": 1.96,
+  "change_pct": 1.5609,
+  "high": 128.92,
+  "low": 123.88,
+  "open": 125.345,
+  "prev_close": 125.57,
+  "time": "2026-12-11T21:00:00+00:00"
  },
  "range_52w": {
   "high": 243.37,
   "low": 124.5,
-  "position_pct": 0.9,
-  "from_high_pct": -48.4
+  "position_pct": 2.5,
+  "from_high_pct": -47.6
  },
  "benchmarks": {
   "QQQ": {
-   "price": 632.6,
-   "change_pct": -3.2263,
-   "relative_pct": -2.23
+   "price": 640.57,
+   "change_pct": 1.2599,
+   "relative_pct": 0.3
   },
   "SOXX": {
-   "price": 128.74,
-   "change_pct": -5.024,
-   "relative_pct": -0.43
+   "price": 133.75,
+   "change_pct": 3.8916,
+   "relative_pct": -2.33
   }
  },
  "benchmark_names": {
@@ -54,35 +54,35 @@
  },
  "peers": {
   "AMD": {
-   "price": 407.45,
-   "change_pct": -6.943
+   "price": 420.28,
+   "change_pct": 3.1489
   },
   "AVGO": {
-   "price": 322.66,
-   "change_pct": 1.9882
+   "price": 350.8,
+   "change_pct": 8.7213
   },
   "TSM": {
-   "price": 324.26,
-   "change_pct": -5.0288
+   "price": 330.97,
+   "change_pct": 2.0693
   },
   "GOOGL": {
-   "price": 271.98,
-   "change_pct": -3.7375
+   "price": 268.85,
+   "change_pct": -1.1508
   }
  },
  "valuation": {
-  "forward_eps": 15.6,
-  "forward_pe": 8.0,
+  "forward_eps": 15.62,
+  "forward_pe": 8.2,
   "next_fiscal_year_end": "2028-01-25",
-  "next_year_eps": 16.43864,
+  "next_year_eps": 16.43859,
   "next_year_revision_30d_pct": 4.63,
-  "pe_ttm": 14.1475,
-  "peg": 0.10307293551550192,
-  "fcf_yield_pct": 4.91,
-  "ev_ebitda": 11.004785799228472,
-  "target_upside_pct": 101.7,
-  "target_last_month_avg": 230.5,
-  "target_last_month_count": 28
+  "pe_ttm": 13.3198,
+  "peg": 0.10468178280076419,
+  "fcf_yield_pct": 4.84,
+  "ev_ebitda": 11.176044899498217,
+  "target_upside_pct": 95.4,
+  "target_last_month_avg": 231.44,
+  "target_last_month_count": 27
  },
  "valuation_history": [
   {
@@ -209,55 +209,60 @@
    "date": "2026-12-11",
    "price": 125.57,
    "forward_pe": 8.0
+  },
+  {
+   "date": "2026-12-12",
+   "price": 127.53,
+   "forward_pe": 8.2
   }
  ],
  "estimates": {
-  "fetched_on": "2026-12-11",
+  "fetched_on": "2026-12-12",
   "years": [
    {
     "fiscal_year_end": "2027-01-25",
-    "eps_avg": 9.63214,
-    "eps_low": 9.15053,
-    "eps_high": 9.91308,
-    "revenue_avg": 423319573199.0,
-    "revenue_low": 406675725066.0,
-    "revenue_high": 433081155014.0,
-    "net_income_avg": 233738807030.0,
+    "eps_avg": 9.63205,
+    "eps_low": 9.15045,
+    "eps_high": 9.91298,
+    "revenue_avg": 423320057070.0,
+    "revenue_low": 406676189913.0,
+    "revenue_high": 433081650043.0,
+    "net_income_avg": 233740480940.0,
     "analysts_eps": 33,
-    "analysts_revenue": 42
-   },
-   {
-    "fiscal_year_end": "2028-01-25",
-    "eps_avg": 16.43864,
-    "eps_low": 12.36678,
-    "eps_high": 17.43645,
-    "revenue_avg": 727198363226.0,
-    "revenue_low": 661519226217.0,
-    "revenue_high": 769678951917.0,
-    "net_income_avg": 396538113070.0,
-    "analysts_eps": 34,
     "analysts_revenue": 43
    },
    {
+    "fiscal_year_end": "2028-01-25",
+    "eps_avg": 16.43859,
+    "eps_low": 12.36674,
+    "eps_high": 17.4364,
+    "revenue_avg": 727198644179.0,
+    "revenue_low": 661519481795.0,
+    "revenue_high": 769679249283.0,
+    "net_income_avg": 396542439600.0,
+    "analysts_eps": 35,
+    "analysts_revenue": 44
+   },
+   {
     "fiscal_year_end": "2029-01-25",
-    "eps_avg": 21.88175,
-    "eps_low": 15.6829,
-    "eps_high": 25.12662,
-    "revenue_avg": 933037716986.0,
-    "revenue_low": 486734607378.0,
-    "revenue_high": 1192474671728.0,
-    "net_income_avg": 500645310340.0,
+    "eps_avg": 21.86527,
+    "eps_low": 15.67109,
+    "eps_high": 25.1077,
+    "revenue_avg": 932957108290.0,
+    "revenue_low": 486129590199.0,
+    "revenue_high": 1190992410857.0,
+    "net_income_avg": 500656251520.0,
     "analysts_eps": 21,
     "analysts_revenue": 41
    },
    {
     "fiscal_year_end": "2030-01-25",
     "eps_avg": 28.18918,
-    "eps_low": 20.40922,
-    "eps_high": 31.80713,
+    "eps_low": 20.38906,
+    "eps_high": 31.77902,
     "revenue_avg": 1076047730143.0,
-    "revenue_low": 847601850004.0,
-    "revenue_high": 1182282896538.0,
+    "revenue_low": 847010102044.0,
+    "revenue_high": 1181457493087.0,
     "net_income_avg": 691029558520.0,
     "analysts_eps": 11,
     "analysts_revenue": 40
@@ -489,6 +494,15 @@
     "2029-01-25": 21.88175,
     "2030-01-25": 28.18918
    }
+  },
+  {
+   "date": "2026-12-12",
+   "eps": {
+    "2027-01-25": 9.63205,
+    "2028-01-25": 16.43859,
+    "2029-01-25": 21.86527,
+    "2030-01-25": 28.18918
+   }
   }
  ],
  "fundamentals": {
@@ -497,18 +511,18 @@
    "52WeekLow": 124.5,
    "52WeekHighDate": "2026-10-06",
    "52WeekLowDate": "2026-11-20",
-   "52WeekPriceReturnDaily": -28.1938,
-   "13WeekPriceReturnDaily": -40.6179,
-   "26WeekPriceReturnDaily": -35.2413,
-   "5DayPriceReturnDaily": -11.7885,
-   "monthToDatePriceReturnDaily": -12.9335,
-   "yearToDatePriceReturnDaily": -28.7828,
-   "beta": 2.3951252,
-   "marketCapitalization": 3200962.2,
-   "peTTM": 14.1475,
-   "peBasicExclExtraTTM": 14.1475,
+   "52WeekPriceReturnDaily": -31.6737,
+   "13WeekPriceReturnDaily": -42.494,
+   "26WeekPriceReturnDaily": -39.815,
+   "5DayPriceReturnDaily": -9.5382,
+   "monthToDatePriceReturnDaily": -17.686,
+   "yearToDatePriceReturnDaily": -32.6702,
+   "beta": 2.4166563,
+   "marketCapitalization": 3013680,
+   "peTTM": 13.3198,
+   "peBasicExclExtraTTM": 13.3198,
    "pegTTM": 0.45911,
-   "psTTM": 8.8472,
+   "psTTM": 8.3295,
    "pbAnnual": 28.8075,
    "grossMarginTTM": 74.92,
    "operatingMarginTTM": 65.53,
@@ -519,9 +533,9 @@
    "epsGrowthQuarterlyYoy": 107.1,
    "roeTTM": 106.67,
    "roiTTM": 97.2,
-   "currentDividendYieldTTM": 0.3923,
-   "10DayAverageTradingVolume": 272.34074,
-   "3MonthAverageTradingVolume": 181.1883
+   "currentDividendYieldTTM": 0.4167,
+   "10DayAverageTradingVolume": 262.60528,
+   "3MonthAverageTradingVolume": 182.68046
   },
   "quarterly": {
    "grossMargin": [
@@ -843,15 +857,15 @@
    "quickRatioTTM": 3.3529552436489394,
    "solvencyRatioTTM": 2.1838668713633176,
    "cashRatioTTM": 0.535107889847501,
-   "priceToEarningsRatioTTM": 13.42994652406417,
-   "priceToEarningsGrowthRatioTTM": 0.10307293551550192,
-   "forwardPriceToEarningsGrowthRatioTTM": 0.127653378700948,
-   "priceToEarningsDilutedRatioTTM": 13.487647690655209,
-   "priceToEarningsDilutedGrowthRatioTTM": 0.1029454927904176,
-   "priceToBookRatioTTM": 11.351242453106131,
-   "priceToSalesRatioTTM": 8.364230100578485,
-   "priceToFreeCashFlowRatioTTM": 20.34814386476873,
-   "priceToOperatingCashFlowRatioTTM": 19.05409327533787,
+   "priceToEarningsRatioTTM": 13.639572192513368,
+   "priceToEarningsGrowthRatioTTM": 0.10468178280076419,
+   "forwardPriceToEarningsGrowthRatioTTM": 0.12964826063702678,
+   "priceToEarningsDilutedRatioTTM": 13.698174006444683,
+   "priceToEarningsDilutedGrowthRatioTTM": 0.10455235084464408,
+   "priceToBookRatioTTM": 11.52842199605499,
+   "priceToSalesRatioTTM": 8.494785894136928,
+   "priceToFreeCashFlowRatioTTM": 20.665754456271053,
+   "priceToOperatingCashFlowRatioTTM": 19.351505259248537,
    "debtToAssetsRatioTTM": 0.10249658774597784,
    "debtToEquityRatioTTM": 0.1430553576383941,
    "debtToCapitalRatioTTM": 0.12515173187583248,
@@ -868,8 +882,8 @@
    "capitalExpenditureCoverageRatioTTM": 15.666962524654833,
    "dividendPaidAndCapexCoverageRatioTTM": 6.9989866948629835,
    "dividendPayoutRatioTTM": 0.05550350045965632,
-   "dividendYieldTTM": 0.0060524,
-   "enterpriseValueTTM": 3035296000000.0,
+   "dividendYieldTTM": 0.00595938,
+   "enterpriseValueTTM": 3082532000000.0,
    "revenuePerShareTTM": 15.009001908238613,
    "netIncomePerShareTTM": 9.385879034265328,
    "interestDebtPerShareTTM": 1.615738820210736,
@@ -882,19 +896,19 @@
    "freeCashFlowPerShareTTM": 6.169542852401892,
    "netIncomePerEBTTTM": 0.8354324748453799,
    "ebtPerEbitTTM": 1.1327371815516398,
-   "priceToFairValueTTM": 11.351242453106131,
-   "debtToMarketCapTTM": 0.010696782836241842,
+   "priceToFairValueTTM": 11.52842199605499,
+   "debtToMarketCapTTM": 0.010532384699654104,
    "effectiveTaxRateTTM": 0.16456752515462014,
-   "enterpriseValueMultipleTTM": 11.004785799228472,
+   "enterpriseValueMultipleTTM": 11.176044899498217,
    "dividendPerShareTTM": 0.76
   },
   "key_metrics_ttm": {
-   "marketCap": 3026237000000.0,
-   "enterpriseValueTTM": 3035296000000.0,
-   "evToSalesTTM": 8.389268311558371,
-   "evToOperatingCashFlowTTM": 19.106374675034466,
-   "evToFreeCashFlowTTM": 20.409055761381897,
-   "evToEBITDATTM": 11.004785799228472,
+   "marketCap": 3073473000000.0,
+   "enterpriseValueTTM": 3082532000000.0,
+   "evToSalesTTM": 8.519824105116816,
+   "evToOperatingCashFlowTTM": 19.40371263289753,
+   "evToFreeCashFlowTTM": 20.72666635288422,
+   "evToEBITDATTM": 11.176044899498217,
    "netDebtToEBITDATTM": 0.032844360008121354,
    "currentRatioTTM": 4.0836997111900075,
    "incomeQualityTTM": 0.7021382858355137,
@@ -910,8 +924,8 @@
    "returnOnEquityTTM": 1.0667207281325104,
    "returnOnInvestedCapitalTTM": 0.6284636452482232,
    "returnOnCapitalEmployedTTM": 0.752261450411702,
-   "earningsYieldTTM": 0.07474618964932171,
-   "freeCashFlowYieldTTM": 0.049144531641110725,
+   "earningsYieldTTM": 0.07359742048353586,
+   "freeCashFlowYieldTTM": 0.048389232636824854,
    "capexToOperatingCashFlowTTM": 0.0638285818598415,
    "capexToDepreciationTTM": 2.420047732696897,
    "capexToRevenueTTM": 0.028025991758036745,
@@ -1025,8 +1039,8 @@
   },
   "latest_grades": [
    {
-    "date": "2026-12-10",
-    "gradingCompany": "Rosenblatt",
+    "date": "2026-12-11",
+    "gradingCompany": "StoneX",
     "previousGrade": "Buy",
     "newGrade": "Buy",
     "action": "maintain"
@@ -1036,6 +1050,13 @@
     "gradingCompany": "Cantor Fitzgerald",
     "previousGrade": "Overweight",
     "newGrade": "Overweight",
+    "action": "maintain"
+   },
+   {
+    "date": "2026-12-10",
+    "gradingCompany": "Rosenblatt",
+    "previousGrade": "Buy",
+    "newGrade": "Buy",
     "action": "maintain"
    },
    {
@@ -1068,24 +1089,17 @@
    },
    {
     "date": "2026-11-24",
-    "gradingCompany": "StoneX",
-    "previousGrade": "Hold",
-    "newGrade": "Buy",
-    "action": "upgrade"
-   },
-   {
-    "date": "2026-11-24",
     "gradingCompany": "Rosenblatt",
     "previousGrade": "Buy",
     "newGrade": "Buy",
     "action": "maintain"
    },
    {
-    "date": "2026-11-23",
-    "gradingCompany": "Needham",
-    "previousGrade": "Buy",
+    "date": "2026-11-24",
+    "gradingCompany": "StoneX",
+    "previousGrade": "Hold",
     "newGrade": "Buy",
-    "action": "maintain"
+    "action": "upgrade"
    },
    {
     "date": "2026-11-23",
@@ -1103,6 +1117,13 @@
    },
    {
     "date": "2026-11-23",
+    "gradingCompany": "Needham",
+    "previousGrade": "Buy",
+    "newGrade": "Buy",
+    "action": "maintain"
+   },
+   {
+    "date": "2026-11-23",
     "gradingCompany": "Bernstein",
     "previousGrade": "Market Perform",
     "newGrade": "Outperform",
@@ -1110,23 +1131,16 @@
    },
    {
     "date": "2026-11-18",
-    "gradingCompany": "DA Davidson",
+    "gradingCompany": "UBS",
     "previousGrade": "Buy",
     "newGrade": "Buy",
     "action": "maintain"
    },
    {
     "date": "2026-11-18",
-    "gradingCompany": "Argus Research",
-    "previousGrade": "Buy",
-    "newGrade": "Buy",
-    "action": "maintain"
-   },
-   {
-    "date": "2026-11-18",
-    "gradingCompany": "Wells Fargo",
-    "previousGrade": "Overweight",
-    "newGrade": "Overweight",
+    "gradingCompany": "Evercore ISI Group",
+    "previousGrade": "In Line",
+    "newGrade": "In Line",
     "action": "maintain"
    }
   ],
@@ -1134,16 +1148,16 @@
   "price_target": {
    "targetHigh": 465,
    "targetLow": 78,
-   "targetConsensus": 253.3,
+   "targetConsensus": 249.21,
    "targetMedian": 230
   },
   "price_target_summary": {
-   "lastMonthCount": 28,
-   "lastMonthAvgPriceTarget": 230.5,
-   "lastQuarterCount": 33,
-   "lastQuarterAvgPriceTarget": 236.03,
-   "lastYearCount": 99,
-   "lastYearAvgPriceTarget": 290.45
+   "lastMonthCount": 27,
+   "lastMonthAvgPriceTarget": 231.44,
+   "lastQuarterCount": 34,
+   "lastQuarterAvgPriceTarget": 234.97,
+   "lastYearCount": 100,
+   "lastYearAvgPriceTarget": 289.55
   }
  },
  "earnings": {
@@ -1206,6 +1220,60 @@
  },
  "insiders": {
   "transactions": [
+   {
+    "name": "Parker Nicholas P.",
+    "transactionDate": "2026-12-08",
+    "filingDate": "2026-12-10",
+    "transactionCode": "A",
+    "change": 89977,
+    "share": 250395,
+    "transactionPrice": 0
+   },
+   {
+    "name": "Teter Timothy S.",
+    "transactionDate": "2026-12-08",
+    "filingDate": "2026-12-10",
+    "transactionCode": "A",
+    "change": 89977,
+    "share": 358215,
+    "transactionPrice": 0
+   },
+   {
+    "name": "Kress Colette",
+    "transactionDate": "2026-12-08",
+    "filingDate": "2026-12-10",
+    "transactionCode": "A",
+    "change": 209946,
+    "share": 3037269,
+    "transactionPrice": 0
+   },
+   {
+    "name": "Shoquist Debora",
+    "transactionDate": "2026-12-08",
+    "filingDate": "2026-12-10",
+    "transactionCode": "A",
+    "change": 89977,
+    "share": 389405,
+    "transactionPrice": 0
+   },
+   {
+    "name": "GAWEL SCOTT",
+    "transactionDate": "2026-12-08",
+    "filingDate": "2026-12-10",
+    "transactionCode": "A",
+    "change": 72160,
+    "share": 130951,
+    "transactionPrice": 0
+   },
+   {
+    "name": "GAWEL SCOTT",
+    "transactionDate": "2026-12-08",
+    "filingDate": "2026-12-10",
+    "transactionCode": "A",
+    "change": 2214,
+    "share": 58791,
+    "transactionPrice": 0
+   },
    {
     "name": "Dabiri John",
     "transactionDate": "2026-12-07",
@@ -1511,60 +1579,6 @@
     "change": -182628,
     "share": 2341142,
     "transactionPrice": 233.4615
-   },
-   {
-    "name": "STEVENS MARK A",
-    "transactionDate": "2026-09-04",
-    "filingDate": "2026-09-08",
-    "transactionCode": "S",
-    "change": -237820,
-    "share": 2523770,
-    "transactionPrice": 231.1677
-   },
-   {
-    "name": "STEVENS MARK A",
-    "transactionDate": "2026-09-04",
-    "filingDate": "2026-09-08",
-    "transactionCode": "S",
-    "change": -197180,
-    "share": 2761590,
-    "transactionPrice": 230.4039
-   },
-   {
-    "name": "STEVENS MARK A",
-    "transactionDate": "2026-09-03",
-    "filingDate": "2026-09-08",
-    "transactionCode": "S",
-    "change": -200000,
-    "share": 2958770,
-    "transactionPrice": 229.8705
-   },
-   {
-    "name": "STEVENS MARK A",
-    "transactionDate": "2026-09-03",
-    "filingDate": "2026-09-08",
-    "transactionCode": "S",
-    "change": -1293,
-    "share": 3158770,
-    "transactionPrice": 228.2703
-   },
-   {
-    "name": "STEVENS MARK A",
-    "transactionDate": "2026-09-03",
-    "filingDate": "2026-09-08",
-    "transactionCode": "S",
-    "change": -198707,
-    "share": 3160063,
-    "transactionPrice": 227.6954
-   },
-   {
-    "name": "COXE TENCH",
-    "transactionDate": "2026-09-02",
-    "filingDate": "2026-09-04",
-    "transactionCode": "G",
-    "change": -500000,
-    "share": 24171360,
-    "transactionPrice": 0
    }
   ],
   "summary": {
@@ -1644,21 +1658,13 @@
    {
     "year": 2026,
     "month": 12,
-    "change": -500000,
+    "change": -500439,
     "mspr": -100
    }
   ]
  },
  "history": {
   "company": [
-   {
-    "date": "2025-11-06",
-    "open": 196.42,
-    "high": 197.62,
-    "low": 186.38,
-    "close": 188.08,
-    "volume": 223029800.0
-   },
    {
     "date": "2025-11-07",
     "open": 184.9,
@@ -3845,11 +3851,19 @@
    },
    {
     "date": "2026-12-10",
-    "open": 130.77,
-    "high": 132.8896,
-    "low": 125.097,
+    "open": 130.74,
+    "high": 132.89,
+    "low": 125.08,
     "close": 125.57,
-    "volume": 263043196.0
+    "volume": 269217180.0
+   },
+   {
+    "date": "2026-12-11",
+    "open": 125.33,
+    "high": 128.92,
+    "low": 123.88,
+    "close": 127.53,
+    "volume": 271591579.0
    }
   ],
   "benchmarks": {
@@ -4325,6 +4339,10 @@
     [
      "2026-12-10",
      632.6
+    ],
+    [
+     "2026-12-11",
+     640.57
     ]
    ],
    "SOXX": [
@@ -4799,6 +4817,10 @@
     [
      "2026-12-10",
      128.74
+    ],
+    [
+     "2026-12-11",
+     133.75
     ]
    ]
   }
@@ -5264,101 +5286,6 @@
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY0N3N25hVnk0SS1iNnNvYWdCbkdYeTRDTmt2M2Ewd1hOV1poXzNxcXdCU1NsQXRxTVdIQkJ6cm8xcVdMVl9WTjI4d2Q1dk0xQnFuRmc5dzM5ODgyZ1JlMi0zSU1aLXgzbkU4b2o4WTY5T055ay1TeVRIaW04WjVCMlZnQ2JSSlY0bW9mRm1MemE3SndkRG1KbUZrczhEQUlFeVNMMmFuTWpzR2FSSHBPQmlsaTFQODhaTVBtTkZ6NXZkZkww?oc=5",
     "image": null,
     "published": "2026-12-05T01:19:00+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-06T03:07:46.130202+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "ead522104382": {
-    "id": "ead522104382",
-    "headline": "Nvidia Lays Out Internal Failures in Communications and Controls",
-    "summary": "",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUFpEY2hoZUR0V3B0djdlc1NvUG9DU0Raakc2NFN5N1M5TVE1MUpUckNValN1VnlPaDNNeTctRDBtRTV1RjdYbktWM0pQM2FDTTM5Mmk1ZFA2aEh6RVJVY0x6cHBBQmUwNnBzMDdxWElWSmdmbGRpeEttbzlJZFcyQkFR?oc=5",
-    "image": null,
-    "published": "2026-12-04T23:56:41+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-06T03:07:46.130202+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "d090ccc0a0be": {
-    "id": "d090ccc0a0be",
-    "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-    "summary": "",
-    "source": "CNBC",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5",
-    "image": null,
-    "published": "2026-12-04T21:50:39+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-06T03:07:46.130202+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "5f5776457147": {
-    "id": "5f5776457147",
-    "headline": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
-    "summary": "",
-    "source": "NPR",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVlU4aW1YeVEtejlEODBjalFDWFlNczh3d1lCdjBQaHExN2sxaGVIUEpVRTFtU2Y5N0wtaEV3Wmk5U2xnb29KRlpJNDdiZ3JjUGVydlI5SVliNG1UQ3czVF9PVExsRENUMGw5bUdvT2c3M19WMGkyd0ZXUUY5a3JHQmNFbzJEa1NRaDNQY0NYcUkwUUE?oc=5",
-    "image": null,
-    "published": "2026-12-04T11:42:37+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-06T03:07:46.130202+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "85abb57945f4": {
-    "id": "85abb57945f4",
-    "headline": "I Was in Counterintelligence. The Nvidia Scandal Is a Nightmare.",
-    "summary": "",
-    "source": "The Atlantic",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbXNQWWV4YkF3UXBFWGFfOGlSSXRZSzZHLXpQeXdfY3IzYTZXMHNDaHNEM3c5OVZnQ2FjMjVxZjB2UnhiMzJMbnRwTkFTSjYyQUs2dUNyUm1tM1RwRFo1dDd1RkdCQ25pRFhXNDRjQU50d01DWFFsVDFtTExRUlZ4XzA5RFBfV3V6aFNtcFliOVNzQWVwODNNQ0dRQjNfdXVsTUFaSjlB?oc=5",
-    "image": null,
-    "published": "2026-12-04T11:00:00+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-06T03:07:46.130202+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "59200b353a5b": {
-    "id": "59200b353a5b",
-    "headline": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-    "summary": "",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOanBfUWtReUJXNVRMLU9oR0h1X3hCWWtfdHQ0NzBhNVAxQ29fOWNucDNSM1NXdHpTSmd3OGtzVDlsUl9wenk3LTlpd0cxWEgtbmljME5ObkZyU1E5RWs4LVNIRkNyVXQ2dWtiSmxwZTNXYXI2bkNMMUFGWndheDVwNnN5Yw?oc=5",
-    "image": null,
-    "published": "2026-12-04T10:04:12+00:00",
     "provider": "google",
     "first_seen": "2026-12-06T03:07:46.130202+00:00",
     "sorted": true,
@@ -7335,25 +7262,6 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5",
     "image": null,
     "published": "2026-12-07T21:00:26+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-08T02:53:30.012400+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "748d9be2f7c1": {
-    "id": "748d9be2f7c1",
-    "headline": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
-    "summary": "",
-    "source": "AP News",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
-    "image": null,
-    "published": "2026-12-04T18:21:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-08T02:53:30.012400+00:00",
     "sorted": true,
@@ -9892,25 +9800,6 @@
     "topic": "other",
     "story": "unsorted"
    },
-   "1cbdb3bdab1f": {
-    "id": "1cbdb3bdab1f",
-    "headline": "Nvidia delays filing key financial report as it investigates CEO Jensen Huang",
-    "summary": "",
-    "source": "CNN",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
-    "image": null,
-    "published": "2026-12-04T22:24:31+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-10T14:31:14.772464+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
    "5ff7d55e02c1": {
     "id": "5ff7d55e02c1",
     "headline": "Nvidia shares test post-Huang departure lows as AI fears mount",
@@ -9921,8 +9810,14 @@
     "published": "2026-12-11T06:21:36+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "eb4a9af852ea": {
     "id": "eb4a9af852ea",
@@ -9972,8 +9867,14 @@
     "published": "2026-12-11T05:24:05+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "d965424c31c9": {
     "id": "d965424c31c9",
@@ -10004,8 +9905,14 @@
     "published": "2026-12-11T04:30:52+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e87946fefff2": {
     "id": "e87946fefff2",
@@ -10017,8 +9924,14 @@
     "published": "2026-12-11T04:04:11+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6685970e2738": {
     "id": "6685970e2738",
@@ -10030,8 +9943,14 @@
     "published": "2026-12-11T03:55:42+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "81a7912380c1": {
     "id": "81a7912380c1",
@@ -10043,8 +9962,14 @@
     "published": "2026-12-11T03:46:38+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "699cedf9406c": {
     "id": "699cedf9406c",
@@ -10056,8 +9981,14 @@
     "published": "2026-12-11T03:40:11+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "10cf143f04cb": {
     "id": "10cf143f04cb",
@@ -10126,8 +10057,14 @@
     "published": "2026-12-11T02:07:10+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "69f334cd1765": {
     "id": "69f334cd1765",
@@ -10158,8 +10095,14 @@
     "published": "2026-12-10T22:39:27+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "060dc1328502": {
     "id": "060dc1328502",
@@ -10171,8 +10114,14 @@
     "published": "2026-12-10T22:33:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f6901bfd3533": {
     "id": "f6901bfd3533",
@@ -10184,8 +10133,14 @@
     "published": "2026-12-10T20:19:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "865e8000beb2": {
     "id": "865e8000beb2",
@@ -10197,8 +10152,14 @@
     "published": "2026-12-10T16:55:21+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f45b163c0f6a": {
     "id": "f45b163c0f6a",
@@ -10210,8 +10171,14 @@
     "published": "2026-12-10T16:24:34+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ac8ff8665b19": {
     "id": "ac8ff8665b19",
@@ -10223,8 +10190,14 @@
     "published": "2026-12-10T14:13:46+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f0ccb66d3261": {
     "id": "f0ccb66d3261",
@@ -10236,8 +10209,14 @@
     "published": "2026-12-08T09:42:03+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T06:30:59.016963+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8abe6f5b6d9b": {
     "id": "8abe6f5b6d9b",
@@ -10250,7 +10229,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7f8e7cac6cc7": {
     "id": "7f8e7cac6cc7",
@@ -10263,7 +10242,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0dd1d9bb784d": {
     "id": "0dd1d9bb784d",
@@ -10276,7 +10255,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "25c238c3dd35": {
     "id": "25c238c3dd35",
@@ -10384,7 +10363,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "323cb380662c": {
     "id": "323cb380662c",
@@ -10435,7 +10414,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8de96cf2ae06": {
     "id": "8de96cf2ae06",
@@ -10448,7 +10427,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e2539a448da9": {
     "id": "e2539a448da9",
@@ -10461,7 +10440,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "a29b4181eabd": {
     "id": "a29b4181eabd",
@@ -10493,7 +10472,7 @@
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "83208bd5ff07": {
     "id": "83208bd5ff07",
@@ -10506,7 +10485,7 @@
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e3420662851f": {
     "id": "e3420662851f",
@@ -10519,7 +10498,7 @@
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "14b4babe2594": {
     "id": "14b4babe2594",
@@ -10532,7 +10511,7 @@
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "cfdf1456113b": {
     "id": "cfdf1456113b",
@@ -10545,7 +10524,7 @@
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "602e514c2c94": {
     "id": "602e514c2c94",
@@ -10558,7 +10537,7 @@
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "5ffd4a9c31d7": {
     "id": "5ffd4a9c31d7",
@@ -10570,6 +10549,277 @@
     "published": "2026-12-06T04:07:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-11T12:02:57.089105+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "2a4fc007ccec": {
+    "id": "2a4fc007ccec",
+    "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+    "summary": "The drama has certainly been entertaining to watch, but investors of both companies have a lot to ponder.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-12T03:35:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "0fa96f020fc9": {
+    "id": "0fa96f020fc9",
+    "headline": "Review & Preview: Baby Bounce",
+    "summary": "Tech stocks rebounded on Friday, but the major indexes are still off to their worst December start since 2018.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/4ece2b20-e605-3106-be9d-2ddda54a8dc9/review-%26-preview%3A-baby-bounce.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-12T00:55:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "3b7dc5205b1e": {
+    "id": "3b7dc5205b1e",
+    "headline": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
+    "summary": "A prominent investor says the chip giant's latest slide has made it far cheaper than anyone expected, even as federal probes and a leadership shake-up hang over it. Does the discount reflect a bargain or a risk the market has priced correctly?",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-12T00:07:59+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "0dac0a0ecf1c": {
+    "id": "0dac0a0ecf1c",
+    "headline": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
+    "summary": "Nscale’s two retreats landed on the same day. The customer watching most closely can walk away if the timing slips.",
+    "source": "Yahoo Finance",
+    "url": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-12T00:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "21602c0743a7": {
+    "id": "21602c0743a7",
+    "headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+    "summary": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T23:52:32+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "262e2e6c29c5": {
+    "id": "262e2e6c29c5",
+    "headline": "Stock Market Ups and Downs — Plus 10 Black Friday Stock Picks",
+    "summary": "Long-term investing opportunities, plus CEOs who've taught investors the most.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/11/stock-market-ups-and-downs-plus-10-black-friday-stock-picks/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T23:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "30babd83111f": {
+    "id": "30babd83111f",
+    "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+    "summary": "Former Bitcoin miners that bet on AI are taking the hit as data center financing dries up.",
+    "source": "Yahoo Finance",
+    "url": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T23:34:33+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "8a8771eb6979": {
+    "id": "8a8771eb6979",
+    "headline": "Elon Musk Warns AI Debt Crisis Is ‘Already Here’ as Neoclouds Struggle to Fund Data Center Buildout: ‘If Even Meta, Who Has Niagara Falls…’",
+    "summary": "Quick Read Elon Musk warned that an AI infrastructure debt crisis is already unfolding, arguing that smaller data-center operators face serious financing challenges without investment-grade credit or other major revenue sources. His comments followed reports that neocloud provider Nscale halted...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-debt-233007481.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T23:30:07+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "72aeddef2076": {
+    "id": "72aeddef2076",
+    "headline": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+    "summary": "Prosecutors charged an executive over smuggling Nvidia AI chips to China via Megaspeed, plus a device that saved sanity while reviewing Apple’s HomeView.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T23:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "72bddb1e8895": {
+    "id": "72bddb1e8895",
+    "headline": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
+    "summary": "Uncertainty around these two industry leaders is spilling into the wider tech sector.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/11/will-nvidia-and-openai-pop-the-ai-bubble-here-s-what-history-suggests/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T22:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "98265fa3b9e7": {
+    "id": "98265fa3b9e7",
+    "headline": "Stock Market Today, Dec. 11: Broadcom Jumps on Better-Than-Expected Fiscal Q4 Results and Raised AI Guidance",
+    "summary": "Broadcom's revenue surge to $35.4 billion and a lifted dividend are drawing investors, today, Dec. 11, 2026.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-on-better-than-expected-fiscal-q4-results-and-raised-ai-guidance/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T22:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "675b2df662f2": {
+    "id": "675b2df662f2",
+    "headline": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
+    "summary": "Quick Read Jim Cramer warned that data center stocks are caught between surging AI demand and mounting challenges around power availability, construction costs and financing. Broadcom and CoreWeave continue to see strong customer demand, but developers such as IREN face...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/jim-cramer-sounds-alarm-data-223005913.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T22:30:05+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "dadc29e2f16a": {
+    "id": "dadc29e2f16a",
+    "headline": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
+    "image": null,
+    "published": "2026-12-11T22:28:16+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "767c8eec0517": {
+    "id": "767c8eec0517",
+    "headline": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
+    "summary": "Dell drops after Nvidia plans a change to its chip supply model.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-11T22:26:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "42911668fe49": {
+    "id": "42911668fe49",
+    "headline": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaHVFWnIwMXVOTEY0OGp4Z3Q5TFVFT2FNZ01WMXlBdlRPaTdBbFRlYzZSY2dLRFJENnExUDRsT2k0NlBJQk5CeFVKMFphWE1GcWZqU2xIcGJuU1JHQnAzcWl4ektGWlZHWHRiOXZmSVB0N2IzbFBBckZTZlpzRTFDMk9kazN1dXlfcE1YUXRheTZEQTlPZUwzVdIBngFBVV95cUxNNTlVVEE5dVVGVWNpUWx4SnVtbjFBLU53Tko0WlVnNG1VdU8zd1oyNm9UOWpnckZSdTBISFBOdEJIeGFvVzh2WjRoZWJqanJ4dWp0Z0FxM1NWb052Nll1ZTBDOVZGYk9wVVVSUkhObnFsYmlUZnBOSHdidWgtSXhvQktENVhTN2RCWVZ3ZG8wZDFRZ0tCMUJWaS1tcGxMZw?oc=5",
+    "image": null,
+    "published": "2026-12-11T14:04:45+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "66f6888c4bb0": {
+    "id": "66f6888c4bb0",
+    "headline": "What Past CEO Scandals Say About Nvidia’s Future",
+    "summary": "",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanB3MERlSFo0V0ktRDh5SDd1OFdzUm4zcFpCVVpzUldlaFdpWFVsN3BaQkdscFVUZC1aMlpFSGVpTWtfT0hZX3BBVnJwMG40YW5mOUluMG1CbVczOVRERjVmTnF4Yk9pX1ZHM0VnNURldzJycEw1UW5OejJhTTZoVFQ5ZzFPQllhTzY1OS1LQnJscHVmeVE?oc=5",
+    "image": null,
+    "published": "2026-12-11T10:30:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "9854c00f5b24": {
+    "id": "9854c00f5b24",
+    "headline": "Nvidia’s Hugging Face Deal Is Looking Increasingly Awkward",
+    "summary": "",
+    "source": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd19iZnNwTmxFbU5sUGZXdnBTZk4wNnhscml1X1VBekxTbmtwUnprVFdZWUJuUkktbWs0VWFzR2FmZHdqZVUyX1QwQldESWZvR0RWMlZPSEdnWXlQZ0Z2MTZjUmtib182RGF4aExsaVVXM09sMFVROXNEMVRMYkEtX0hCS25zeEVIQXNIeEhHTTJpYWdGMzBjUHlmb3BBalA3Tk1yTU1oREI3NGNnbzM1OHZB?oc=5",
+    "image": null,
+    "published": "2026-12-11T10:00:03+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "547e494e2439": {
+    "id": "547e494e2439",
+    "headline": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+    "summary": "",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb3NvSnJMeUpEZFpESG1xUHdjd2ZCQ3JMUUZHQi1XUk11Uk5PbVcwcGF2ZWFUZGR3dnhNekdjNmYwZkJjSXpMM1BsZ1U0WTdBekQ2bGM1NEhYbmJUZWhCcnNpRWR0eDV2R0tGX00yRnFGMUl0MFI0UTU3TFV6VVluS1VZbjI4Qk5ZNV9POFdRak10YWh1T0VrdUZDWW9yRGx6ZFQzTVBXdmFwOU50?oc=5",
+    "image": null,
+    "published": "2026-12-10T18:45:44+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "478ab13e3d37": {
+    "id": "478ab13e3d37",
+    "headline": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell | NVIDIA Technical Blog",
+    "summary": "",
+    "source": "NVIDIA Developer",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZG90b2lGb25JZnhNcE1pTTVScXBQeW1zU05ERkdxVUkzT1RYUXFSNVpxeWdYNWFvN0ZJd3h5ZmlGd05VVEY2NDZmSzBvOXJEMnV3TGp2NmlTVGVTOFlUUGlpcFFSMV9JMkdqYjB1T2FpdjdYbzc2NjhwakVyMDJ1YUpHTmZHdmh5R1RQZGRBc1FrM1pBZU5GWml5ZWpldUV3bF8xdk9RbjN3TVlSMTlCZ2pwWQ?oc=5",
+    "image": null,
+    "published": "2026-12-08T19:56:45+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-12T05:54:48.231568+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -10585,183 +10835,183 @@
   "by_provider": {},
   "market": [
    {
-    "id": "a072c857b0e8",
-    "headline": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-    "summary": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster Reuters",
+    "id": "e25dfbae52f3",
+    "headline": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+    "summary": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-    "published": "2026-12-11T11:44:22+00:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+    "published": "2026-12-12T01:16:40+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "dcdad7fd8886",
-    "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+    "id": "5f7a6606cd3a",
+    "headline": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+    "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+    "published": "2026-12-11T22:09:11+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "8466be6570ce",
+    "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+    "summary": "The agency first cleared Foundayo for weight management in April.",
     "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-    "published": "2026-12-11T11:34:51+00:00",
+    "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+    "published": "2026-12-11T21:43:24+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "d944844bfc05",
-    "headline": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term - Reuters",
-    "summary": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term Reuters",
+    "id": "2d2b66b8cff2",
+    "headline": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
+    "summary": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaFVzNDk4YlhwYk5hWkN4blU4Q2p4UXljZTJ2eTY1eHUydDJrU0lEVkxLTzk2blJDUHRoMXFkdm5zRVRrSFl6aDFTbV9OSDJSUWhnQnBYLVF1d28zVGtDcmFIQVJOdUh4YUNTWTR1ZFh2S1lkRG5XQmRsZjAwMjVoX21YS0VrelJYMDliakt5N1JOTnZ1Q3RqQl9NR3YzT0lTQk1ScUhXQ2ZBdjU0T1VhUVJMRnNJOS04VERhRWhXMjV0YWtHZjFr?oc=5",
-    "published": "2026-12-11T11:24:03+00:00",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
+    "published": "2026-12-11T21:35:59+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "218381cf6108",
-    "headline": "French PM rams another budget bill through parliament after surviving no-confidence votes - Reuters",
-    "summary": "French PM rams another budget bill through parliament after surviving no-confidence votes Reuters",
+    "id": "166e0e89b1d5",
+    "headline": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
+    "summary": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
-    "published": "2026-12-11T11:21:20+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
+    "published": "2026-12-11T19:50:59+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "b15725933b88",
-    "headline": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-    "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+    "id": "e10f8e72c378",
+    "headline": "Meta soars in a tough week for the market. What's going right there",
+    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
     "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
-    "published": "2026-12-11T11:16:20+00:00",
+    "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+    "published": "2026-12-11T19:23:22+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "69265010340f",
-    "headline": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows - Reuters",
-    "summary": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVmNpMlM4Nno4bGh4ZFlBYXlLWTdDeU05MHgwSDFuTlRSZTBRblZBdTZ3c0g2X1MtcjJuMm8zVlp0S1ItTXk3NlZTanEyY2ZyN1BUeDAwbEtVWDhwcU5WMURyUHk1cjI0dmV0UWtreXZnRkpFVDdvVm1pVG43VjQxVVR3NHVOSTVnY1RWTUduRmg5MW9VTjlncXYxUlRyTmtQOXY4VDl1aGFFV3YxeG4wR2dTYjNlRDZCeVRkM3VyeW9LR28?oc=5",
-    "published": "2026-12-11T10:04:40+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "8ad3ade553eb",
-    "headline": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade - Reuters",
-    "summary": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQXV1Q3Q2R3JNLUpITFdVN05OTFJNcHVkOXdpV2VFNVFQTi1tVzhRVjBMaTgza3RnT3NsT3dKelNwdDBfdGFWbjRSbkZuSV96UExVcEctWnE0YmExOUdQdjBaSDF1ZUo2MmlYQjU4QXN4OGRNWThLTEZ0cy1HNmR5Zzlvb0VoR3dzclUxZFRqeFE?oc=5",
-    "published": "2026-12-11T10:02:26+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "14ec8c30bbe6",
-    "headline": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy - Reuters",
-    "summary": "Israel's new leader offers Trump openings on Gaza, Iran diplomacy Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg?oc=5",
-    "published": "2026-12-11T09:56:19+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "db8dcf5d7678",
-    "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-    "summary": "The plan allocates $700 million to two Tennessee plants and $700 million to Nissan’s Canton, Mississippi, assembly plant.",
+    "id": "8042b3c72d9b",
+    "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
     "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-    "published": "2026-12-11T09:00:01+00:00",
+    "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+    "published": "2026-12-11T18:52:51+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "76135b8543b3",
-    "headline": "Indonesia parliament picks agriculture minister as new vice president - Reuters",
-    "summary": "Indonesia parliament picks agriculture minister as new vice president Reuters",
+    "id": "404e5af1cca6",
+    "headline": "One photo from every week of 2026 - Reuters",
+    "summary": "One photo from every week of 2026 Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTjN1MDBTWHBnemczMVhUcngtdi02YkNIajdQU0FCUFc3d3V3ay15MDEwR0JDWHZIeFh0VGVaNG5lbkRXUDYzVmIwb0tkY0tldHpkTVVwTTBPQm1GNFVpaVc1OGF5VWs3ZDVaSDluQTBaelQwbUEwNjhaUUtzOXE3eHZ0MXpMNVlFZC1HcVRQZnpkWXJsakFjdVUzR25hM1ZQN0NLeEN4SzNEZVJGOFZJS1NSNEJVSDhRQ1FoNzB3?oc=5",
-    "published": "2026-12-11T08:11:45+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53Z2YzVTVXWUJKRGpSMndQTHdoTFF5R0RhX2FfMWlEaHNtYWxoQ1lxWVJZZWk2WVVfWFFkVXBqc0ZuWWRwSFM0N1JDdGRVSzdTRUotSmp5ZjNSZ01RYzh1RkFzOE5FWmN3S2E4blZqd1NQRU9mSF9jbnF3?oc=5",
+    "published": "2026-12-11T18:40:00+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "06092da1c6a0",
-    "headline": "UN chief encouraged after Cyprus leaders agree to open more border crossings - Reuters",
-    "summary": "UN chief encouraged after Cyprus leaders agree to open more border crossings Reuters",
+    "id": "7f61983757e8",
+    "headline": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+    "summary": "US Senate poised to pass spending bill to avert government shutdown Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUUQ4S2dDLUhGeWpjYWVSWWxRVldqeF9NaG11VzBIZDBFXy15VnNXbFk0ZG5tWk9QWHduZjV1WjJPUHQ4ZnJzMGQ0RUNOLWdEcnVQRGwwUmhVYWxRVjNPZHp4X0NzWGlqUG1td2UzX0ROMWwyOEwtaGlSa2JRWmlCeTNyQ3JFMFJGSFJtNHNKRjcyWVZBMFM0MFVQam9oZkw0WVhqREtFMlhQWjBSek5JaVljTWdfR1ljMHE4aE1mQkZEY29aeXc?oc=5",
-    "published": "2026-12-11T08:01:43+00:00",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+    "published": "2026-12-11T17:41:43+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "627b8c74b7fc",
-    "headline": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
-    "summary": "The challenges awaiting Gadi Eisenkot, Israel's new leader Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
-    "published": "2026-12-11T07:59:48+00:00",
+    "id": "1d6e54c00507",
+    "headline": "Is it rude to skip your work holiday party? Etiquette experts say it’s ‘mandatory fun’",
+    "summary": "The office holiday party might seem like a drag, but skipping it could have consequences, according to experts.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
+    "published": "2026-12-11T16:45:01+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "03745589609f",
-    "headline": "US House backs resolution seeking to end Iran war - Reuters",
-    "summary": "US House backs resolution seeking to end Iran war Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
-    "published": "2026-12-11T07:54:59+00:00",
+    "id": "80c58d74d3b2",
+    "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
+    "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+    "published": "2026-12-11T16:39:10+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "6f666802f278",
-    "headline": "China's Xi will attend G20 summit in Florida, Beijing says - Reuters",
-    "summary": "China's Xi will attend G20 summit in Florida, Beijing says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV0VYNFRRMGlyMGl0UEFNYTl5eE9rVUt0akROT09aRXl2LV9OeTR1SEpDdW94QThJR0JmelllZ2ZIbGpxS01YclJMY0JwMlc0Vy1MSmhyMW51WUpHbG5WRE1leEhDeGg0RTZVdExHaHdWc0VVbldvem00NnMyazFvcWVMUWkxY3ExRjVzcDNIWFFjbFBTUVp6dV91am5nUEZJQjVLaFI1dDJzNW5iOERaR0pnRTc?oc=5",
-    "published": "2026-12-11T07:31:20+00:00",
+    "id": "e7d303bdad41",
+    "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+    "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "published": "2026-12-11T16:23:44+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "e2f20495c9b4",
-    "headline": "China, Britain agree to expand military cooperation - Reuters",
-    "summary": "China, Britain agree to expand military cooperation Reuters",
+    "id": "d63c0af8e9fd",
+    "headline": "US stocks bounce back as oil prices tumble - Reuters",
+    "summary": "US stocks bounce back as oil prices tumble Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQnB2Y2VQcW5vZlpWS2pmeFprd1Z4ck44WEJQZG8xWkFiSUlHZ282Vm10aUIxY19QeVpSeUJ5M0hfUnZ1NlU5X1BHeThjb2ZScDgxNGdyUjJWZWdLSjhqMDlhTTUzcUxkbzdNb0wwQ21KUmx3MnBMQ2pQdDhuRGZQN2trcFlpeEhKZ0QwU1dzdnhNUXJqVHBN?oc=5",
-    "published": "2026-12-11T07:29:50+00:00",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+    "published": "2026-12-11T16:23:03+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "07dfeea23d4f",
-    "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe - Reuters",
-    "summary": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe Reuters",
+    "id": "3573f9787552",
+    "headline": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run - Reuters",
+    "summary": "Trump loyalist Laura Loomer escalates attacks on Vance as he eyes White House run Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTng3SDF1LWp5WjNkbUZrYzFVT0xob0FnNGZNTzAybzF5eTRzSUJpSDVlVUd0Ymx0ZE9uZUVYZjh0M2RXc2hwU2JaQzVHRHloY0NsTHZZT2IwYm0wbm1UUXRFSDl0cjFrQ3UwVlNXUFMzVG9QcVJZM0s1dk9DVHIzN2lQNk5OcV8yN3VVMHlkckJmNzZqeEVTallhRlNqdGNEZXBUWmVrdTBubTVzTGdOOFhpNTFjNjVXRS1ZMWtKYw?oc=5",
-    "published": "2026-12-11T06:59:04+00:00",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRUlUVFhxZlR6bzZTUGRNUTdjUWdyTG5vWW5qQTk3Skt1RnVDTWtDYXJNTXA3OFR4X21pUENaZVBDcmJuRHdLN0o2YWhnaWVBYk9SRlZHbGpXYW00aW95VmRXSm1UNDh6eTJjUE9QV1E1MXpCY0NSRS1MYUFraWR6OFNIM0RobWZNa3hzN3JMT3VCaFowZmRjamVFQnprZWxLSjlZMWdhWmt4MEFBVGw2dnFZQzRkamdaTjZlUw?oc=5",
+    "published": "2026-12-11T16:08:32+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "a6ee25e84954",
-    "headline": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
-    "summary": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-    "published": "2026-12-11T06:54:53+00:00",
+    "id": "f5619e3a51c7",
+    "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+    "summary": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+    "published": "2026-12-11T16:07:17+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "da3361ac2ca1",
-    "headline": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks - Reuters",
-    "summary": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks Reuters",
+    "id": "5dc52646268d",
+    "headline": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power - Reuters",
+    "summary": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in power Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-    "published": "2026-12-11T06:38:58+00:00",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU9taWplSHBxMXZoMDlxeVNoX1dBNk1PNFBFNl9Fd2RYendlem9uczBERzl0UUlPdE1lSTYyMjdmeWhGeXA3V09zNEdSZ01IRlN5dTRQU2M4VG53NG0zenlqUy1GZWl1OXY0UHZENUIzNkpSNGhWWVJPWFJ5d1dXaWJUaThuZUVESHJZRXlXVF84QnRuVzhvdXc4MG1QQU5Ba2R2Ums1QW56ZFR6WnVR?oc=5",
+    "published": "2026-12-11T15:53:49+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "f6ce6f85f0b4",
-    "headline": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports - Reuters",
-    "summary": "South Africa offers US minerals deal, LNG buys to reset ties, FT reports Reuters",
+    "id": "edaff7df9bb5",
+    "headline": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says - Reuters",
+    "summary": "MMG may sell up to a third of Anglo's Brazilian nickel business, source says Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBiNGtiUGcwdU1rUlJ0aS1RVGpkbHotN0NIb1NCcS1xTk1OeHpXWkxaYUJNRG53ejZuUEFld1dCbk9Dek9HcjJYVjh3YlAtRkxQMERlVGdHQ28yRDZYLS1lb2ZwVmZrMVZNbW1DQzNhWm5lUjRMblZjRDJxeHZaVU5LeWFWTTlXX0o3OEo4OExHYm9EMTl1V1MtV1BzbmdMTEpwblNHRExHdjBiMTR3dTh5ZWJkNHNWWGNz?oc=5",
-    "published": "2026-12-11T05:21:34+00:00",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN2Q0NlFPeTU0d3NiZGpWbnRFbm51OU51alcyQjNTZXZhbDZGMEF6WlhNdzRMTkd5ZmlYb0E0WmxXa1pZZmRUMl9RWm4zWFJqQWpSOF9Gc2Mza1Z6ZzdmSlJ1STMyaFNCSTc5UWtmTHZyZExRSlZPb0RaV3o4NU0yUzVTQWpBU2RORGgwYlZpVW1BWXdwdFBXRXNsQm9xNjhtTEV2bklhanktNUd3X3kwSzB1cmhuRGItYWoteW9JZWMzNGd0U0ZwYnkyVVV1d2d2b0x6MjQ5RmhGQQ?oc=5",
+    "published": "2026-12-11T15:31:57+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "3d9abd4326a0",
-    "headline": "China flexes military muscle at Zhuhai air show as US rivalry intensifies - Reuters",
-    "summary": "China flexes military muscle at Zhuhai air show as US rivalry intensifies Reuters",
+    "id": "a41873d505ce",
+    "headline": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes - Reuters",
+    "summary": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOblp4ZDB0R0F2QTdtVklJVHg1U200cXNWUS1fbFVhbHQxQUhiMHR6cWRhTUdOQjdEMU54WXFrVUt6a011eER0SUFRZ3dNVjNLczZnakpyb1RYc1Y5WUpWSW03UHk4TVBqZTlad3o4TEc0X1NIWEQ5UzB0MnZSdWxkLW1KcndrOEtraTdvOUo3bElTMXYzalJjNkRfSUhtNkExMFJQRFZvZEtOR1ZQMXZfSDRpb0w5MG1ic1BWVWx2RFRXcHN6cEdGbmJ3?oc=5",
-    "published": "2026-12-11T04:19:27+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+    "published": "2026-12-11T14:36:52+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "fe57538fe64c",
+    "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+    "summary": "Futures mixed this morning after the S&P 500 and Nasdaq each sank more than 3% yesterday.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+    "published": "2026-12-11T14:01:50+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "0d70d246863c",
+    "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+    "summary": "We want to lighten up on stocks that could struggle with higher rates in 2027.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/11/were-trimming-our-position-in-a-stock-that-is-in-the-federal-reserves-crosshairs.html",
+    "published": "2026-12-11T13:47:45+00:00",
     "provider": "finnhub"
    }
   ]
@@ -11140,7 +11390,7 @@
   "reason": "high importance news"
  },
  "outlook_count": {
-  "2026-12-11": 0
+  "2026-12-12": 0
  },
  "drivers": [
   "AI demand",
@@ -11153,10 +11403,10 @@
  ],
  "usage": {
   "today": {
-   "date": "2026-12-11",
-   "runs": 2,
+   "date": "2026-12-12",
+   "runs": 1,
    "ai_tokens": 0,
-   "filtered_headlines": 15,
+   "filtered_headlines": 4,
    "briefs_written": 0
   }
  },
