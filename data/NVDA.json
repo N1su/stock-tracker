@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-13T06:24:04.014603+00:00",
+ "updated_at": "2026-12-13T10:00:01.149356+00:00",
  "daily_done": "2026-12-13",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-12-13T06:24:04.011524+00:00"
+  "checked": "2026-12-13T10:00:01.146701+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -10709,8 +10709,14 @@
     "published": "2026-12-12T21:50:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "53d19bb901db": {
     "id": "53d19bb901db",
@@ -10722,8 +10728,14 @@
     "published": "2026-12-12T21:33:11+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "86985dbb9338": {
     "id": "86985dbb9338",
@@ -10754,8 +10766,14 @@
     "published": "2026-12-12T20:36:19+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a4a8b0c7bf40": {
     "id": "a4a8b0c7bf40",
@@ -10767,8 +10785,14 @@
     "published": "2026-12-12T20:13:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "534a8625fc9d": {
     "id": "534a8625fc9d",
@@ -10818,8 +10842,14 @@
     "published": "2026-12-12T19:44:18+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "5a05a4a83f5b": {
     "id": "5a05a4a83f5b",
@@ -10831,8 +10861,14 @@
     "published": "2026-12-12T19:36:36+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8ecea36b98b2": {
     "id": "8ecea36b98b2",
@@ -10882,8 +10918,14 @@
     "published": "2026-12-12T19:25:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4042281943d6": {
     "id": "4042281943d6",
@@ -10895,8 +10937,14 @@
     "published": "2026-12-12T19:05:33+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8c7f95a1bf5d": {
     "id": "8c7f95a1bf5d",
@@ -10908,8 +10956,14 @@
     "published": "2026-12-12T18:59:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "74a98707ab99": {
     "id": "74a98707ab99",
@@ -10921,8 +10975,14 @@
     "published": "2026-12-12T18:51:26+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "af3e42a1ca56": {
     "id": "af3e42a1ca56",
@@ -10934,8 +10994,14 @@
     "published": "2026-12-12T18:36:26+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a4d2969dcaa2": {
     "id": "a4d2969dcaa2",
@@ -10947,8 +11013,14 @@
     "published": "2026-12-12T18:35:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f72c8b30594b": {
     "id": "f72c8b30594b",
@@ -10979,8 +11051,14 @@
     "published": "2026-12-11T18:36:09+00:00",
     "provider": "google",
     "first_seen": "2026-12-12T22:15:53.633322+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "b59fdd42eb5f": {
     "id": "b59fdd42eb5f",
@@ -10993,7 +11071,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8b43af07be2c": {
     "id": "8b43af07be2c",
@@ -11025,7 +11103,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9df5ea38cc82": {
     "id": "9df5ea38cc82",
@@ -11057,7 +11135,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "99b18f120eb8": {
     "id": "99b18f120eb8",
@@ -11070,7 +11148,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "f417554898e0": {
     "id": "f417554898e0",
@@ -11083,7 +11161,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "03bb31659b5f": {
     "id": "03bb31659b5f",
@@ -11096,7 +11174,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "254573792c55": {
     "id": "254573792c55",
@@ -11147,7 +11225,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1656bd52077f": {
     "id": "1656bd52077f",
@@ -11179,7 +11257,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1498681c6fde": {
     "id": "1498681c6fde",
@@ -11192,7 +11270,7 @@
     "provider": "google",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "80c1e698f893": {
     "id": "80c1e698f893",
@@ -11204,6 +11282,77 @@
     "published": "2026-12-07T09:56:12+00:00",
     "provider": "google",
     "first_seen": "2026-12-13T06:24:04.014603+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "01c8bbaf7252": {
+    "id": "01c8bbaf7252",
+    "headline": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+    "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 20…",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-13T08:36:04+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-13T10:00:01.149356+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "d1a5a604aa73": {
+    "id": "d1a5a604aa73",
+    "headline": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+    "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-13T08:30:50+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-13T10:00:01.149356+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ada979ebe6a3": {
+    "id": "ada979ebe6a3",
+    "headline": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+    "summary": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-13T07:52:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-13T10:00:01.149356+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "a059f3602efa": {
+    "id": "a059f3602efa",
+    "headline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
+    "summary": "One of them closed at its lowest price of the year on the day the market peaked.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/12/these-4-stocks-have-risen-since-the-sell-off-began-here-s-what-they-have-in-common/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-13T03:12:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-13T10:00:01.149356+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "015fe3094d65": {
+    "id": "015fe3094d65",
+    "headline": "Nvidia says most data posted by hacking group came from third-party supplier",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcjViWTA1eG01Q2NIaEhjb0otbjRtSGhYYmxzMTA1amNpWDNYZ083Nkpyb2FxWUZwbW5Gd1V1akt6bDF6UDNRSDd3RWltRm14TmVCVG5SaE9lc21EdXpnODd3Rkx0cEVkbklUOFBjajV6d2UzWUZPWUk5eHNaa3FoaTlaLWItamJtanF3T1VDajRMRWhQRjlDa2d4TXBVSFZCMkliMWZjdUNGSmp1Z1NWYXdlU0hxRlRFTXNweFg2Z0t5QQ?oc=5",
+    "image": null,
+    "published": "2026-12-09T22:18:37+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-13T10:00:01.149356+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -11788,9 +11937,9 @@
  "usage": {
   "today": {
    "date": "2026-12-13",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 5,
+   "filtered_headlines": 6,
    "briefs_written": 0
   }
  },
