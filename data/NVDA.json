@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-19T17:08:50.808608+00:00",
+ "updated_at": "2026-12-19T19:48:12.783494+00:00",
  "daily_done": "2026-12-19",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-12-19T17:08:50.806077+00:00"
+  "checked": "2026-12-19T19:48:12.780957+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -12665,8 +12665,14 @@
     "published": "2026-12-19T07:50:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "950607ade3fa": {
     "id": "950607ade3fa",
@@ -12678,8 +12684,14 @@
     "published": "2026-12-19T07:11:06+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f05c4201f4cf": {
     "id": "f05c4201f4cf",
@@ -12710,8 +12722,14 @@
     "published": "2026-12-19T06:25:46+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "2698d5ff6757": {
     "id": "2698d5ff6757",
@@ -12723,8 +12741,14 @@
     "published": "2026-12-19T06:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c26512f3c43f": {
     "id": "c26512f3c43f",
@@ -12736,8 +12760,14 @@
     "published": "2026-12-19T05:42:27+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "9e0572989cab": {
     "id": "9e0572989cab",
@@ -12768,8 +12798,14 @@
     "published": "2026-12-19T05:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "425266ebf82c": {
     "id": "425266ebf82c",
@@ -12800,8 +12836,14 @@
     "published": "2026-12-19T04:30:04+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "af96cb17e556": {
     "id": "af96cb17e556",
@@ -12832,8 +12874,14 @@
     "published": "2026-12-19T04:17:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "80fcb3fb7cdd": {
     "id": "80fcb3fb7cdd",
@@ -12845,8 +12893,14 @@
     "published": "2026-12-19T04:16:07+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f26e94e582e3": {
     "id": "f26e94e582e3",
@@ -12915,8 +12969,14 @@
     "published": "2026-12-17T17:41:16+00:00",
     "provider": "google",
     "first_seen": "2026-12-19T09:17:16.390385+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "37ab13cb4ab9": {
     "id": "37ab13cb4ab9",
@@ -12929,7 +12989,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "5d80a9dbce27": {
     "id": "5d80a9dbce27",
@@ -12942,7 +13002,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "700e2d71a588": {
     "id": "700e2d71a588",
@@ -12974,7 +13034,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "df7c6c7e6c88": {
     "id": "df7c6c7e6c88",
@@ -12987,7 +13047,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8849f3c39792": {
     "id": "8849f3c39792",
@@ -13019,7 +13079,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "4b9616912e71": {
     "id": "4b9616912e71",
@@ -13032,7 +13092,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c9c80894a14e": {
     "id": "c9c80894a14e",
@@ -13045,7 +13105,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "11730f83d606": {
     "id": "11730f83d606",
@@ -13058,7 +13118,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "68ee4d6c0518": {
     "id": "68ee4d6c0518",
@@ -13090,7 +13150,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "d02349abf64e": {
     "id": "d02349abf64e",
@@ -13179,7 +13239,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "765daa777fb2": {
     "id": "765daa777fb2",
@@ -13199,6 +13259,84 @@
     "importance": "low",
     "topic": "other",
     "story": "filtered"
+   },
+   "0d871950841f": {
+    "id": "0d871950841f",
+    "headline": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+    "summary": "BlackRock (NYSE:BLK) faces fresh scrutiny as AI infrastructure lender exposure comes into focus following concerns around CoreWeave's financial health. CoreWeave, a major Nvidia customer and AI data center operator, is reported to be at risk of a potential loan default. Analysts are highlighting ci…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T19:06:36+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "8ca96733a5aa": {
+    "id": "8ca96733a5aa",
+    "headline": "The S&P 500 and Dow Just Had a Surprise Holiday Correction. Here Are 3 Blue Chip Stocks Built for Times Like These.",
+    "summary": "Major indexes fell more than 10%, but these three consumer blue chips have a long record of holding up when the rest of the market doesn't.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/the-s-and-p-500-and-dow-just-had-a-surprise-holiday-correction-here-are-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T18:40:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "9c8f3ac08372": {
+    "id": "9c8f3ac08372",
+    "headline": "Prediction: Now Is the Time to Buy Nvidia Stock on the Dip",
+    "summary": "It's time to strike while the iron is hot.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/prediction-now-is-the-time-to-buy-nvidia-stock-on-the-dip/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T18:25:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "7ab548e5b996": {
+    "id": "7ab548e5b996",
+    "headline": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
+    "summary": "Key TakeawaysCerebras stock is up 51% in the past month, driven by a multiyear inference partnership with Nvidia and a new Positive rating from Susquehanna. Nvidia’s turn from rival to partner, and a 2027 launch in Oracle’s cloud, give Cerebras more ways to reach customers.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T18:08:14+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "03f1826473d6": {
+    "id": "03f1826473d6",
+    "headline": "America's Biggest Power Grid Just Warned of 2027 AI Blackouts: 3 Dividend Stocks Getting Paid to Keep the Lights On",
+    "summary": "The nation's largest grid operator just warned it may have to cut power to data centers next summer to prevent rolling outages. Here are three regulated utilities turning that electricity crunch into growing dividends for 2027 and beyond.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/america-s-biggest-power-grid-just-warned-of-2027-ai-blackouts-3-dividend-stocks-getting-paid-to-keep-the-lights-on/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T15:33:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "21add68a06ab": {
+    "id": "21add68a06ab",
+    "headline": "Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang",
+    "summary": "",
+    "source": "NBC News",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZVdwdG5WNTdnWlRjX0FGQklkM3dlbDRZN3JHU0owOHJidlBNYlhxODFsbU1RU1ZPQTlWZU5YTW8xb3VWX3JwT0hKWnducVpnLW5jaEtTcUhaVWRZZVFUa2dZUExoMUk0SkFvRldzRVBRa1cxdk4xV1ZmYmZRclViZWtmQUFHc0FUNzR0ZjNSaGMxd05ZdzY5MjQ1RVY5ZHhsWkNLamZraGFIaXNGTmh1Z3p2c0FteEI2T2pZVW9fSQ?oc=5",
+    "image": null,
+    "published": "2026-12-19T00:56:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 1
    }
   },
   "story_titles": {},
@@ -13211,6 +13349,42 @@
   "sentiment_avg": null,
   "by_provider": {},
   "market": [
+   {
+    "id": "d57ec31f1f5f",
+    "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+    "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+    "published": "2026-12-19T18:19:58+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "6c4386e2131d",
+    "headline": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel - Reuters",
+    "summary": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEV6N1R4R1NWYWFZQ2Znb1I3RmZQUEttZjB4WkpXYldHTmpZcDB5bUEzcVJZOVJ6cjZaZUZpVHpBZnBESmZtRHhpazgzTkNTcklYWXpjekNBWVE0VmhkSDZrSjZrZkhYcVJSZEx5enpMZHIya1BOVWtZUDNVMlBkcFhWT3Nmb1d5OHRpZ3lDY1pKMVo5U2R3SGJVX0V6bmdOUlpHaFFreVVldllYNVc4?oc=5",
+    "published": "2026-12-19T16:38:36+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "4179e2105036",
+    "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
+    "summary": "Nvidia board consulted US national security officials before Huang's return Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+    "published": "2026-12-19T15:58:27+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "eba19c717b91",
+    "headline": "Trump administration moves to send Israel nearly $7 billion in arms, officials say - Reuters",
+    "summary": "Trump administration moves to send Israel nearly $7 billion in arms, officials say Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+    "published": "2026-12-19T15:53:20+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "1a42bb5a1bec",
     "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
@@ -13236,6 +13410,15 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
     "published": "2026-12-19T14:17:35+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "5e8ee83f0230",
+    "headline": "UN Security Council backs phased UNIFIL exit from Lebanon - Reuters",
+    "summary": "UN Security Council backs phased UNIFIL exit from Lebanon Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+    "published": "2026-12-19T14:02:39+00:00",
     "provider": "finnhub"
    },
    {
@@ -13293,15 +13476,6 @@
     "provider": "finnhub"
    },
    {
-    "id": "eba19c717b91",
-    "headline": "Trump administration moves to send Israel $7 billion in arms, NY Times reports - Reuters",
-    "summary": "Trump administration moves to send Israel $7 billion in arms, NY Times reports Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
-    "published": "2026-12-19T06:27:56+00:00",
-    "provider": "finnhub"
-   },
-   {
     "id": "82c2c6e8cab6",
     "headline": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
     "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
@@ -13329,15 +13503,6 @@
     "provider": "finnhub"
    },
    {
-    "id": "4179e2105036",
-    "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-    "summary": "Nvidia board consulted US national security officials before Huang's return Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-    "published": "2026-12-18T23:27:40+00:00",
-    "provider": "finnhub"
-   },
-   {
     "id": "3946dec56fcd",
     "headline": "Jim Cramer’s guide to investing: two lessons every investor should learn",
     "summary": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
@@ -13362,33 +13527,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
     "published": "2026-12-18T21:33:27+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "5eecdf5bb72e",
-    "headline": "France passes 2027 budget, Macron's last, ahead of presidential vote - Reuters",
-    "summary": "France passes 2027 budget, Macron's last, ahead of presidential vote Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQV092Mm1kal9iTUgxV0tMV213ZERZd2FBZUhCR2ZVT2VkY3BNQ0laYkt2cnVIVFZmRWVDUW1CXzVUSkdQQWJPbW9WU2l3NjZYVTd2a2RkbFBMelFkWjBqUUxKTWpSQVNkdnRVSmtGekpjU2dITG5XMTFwSVR4eGRpQWFyZVV2QlFDOVpvNkRLMmU3bF9yY0FKTWRlREQyTlVCX3N1eU9DSUkxeWg2ckE2Z3psUklKamkxMTZxXw?oc=5",
-    "published": "2026-12-18T21:18:18+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "44873f734f94",
-    "headline": "Oil set for weekly gain on Middle East tanker attacks - Reuters",
-    "summary": "Oil set for weekly gain on Middle East tanker attacks Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-    "published": "2026-12-18T20:23:40+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "b5b945c0fe00",
-    "headline": "Iraq militia rejects weapons confiscations, defying prime minister - Reuters",
-    "summary": "Iraq militia rejects weapons confiscations, defying prime minister Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc0NPMmlhXzN1blpDMVBvQmtaN0k1RTRrX3VNQzBsazd6b045X0VzcGxNalB4UjcyeWJ6TzNSbS11cWJaRkI1cDNOZXJRcUwwNEsxY2VTUURieG1oVmZnX2tZODVPejVJNjdVOEZmM1lCM1FsNEJ0WjVPM01Yd3VUV1U5c0c4Sm9jM3kwblJTN2NvNGhpX3lWc3Z6emlMcG4xZU1XeVNmRFlPdmpnUFhaallLV1Mwc0ptTWNBS1dvQjRwYk92SHM0SA?oc=5",
-    "published": "2026-12-18T20:04:18+00:00",
     "provider": "finnhub"
    }
   ]
@@ -13781,7 +13919,7 @@
  "usage": {
   "today": {
    "date": "2026-12-19",
-   "runs": 3,
+   "runs": 4,
    "ai_tokens": 0,
    "filtered_headlines": 23,
    "briefs_written": 0
