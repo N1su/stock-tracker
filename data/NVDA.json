@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-19T19:48:12.783494+00:00",
+ "updated_at": "2026-12-19T22:58:37.950401+00:00",
  "daily_done": "2026-12-19",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-12-19T19:48:12.780957+00:00"
+  "checked": "2026-12-19T22:58:37.946676+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -12988,8 +12988,14 @@
     "published": "2026-12-19T16:00:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "5d80a9dbce27": {
     "id": "5d80a9dbce27",
@@ -13001,8 +13007,14 @@
     "published": "2026-12-19T15:52:08+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "700e2d71a588": {
     "id": "700e2d71a588",
@@ -13033,8 +13045,14 @@
     "published": "2026-12-19T15:21:38+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "df7c6c7e6c88": {
     "id": "df7c6c7e6c88",
@@ -13046,8 +13064,14 @@
     "published": "2026-12-19T15:09:32+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8849f3c39792": {
     "id": "8849f3c39792",
@@ -13078,8 +13102,14 @@
     "published": "2026-12-19T14:52:40+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4b9616912e71": {
     "id": "4b9616912e71",
@@ -13091,8 +13121,14 @@
     "published": "2026-12-19T14:50:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c9c80894a14e": {
     "id": "c9c80894a14e",
@@ -13104,8 +13140,14 @@
     "published": "2026-12-19T14:00:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "11730f83d606": {
     "id": "11730f83d606",
@@ -13117,8 +13159,14 @@
     "published": "2026-12-19T13:50:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "68ee4d6c0518": {
     "id": "68ee4d6c0518",
@@ -13149,8 +13197,14 @@
     "published": "2026-12-19T13:36:25+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "d02349abf64e": {
     "id": "d02349abf64e",
@@ -13238,8 +13292,14 @@
     "published": "2026-12-19T13:03:39+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-19T17:08:50.808608+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "765daa777fb2": {
     "id": "765daa777fb2",
@@ -13271,7 +13331,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T19:48:12.783494+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8ca96733a5aa": {
     "id": "8ca96733a5aa",
@@ -13284,7 +13344,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T19:48:12.783494+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9c8f3ac08372": {
     "id": "9c8f3ac08372",
@@ -13297,7 +13357,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T19:48:12.783494+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7ab548e5b996": {
     "id": "7ab548e5b996",
@@ -13310,7 +13370,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T19:48:12.783494+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "03f1826473d6": {
     "id": "03f1826473d6",
@@ -13323,7 +13383,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-19T19:48:12.783494+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "21add68a06ab": {
     "id": "21add68a06ab",
@@ -13335,6 +13395,186 @@
     "published": "2026-12-19T00:56:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-19T19:48:12.783494+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "4217dfceb3cd": {
+    "id": "4217dfceb3cd",
+    "headline": "Warren Buffett Said in 1999 That the Stock Market Was Unlikely to Repeat Its Previous 17 Years. History Says He Was Right.",
+    "summary": "Even the modest return he predicted for the next 17 years turned out to be too high.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/warren-buffett-said-in-1999-that-the-stock-market-was-unlikely-to-repeat-its-previous-17-years-history-says-he-was-right/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T21:58:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "66cf5c08b4b2": {
+    "id": "66cf5c08b4b2",
+    "headline": "“The big drawdown is coming” — Gareth Soloway on what to do now",
+    "summary": "How should retail investors position their portfolios before a projected 5-year bear market takes hold in 2027? Gareth Soloway of Verified Investing breaks down why Wall Street could still deliver a “rip your face off” Santa Claus rally first—and the exact S&P 500 levels every investor needs to ...",
+    "source": "Yahoo Finance",
+    "url": "https://www.thestreet.com/video/the-big-drawdown-may-be-coming-gareth-soloway-on-what-to-do-now?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T21:33:21+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "b8771f77f029": {
+    "id": "b8771f77f029",
+    "headline": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape",
+    "summary": "Quick Read Apollo Global Management and Goldman Sachs secured approximately $44 billion in financing for SpaceX to acquire Nvidia’s next-generation AI chips, in a deal that drew strong institutional investor demand. The transaction highlights the growing role of private credit...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/super-bullish-elon-musk-spacex-213004339.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T21:30:04+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f858c1e00fa0": {
+    "id": "f858c1e00fa0",
+    "headline": "Here's What Nvidia's Stock Price Could Be by the End of 2027",
+    "summary": "The iconic chipmaker is going through a difficult stretch.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/here-s-what-nvidia-s-stock-price-could-be-by-the-end-of-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T21:12:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "c26bed203d6b": {
+    "id": "c26bed203d6b",
+    "headline": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+    "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything s…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T21:08:12+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "1adc990c7685": {
+    "id": "1adc990c7685",
+    "headline": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+    "summary": "Even most avid Tesla bulls probably aren’t this optimistic.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T20:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "568694683665": {
+    "id": "568694683665",
+    "headline": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+    "summary": "The $22.6 billion price tag isn't the cost investors should be watching.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/is-taiwan-semiconductor-stock-a-buy-after-it-picked-texas-for-a-new-chip-plant/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T20:33:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "7d55922002cf": {
+    "id": "7d55922002cf",
+    "headline": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+    "summary": "Key TakeawaysCoreWeave stock rose 36% in a week, with Nebius and IREN rising too, as fears that lenders would stop funding AI cloud providers eased. A report that Anthropic is seeking $17 billion of debt to buy Nvidia chips shows lenders still fund GPUs, though a lab that owns its chips doesn’t nee…",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T19:36:44+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "b24a88032344": {
+    "id": "b24a88032344",
+    "headline": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+    "summary": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T19:00:07+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "acf4ef748fca": {
+    "id": "acf4ef748fca",
+    "headline": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
+    "summary": "Nvidia's stock is down big and trades at low earnings multiples, but the picture is complicated.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T17:53:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "dd7a5dd2e78a": {
+    "id": "dd7a5dd2e78a",
+    "headline": "3 Under-the-Radar Growth Stocks That Could Have a Bigger 2027",
+    "summary": "These three lesser-known companies are building businesses around some of the biggest investment opportunities heading into 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://www.barchart.com/story/news/9365103/3-under-the-radar-growth-stocks-that-could-have-a-bigger-2027?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-19T16:30:03+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "4179e2105036": {
+    "id": "4179e2105036",
+    "headline": "Nvidia board consulted US national security officials before Huang's return",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
+    "image": null,
+    "published": "2026-12-19T15:58:27+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-19T22:58:37.950401+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -13349,6 +13589,15 @@
   "sentiment_avg": null,
   "by_provider": {},
   "market": [
+   {
+    "id": "d0bb61084086",
+    "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+    "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+    "published": "2026-12-19T19:47:32+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "d57ec31f1f5f",
     "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
@@ -13518,15 +13767,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
     "published": "2026-12-18T22:54:46+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "75ae98755e54",
-    "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-    "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-    "published": "2026-12-18T21:33:27+00:00",
     "provider": "finnhub"
    }
   ]
@@ -13919,9 +14159,9 @@
  "usage": {
   "today": {
    "date": "2026-12-19",
-   "runs": 4,
+   "runs": 5,
    "ai_tokens": 0,
-   "filtered_headlines": 23,
+   "filtered_headlines": 27,
    "briefs_written": 0
   }
  },
