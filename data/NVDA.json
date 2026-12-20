@@ -2,9 +2,14 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-20T19:59:40.376006+00:00",
+ "updated_at": "2026-12-20T23:28:30.278923+00:00",
  "daily_done": "2026-12-20",
- "market": {},
+ "market": {
+  "is_open": false,
+  "session": null,
+  "holiday": null,
+  "checked": "2026-12-20T23:28:30.275898+00:00"
+ },
  "profile": {
   "name": "NVIDIA Corporation",
   "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
@@ -13597,8 +13602,14 @@
     "published": "2026-12-20T16:51:04+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "25bc22c202f3": {
     "id": "25bc22c202f3",
@@ -13610,8 +13621,14 @@
     "published": "2026-12-20T16:22:20+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a39f1764a09d": {
     "id": "a39f1764a09d",
@@ -13642,8 +13659,14 @@
     "published": "2026-12-20T16:03:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "3143d3211f90": {
     "id": "3143d3211f90",
@@ -13674,8 +13697,14 @@
     "published": "2026-12-20T15:08:29+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "11f67951ca38": {
     "id": "11f67951ca38",
@@ -13725,8 +13754,14 @@
     "published": "2026-12-20T14:51:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ed7232eb60be": {
     "id": "ed7232eb60be",
@@ -13738,8 +13773,14 @@
     "published": "2026-12-20T14:39:10+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c156a16f07b2": {
     "id": "c156a16f07b2",
@@ -13751,8 +13792,14 @@
     "published": "2026-12-20T14:37:47+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c176e08f5589": {
     "id": "c176e08f5589",
@@ -13764,8 +13811,14 @@
     "published": "2026-12-20T14:37:05+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "1e0f0fdba36d": {
     "id": "1e0f0fdba36d",
@@ -13777,8 +13830,14 @@
     "published": "2026-12-20T14:31:42+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7ddaa2efb031": {
     "id": "7ddaa2efb031",
@@ -13809,8 +13868,14 @@
     "published": "2026-12-20T14:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7e6ea702a517": {
     "id": "7e6ea702a517",
@@ -13841,8 +13906,14 @@
     "published": "2026-12-20T14:05:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6962333e87c7": {
     "id": "6962333e87c7",
@@ -13854,8 +13925,14 @@
     "published": "2026-12-16T08:00:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-20T17:21:30.628061+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "91911e1faac7": {
     "id": "91911e1faac7",
@@ -13887,7 +13964,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e1272d453140": {
     "id": "e1272d453140",
@@ -13919,7 +13996,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "35b575e9c258": {
     "id": "35b575e9c258",
@@ -13932,7 +14009,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0518100fd7a0": {
     "id": "0518100fd7a0",
@@ -13945,7 +14022,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "605d740bc0bd": {
     "id": "605d740bc0bd",
@@ -13958,7 +14035,7 @@
     "provider": "google",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "6b32ce90b76c": {
     "id": "6b32ce90b76c",
@@ -13990,7 +14067,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "d05acfbd7075": {
     "id": "d05acfbd7075",
@@ -14003,7 +14080,147 @@
     "provider": "google",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
     "sorted": false,
+    "sort_attempts": 2
+   },
+   "6818742cd73e": {
+    "id": "6818742cd73e",
+    "headline": "Dow Jones Futures Rise After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+    "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-rise-after.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T23:07:12+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c9d56febe962": {
+    "id": "c9d56febe962",
+    "headline": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+    "summary": "Space Exploration Technologies' AI segment now brings in over half its revenue, and it relies heavily on two customers.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T21:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "b59b8ef17538": {
+    "id": "b59b8ef17538",
+    "headline": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+    "summary": "NVIDIA (NasdaqGS: NVDA) faces fresh regulatory pressure after the U.S. Senate passed broad AI chip export control legislation in December 2026. The Senate package targets advanced semiconductor exports and tightens oversight of AI hardware shipments to countries flagged for national security concer…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T21:07:03+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": false,
     "sort_attempts": 1
+   },
+   "cc763b7f21ad": {
+    "id": "cc763b7f21ad",
+    "headline": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+    "summary": "Costco, Hermès, and Ferrari each get customers to pay up in a different way, and I think that ability matters even more when prices stay high.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T20:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "9a7a778493da": {
+    "id": "9a7a778493da",
+    "headline": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+    "summary": "The reactor developer sells for less than the cash on its books, and I still don't expect a rebound.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T20:47:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "8622a56821ab": {
+    "id": "8622a56821ab",
+    "headline": "Unresolved questions orbit Kazakhstan’s Data Center Valley megaproject",
+    "summary": "Nvidia’s participation in Kazakhstan’s Data Center Valley megaproject is “more of a PR stunt” than anything else, according to one observer, whose remarks underline how the investment is mired in uncertainty. Data Center Valley in northeastern Kazakhstan, which also involves a deal with US-based Fi…",
+    "source": "Yahoo Finance",
+    "url": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T20:21:15+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "d7cae7b0ed4a": {
+    "id": "d7cae7b0ed4a",
+    "headline": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+    "summary": "Here are all the \"Magnificent Seven\" stocks heading into 2027, from best to worst.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T20:05:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c5cc149c67ed": {
+    "id": "c5cc149c67ed",
+    "headline": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
+    "summary": "IREN's $9.7 billion Microsoft deal is worth nearly twice the company on paper, but delays, losses, and a $6 billion funding gap explain why the stock has crashed over 80%.",
+    "source": "Yahoo Finance",
+    "url": "https://www.barchart.com/story/news/9371879/1-000-in-iren-stock-at-its-peak-is-now-worth-about-174-its-9-7-billion-microsoft-deal-explains-why-bulls-havent-given-up?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-20T16:30:03+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-20T23:28:30.278923+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
    }
   },
   "story_titles": {},
@@ -14016,6 +14233,15 @@
   "sentiment_avg": null,
   "by_provider": {},
   "market": [
+   {
+    "id": "882805181edc",
+    "headline": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+    "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+    "published": "2026-12-20T19:42:20+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "c4726615eef5",
     "headline": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
@@ -14044,6 +14270,15 @@
     "provider": "finnhub"
    },
    {
+    "id": "e90aa9a55e40",
+    "headline": "US Senate sends college sports overhaul to Trump - Reuters",
+    "summary": "US Senate sends college sports overhaul to Trump Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+    "published": "2026-12-20T17:43:22+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "4c2dbfcacf0b",
     "headline": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
     "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
@@ -14059,24 +14294,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
     "published": "2026-12-20T17:30:12+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "882805181edc",
-    "headline": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
-    "summary": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-    "published": "2026-12-20T17:07:14+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "68b2dfd34a8b",
-    "headline": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent - Reuters",
-    "summary": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-    "published": "2026-12-20T16:56:44+00:00",
     "provider": "finnhub"
    },
    {
@@ -14113,15 +14330,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
     "published": "2026-12-20T14:30:11+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "e90aa9a55e40",
-    "headline": "US Senate sends college sports overhaul to Trump - Reuters",
-    "summary": "US Senate sends college sports overhaul to Trump Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
-    "published": "2026-12-20T14:18:58+00:00",
     "provider": "finnhub"
    },
    {
@@ -14194,6 +14402,15 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
     "published": "2026-12-20T11:39:44+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "ede82de9d339",
+    "headline": "Jordan executes three men over deadly church attack - Reuters",
+    "summary": "Jordan executes three men over deadly church attack Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+    "published": "2026-12-20T11:25:26+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14586,9 +14803,9 @@
  "usage": {
   "today": {
    "date": "2026-12-20",
-   "runs": 4,
+   "runs": 5,
    "ai_tokens": 0,
-   "filtered_headlines": 18,
+   "filtered_headlines": 24,
    "briefs_written": 0
   }
  },
