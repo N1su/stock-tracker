@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-20T23:28:30.278923+00:00",
- "daily_done": "2026-12-20",
+ "updated_at": "2026-12-21T02:09:44.423282+00:00",
+ "daily_done": "2026-12-21",
  "market": {
   "is_open": false,
-  "session": null,
+  "session": "overnight",
   "holiday": null,
-  "checked": "2026-12-20T23:28:30.275898+00:00"
+  "checked": "2026-12-21T02:09:44.415033+00:00"
  },
  "profile": {
   "name": "NVIDIA Corporation",
@@ -71,11 +71,11 @@
   }
  },
  "valuation": {
-  "forward_eps": 15.76,
+  "forward_eps": 15.77,
   "forward_pe": 9.0,
   "next_fiscal_year_end": "2028-01-25",
   "next_year_eps": 16.42527,
-  "next_year_revision_30d_pct": -0.82,
+  "next_year_revision_30d_pct": -1.02,
   "pe_ttm": 14.9798,
   "peg": 0.11591908858405019,
   "fcf_yield_pct": 4.39,
@@ -254,10 +254,15 @@
    "date": "2026-12-20",
    "price": 141.22,
    "forward_pe": 9.0
+  },
+  {
+   "date": "2026-12-21",
+   "price": 141.22,
+   "forward_pe": 9.0
   }
  ],
  "estimates": {
-  "fetched_on": "2026-12-20",
+  "fetched_on": "2026-12-21",
   "years": [
    {
     "fiscal_year_end": "2027-01-25",
@@ -609,6 +614,15 @@
   },
   {
    "date": "2026-12-20",
+   "eps": {
+    "2027-01-25": 9.63362,
+    "2028-01-25": 16.42527,
+    "2029-01-25": 21.81673,
+    "2030-01-25": 28.18917
+   }
+  },
+  {
+   "date": "2026-12-21",
    "eps": {
     "2027-01-25": 9.63362,
     "2028-01-25": 16.42527,
@@ -1159,16 +1173,16 @@
    },
    {
     "date": "2026-12-14",
-    "gradingCompany": "B of A Securities",
-    "previousGrade": "Buy",
-    "newGrade": "Buy",
+    "gradingCompany": "Evercore ISI Group",
+    "previousGrade": "In Line",
+    "newGrade": "In Line",
     "action": "maintain"
    },
    {
     "date": "2026-12-14",
-    "gradingCompany": "Evercore ISI Group",
-    "previousGrade": "In Line",
-    "newGrade": "In Line",
+    "gradingCompany": "B of A Securities",
+    "previousGrade": "Buy",
+    "newGrade": "Buy",
     "action": "maintain"
    },
    {
@@ -1208,16 +1222,16 @@
    },
    {
     "date": "2026-12-07",
-    "gradingCompany": "Baird",
-    "previousGrade": "Neutral",
-    "newGrade": "Neutral",
+    "gradingCompany": "UBS",
+    "previousGrade": "Buy",
+    "newGrade": "Buy",
     "action": "maintain"
    },
    {
     "date": "2026-12-07",
-    "gradingCompany": "UBS",
-    "previousGrade": "Buy",
-    "newGrade": "Buy",
+    "gradingCompany": "Baird",
+    "previousGrade": "Neutral",
+    "newGrade": "Neutral",
     "action": "maintain"
    },
    {
@@ -1236,6 +1250,13 @@
    },
    {
     "date": "2026-11-23",
+    "gradingCompany": "Needham",
+    "previousGrade": "Buy",
+    "newGrade": "Buy",
+    "action": "maintain"
+   },
+   {
+    "date": "2026-11-23",
     "gradingCompany": "Baird",
     "previousGrade": "Neutral",
     "newGrade": "Neutral",
@@ -1243,14 +1264,7 @@
    },
    {
     "date": "2026-11-23",
-    "gradingCompany": "Bernstein",
-    "previousGrade": "Market Perform",
-    "newGrade": "Outperform",
-    "action": "upgrade"
-   },
-   {
-    "date": "2026-11-23",
-    "gradingCompany": "Needham",
+    "gradingCompany": "Citigroup",
     "previousGrade": "Buy",
     "newGrade": "Buy",
     "action": "maintain"
@@ -1695,7 +1709,7 @@
   ],
   "summary": {
    "days": 90,
-   "sold_usd": 16282541,
+   "sold_usd": 9496008,
    "bought_usd": 0,
    "sellers": 3,
    "buyers": 0
@@ -5023,234 +5037,6 @@
  "press_releases": [],
  "news": {
   "items": {
-   "b59fdd42eb5f": {
-    "id": "b59fdd42eb5f",
-    "headline": "Dan Ives says Jensen Huang's time at Nvidia may be running out",
-    "summary": "Wall Street’s loudest Nvidia bull just named his AI winners for 2027. The company he calls the linchpin of the boom isn’t on the list.",
-    "source": "Yahoo Finance",
-    "url": "https://www.thestreet.com/investing/dan-ives-says-jensen-huangs-time-at-nvidia-may-be-running-out?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T02:03:00+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "8b43af07be2c": {
-    "id": "8b43af07be2c",
-    "headline": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
-    "summary": "The leading cryptocurrency's latest crash could have further to fall, which makes sizing a stake more important than timing it.",
-    "source": "Yahoo Finance",
-    "url": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T01:05:43+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "filtered": true,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "filtered"
-   },
-   "eee9e9cf1a39": {
-    "id": "eee9e9cf1a39",
-    "headline": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-    "summary": "Key TakeawaysElon Musk told Tim Pool that AI has been improving itself for a while, and that each cycle now comes faster. A faster loop means more training experiments, and more demand for Nvidia’s chips.",
-    "source": "Yahoo Finance",
-    "url": "https://www.tikr.com/blog/musk-ai-has-been-in-recursive-self-improvement-for-a-while-that-keeps-nvidias-biggest-customers-spending?ref=yahoofinance&tlnk=yf-261212-jm4cwcvj&.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T00:50:30+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "9df5ea38cc82": {
-    "id": "9df5ea38cc82",
-    "headline": "How Much Enterprise Products Stock Would It Take to Become a Millionaire?",
-    "summary": "Enterprise Products Partners has had an annual total return of 11.45% over the past decade.",
-    "source": "Yahoo Finance",
-    "url": "https://www.fool.com/investing/2026/12/12/how-much-enterprise-products-stock-would-it-take-to-become-a-millionaire/?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T00:50:01+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "filtered": true,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "filtered"
-   },
-   "2e410b04c8d0": {
-    "id": "2e410b04c8d0",
-    "headline": "Anthropic raises a red flag weeks before training its next model",
-    "summary": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic’s newest risk disclosure suggests why he’s sounding the alarm now.",
-    "source": "Yahoo Finance",
-    "url": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T00:37:00+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "99b18f120eb8": {
-    "id": "99b18f120eb8",
-    "headline": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right?",
-    "summary": "Key TakeawaysGeorge Noble said Nvidia “might only earn $1. 25 a share,” about an eighth of the $9.",
-    "source": "Yahoo Finance",
-    "url": "https://www.tikr.com/blog/opinion-nvidia-might-only-earn-1-25-a-share-per-george-noble-wall-street-disagrees-whos-right?ref=yahoofinance&tlnk=yf-261212-2vhr8jpr&.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T00:35:24+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "f417554898e0": {
-    "id": "f417554898e0",
-    "headline": "Is Self-Improving AI an Investment Risk or Opportunity?",
-    "summary": "Leopold Aschenbrenner rose to investing stardom in 2026 on the back of some concentrated investments in many top AI stocks. This investor has some opinions on where things are going next.",
-    "source": "Yahoo Finance",
-    "url": "https://www.fool.com/investing/2026/12/12/is-self-improving-ai-an-investment-risk-or-opportunity/?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T00:28:02+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "03bb31659b5f": {
-    "id": "03bb31659b5f",
-    "headline": "Will Micron Be the Next Memory Stock to Split Its Shares?",
-    "summary": "The memory chipmaker hasn't split its shares since 2000, but a close peer split 8-for-1 last month.",
-    "source": "Yahoo Finance",
-    "url": "https://www.fool.com/investing/2026/12/12/will-micron-be-the-next-memory-stock-to-split-its-shares/?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T00:28:02+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T06:24:04.014603+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "01c8bbaf7252": {
-    "id": "01c8bbaf7252",
-    "headline": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
-    "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 20…",
-    "source": "Yahoo Finance",
-    "url": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T08:36:04+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T10:00:01.149356+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "d1a5a604aa73": {
-    "id": "d1a5a604aa73",
-    "headline": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-    "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
-    "source": "Yahoo Finance",
-    "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T08:30:50+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T10:00:01.149356+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "ada979ebe6a3": {
-    "id": "ada979ebe6a3",
-    "headline": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
-    "summary": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%.",
-    "source": "Yahoo Finance",
-    "url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T07:52:02+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T10:00:01.149356+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "a059f3602efa": {
-    "id": "a059f3602efa",
-    "headline": "These 4 Stocks Have Risen Since the Sell-Off Began. Here's What They Have in Common.",
-    "summary": "One of them closed at its lowest price of the year on the day the market peaked.",
-    "source": "Yahoo Finance",
-    "url": "https://www.fool.com/investing/2026/12/12/these-4-stocks-have-risen-since-the-sell-off-began-here-s-what-they-have-in-common/?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T03:12:02+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-13T10:00:01.149356+00:00",
-    "sorted": true,
-    "filtered": true,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "filtered"
-   },
    "1cec478416b1": {
     "id": "1cec478416b1",
     "headline": "Dow Jones Futures Rise: Can Market Rebound? Oracle, Micron Earnings Ahead",
@@ -5516,101 +5302,6 @@
     "importance": "low",
     "topic": "other",
     "story": "filtered"
-   },
-   "06cfce217e65": {
-    "id": "06cfce217e65",
-    "headline": "Opinion: “We’re in a Bubble and We’re Going to Have a Bigger Bubble,” per Mike Novogratz. Then a Nasdaq Plunge",
-    "summary": "Key TakeawaysGalaxy Digital CEO Mike Novogratz said the market is in a bubble that will get bigger before a 20% to 25% fast fall in the Nasdaq. Nvidia trades at 9.",
-    "source": "Yahoo Finance",
-    "url": "https://www.tikr.com/blog/opinion-were-in-a-bubble-and-were-going-to-have-a-bigger-bubble-per-mike-novogratz-then-a-nasdaq-plunge?ref=yahoofinance&tlnk=yf-261213-66pxhpm5&.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T23:50:57+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-14T03:48:37.782507+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "2efe660f1049": {
-    "id": "2efe660f1049",
-    "headline": "Opinion: “The U.S. Economy Is Basically an AI Economy,” per a CNBC Guest. Nvidia’s Slide Is Everyone’s Problem Now",
-    "summary": "Key TakeawaysNvidia (NVDA) hit its lowest share price of 2026 on December 11, despite quarterly revenue more than doubling year over year. Microsoft (MSFT) and Amazon (AMZN) have dramatically increased capital spending, while Alphabet (GOOG) and Meta Platforms (META) expect combined capital expendi…",
-    "source": "Yahoo Finance",
-    "url": "https://www.tikr.com/blog/opinion-the-u-s-economy-is-basically-an-ai-economy-per-a-cnbc-guest-nvidias-slide-is-everyones-problem-now?ref=yahoofinance&tlnk=yf-261213-qw927xqg&.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T23:27:45+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-14T03:48:37.782507+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "56df4a376311": {
-    "id": "56df4a376311",
-    "headline": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
-    "summary": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls.",
-    "source": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/m/cb3d07fb-f643-30da-9117-f21890cff1fe/stock-futures-are-rising.html?.tsrc=rss",
-    "image": null,
-    "published": "2026-12-13T23:05:00+00:00",
-    "provider": "yahoo",
-    "first_seen": "2026-12-14T03:48:37.782507+00:00",
-    "sorted": true,
-    "filtered": true,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "filtered"
-   },
-   "1d1b779838f2": {
-    "id": "1d1b779838f2",
-    "headline": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
-    "summary": "",
-    "source": "WSJ",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5",
-    "image": null,
-    "published": "2026-12-13T17:00:00+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-14T03:48:37.782507+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "3ab39832b5fd": {
-    "id": "3ab39832b5fd",
-    "headline": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
-    "summary": "",
-    "source": "Yahoo Finance",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcV92TTlhTEk2aXN4c2oyNkx3djJBa0xRenNaOWg2QkpCblAyd2xWR3dZVG1zUW01V0xLNU5kVTRxb0hBY2RJNFczRl9ZaWpWek1aOFdQZ0l3TG5DMW1udzR0SWNXY0FiSlhzQ0xLTnVuRjdDd0dhS3RvNE0wcnRuWGVjUmdYcVYxQnBqYkJMOGtTV3VxVmpvakZnblZTM1RnOGtCQWs1MGc3RHJBRzJodWZJWU1PR0E1Q08zNGdVTS1tendCUVFwal85cFRvYzc4Q1E?oc=5",
-    "image": null,
-    "published": "2026-12-13T14:00:00+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-14T03:48:37.782507+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
    },
    "77447f05e2a6": {
     "id": "77447f05e2a6",
@@ -10381,25 +10072,6 @@
     "topic": "other",
     "story": "filtered"
    },
-   "06ebf6b5ac14": {
-    "id": "06ebf6b5ac14",
-    "headline": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia",
-    "summary": "",
-    "source": "NPR",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnd2SHRyc0dwR1hfZWtsVDdkYms4NHZwVE5Va2tFbDlFR0xZT3FYYTVjM25YQlp3eDNYZVZkRWNDWDUwMGJzYjFlWlhPd0g2NFdIYWg3NURIdWpGMS05MjJWLWZDZXFtQUhWVUEtSVNSX3JOYW9jVE1FSWxDZjM4UUJ0MGk0MjlBN3NsaFdhNnhUdnJUYkg2TzF3LWtjMHBRVlo2TEQxZmEzX2ZmbDRLTzJBM00?oc=5",
-    "image": null,
-    "published": "2026-12-13T12:15:47+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-18T02:22:40.651373+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
    "99bc885cf8b9": {
     "id": "99bc885cf8b9",
     "headline": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
@@ -12042,25 +11714,6 @@
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
     "image": null,
     "published": "2026-12-17T11:13:00+00:00",
-    "provider": "google",
-    "first_seen": "2026-12-19T02:15:00.572477+00:00",
-    "sorted": true,
-    "sort_attempts": 3,
-    "relevant": false,
-    "ai_summary": "",
-    "impact": "neutral",
-    "importance": "low",
-    "topic": "other",
-    "story": "unsorted"
-   },
-   "e3420662851f": {
-    "id": "e3420662851f",
-    "headline": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
-    "summary": "",
-    "source": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iTVB5ZUFDSFFJQ3cxcllQY2NWVDZvakZmazlBUU5zVzN5QXBZSVRHeW9GUWVOclJGcHJCSzFtclc4REp6ekRNVHpuTkVwbnlFOW85OEhvZUlrbndGZWgyVmRSdXlZcmI2ZWtZd0dGeGo4RFRwU0trWjRR?oc=5",
-    "image": null,
-    "published": "2026-12-13T08:00:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-19T02:15:00.572477+00:00",
     "sorted": true,
@@ -13963,8 +13616,14 @@
     "published": "2026-12-20T19:05:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e1272d453140": {
     "id": "e1272d453140",
@@ -13995,8 +13654,14 @@
     "published": "2026-12-20T18:29:42+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "35b575e9c258": {
     "id": "35b575e9c258",
@@ -14008,8 +13673,14 @@
     "published": "2026-12-20T18:24:08+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "0518100fd7a0": {
     "id": "0518100fd7a0",
@@ -14021,8 +13692,14 @@
     "published": "2026-12-20T17:50:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "605d740bc0bd": {
     "id": "605d740bc0bd",
@@ -14034,8 +13711,14 @@
     "published": "2026-12-20T17:39:54+00:00",
     "provider": "google",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6b32ce90b76c": {
     "id": "6b32ce90b76c",
@@ -14066,8 +13749,14 @@
     "published": "2026-12-20T15:22:07+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "d05acfbd7075": {
     "id": "d05acfbd7075",
@@ -14079,8 +13768,14 @@
     "published": "2026-12-17T19:11:30+00:00",
     "provider": "google",
     "first_seen": "2026-12-20T19:59:40.376006+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6818742cd73e": {
     "id": "6818742cd73e",
@@ -14131,7 +13826,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T23:28:30.278923+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "cc763b7f21ad": {
     "id": "cc763b7f21ad",
@@ -14182,7 +13877,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-20T23:28:30.278923+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "d7cae7b0ed4a": {
     "id": "d7cae7b0ed4a",
@@ -14221,6 +13916,19 @@
     "importance": "low",
     "topic": "other",
     "story": "filtered"
+   },
+   "a4b015d9bb0b": {
+    "id": "a4b015d9bb0b",
+    "headline": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+    "summary": "Nvidia has bounced back from some nasty years in the stock market. This one, however, is unlike any other.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-21T01:09:22+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-21T02:09:44.423282+00:00",
+    "sorted": false,
+    "sort_attempts": 1
    }
   },
   "story_titles": {},
@@ -14234,12 +13942,30 @@
   "by_provider": {},
   "market": [
    {
+    "id": "f5044ab7b1f2",
+    "headline": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
+    "summary": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+    "published": "2026-12-21T01:06:03+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "555d127ec331",
+    "headline": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port - Reuters",
+    "summary": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
+    "published": "2026-12-20T23:01:14+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "882805181edc",
     "headline": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
     "summary": "One killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
-    "published": "2026-12-20T19:42:20+00:00",
+    "published": "2026-12-20T20:11:10+00:00",
     "provider": "finnhub"
    },
    {
@@ -14393,24 +14119,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVJLX2hHUThzeWw5M19IRHpQWkNXTXpvYzg2ZEtXRTVkU1poME52WGFDVzNLUWhGMEdKNkxLOWQ4OXhtcHB5QWJSQ2tQbzA1UThxY0pmRUpIUVlnTkVQM3NNSkt2TFZoSnU3WnBXNXoxQWxfT0Jab2tWZ3drSldNbE1aSUgwc3NtbEloaWhvUk5TUUpqLXc?oc=5",
     "published": "2026-12-20T12:18:47+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "5ec3acbf3ee1",
-    "headline": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' - Reuters",
-    "summary": "Pope welcomes Christmas ceasefires for Ukraine, urges 'just and lasting peace' Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVAtWUw5VmJ4SlBhdmVMMFVZTmxwX1gzdTZ3U0pSRHhpMVB0ekw2cndYOWlKUVRjMmdTZXVQRWRJUWtnV3AtNlhtajl5MmdHSlVrZVBYTHRkZl8wOXQtTHk4czEza3liU0tWamVBbnBLZnpTT0xOUVlRX3pCdmhEM3RpRTd0eGxFRjNCNVVDbm4tMUswZW5qZWJuNlZZZGJheUl5NEhMbnRXVjIyMU1UQzhjZXdLc3loUnc?oc=5",
-    "published": "2026-12-20T11:39:44+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "ede82de9d339",
-    "headline": "Jordan executes three men over deadly church attack - Reuters",
-    "summary": "Jordan executes three men over deadly church attack Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
-    "published": "2026-12-20T11:25:26+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14789,7 +14497,7 @@
   "reason": "high importance news"
  },
  "outlook_count": {
-  "2026-12-20": 0
+  "2026-12-21": 0
  },
  "drivers": [
   "AI demand",
@@ -14802,10 +14510,10 @@
  ],
  "usage": {
   "today": {
-   "date": "2026-12-20",
-   "runs": 5,
+   "date": "2026-12-21",
+   "runs": 1,
    "ai_tokens": 0,
-   "filtered_headlines": 24,
+   "filtered_headlines": 0,
    "briefs_written": 0
   }
  },
