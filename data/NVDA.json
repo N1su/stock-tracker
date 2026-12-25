@@ -2,9 +2,14 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-25T00:01:58.799143+00:00",
+ "updated_at": "2026-12-25T03:10:15.621544+00:00",
  "daily_done": "2026-12-25",
- "market": {},
+ "market": {
+  "is_open": false,
+  "session": null,
+  "holiday": "Christmas",
+  "checked": "2026-12-25T03:10:15.618922+00:00"
+ },
  "profile": {
   "name": "Nvidia Corp",
   "logo": "https://static2.finnhub.io/file/publicdatany/finnhubimage/stock_logo/942959144056.png",
@@ -13802,8 +13807,14 @@
     "published": "2026-12-24T19:05:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c5cb4031331c": {
     "id": "c5cb4031331c",
@@ -13834,8 +13845,14 @@
     "published": "2026-12-24T18:37:27+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c345966a771b": {
     "id": "c345966a771b",
@@ -13847,8 +13864,14 @@
     "published": "2026-12-24T18:35:40+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "9a41ae778fc2": {
     "id": "9a41ae778fc2",
@@ -13860,8 +13883,14 @@
     "published": "2026-12-24T18:33:42+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "3eb253f3b413": {
     "id": "3eb253f3b413",
@@ -13892,8 +13921,14 @@
     "published": "2026-12-24T18:29:18+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c43542425727": {
     "id": "c43542425727",
@@ -13905,8 +13940,14 @@
     "published": "2026-12-24T18:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "12e053fe6fd3": {
     "id": "12e053fe6fd3",
@@ -13956,8 +13997,14 @@
     "published": "2026-12-24T18:06:23+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a7af68ede00a": {
     "id": "a7af68ede00a",
@@ -13988,8 +14035,14 @@
     "published": "2026-12-24T17:56:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "332f27396f4f": {
     "id": "332f27396f4f",
@@ -14001,8 +14054,14 @@
     "published": "2026-12-24T17:45:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "23797da3706a": {
     "id": "23797da3706a",
@@ -14052,8 +14111,14 @@
     "published": "2026-12-24T17:37:51+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e2dd2f401cfc": {
     "id": "e2dd2f401cfc",
@@ -14065,8 +14130,14 @@
     "published": "2026-12-24T17:37:27+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-24T19:28:27.299659+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "90f71a407cc0": {
     "id": "90f71a407cc0",
@@ -14079,7 +14150,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c45c3911a9f2": {
     "id": "c45c3911a9f2",
@@ -14111,7 +14182,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8553bd69d089": {
     "id": "8553bd69d089",
@@ -14124,7 +14195,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c9e9fc31fd2d": {
     "id": "c9e9fc31fd2d",
@@ -14137,7 +14208,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "dba6a6d0a72b": {
     "id": "dba6a6d0a72b",
@@ -14150,7 +14221,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "86663f30838a": {
     "id": "86663f30838a",
@@ -14163,7 +14234,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "4217011c3b56": {
     "id": "4217011c3b56",
@@ -14233,7 +14304,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c3d0566ea5fb": {
     "id": "c3d0566ea5fb",
@@ -14246,7 +14317,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "262ddae84e21": {
     "id": "262ddae84e21",
@@ -14278,7 +14349,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "29dff80c66f7": {
     "id": "29dff80c66f7",
@@ -14291,7 +14362,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "2f1171e307cd": {
     "id": "2f1171e307cd",
@@ -14342,7 +14413,7 @@
     "provider": "google",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7969ef8c8e0f": {
     "id": "7969ef8c8e0f",
@@ -14355,7 +14426,90 @@
     "provider": "google",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
     "sorted": false,
+    "sort_attempts": 2
+   },
+   "33d8a7f6cf32": {
+    "id": "33d8a7f6cf32",
+    "headline": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
+    "summary": "The chipmaker could ultimately make more money renting out its systems than it does selling them.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/24/jensen-huang-just-said-nvidia-s-chip-rental-plan-will-turn-out-fantastic-for-shareholders-here-s-where-i-stand-on-the-stock/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T02:37:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T03:10:15.621544+00:00",
+    "sorted": false,
     "sort_attempts": 1
+   },
+   "73be561463b6": {
+    "id": "73be561463b6",
+    "headline": "Netflix Stock Fell 33% in 2026. Is It Finally a Buy?",
+    "summary": "Netflix's challenges have created a much cheaper valuation.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/24/netflix-stock-fell-33-in-2026-is-it-finally-a-buy/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T02:11:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T03:10:15.621544+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "334d97481192": {
+    "id": "334d97481192",
+    "headline": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+    "summary": "Wall Street anticipates further gains in US equities in 2027. However, Goldman Sachs Research predicts that earnings will contribute more than rising share prices to drive performance, with earnings growth slowing to a still respectable 11% from over 30% in 2026. Slowing data centre expenditure wil…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T02:10:21+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T03:10:15.621544+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "8347f1dbb577": {
+    "id": "8347f1dbb577",
+    "headline": "‘I’ll Sign It’: Trump Says US Will ‘Guard’ Elite Chips, as China Vows ‘Resolute Countermeasures’ Against Export Control Bill",
+    "summary": "President Donald Trump said Thursday that he will sign legislation tightening U.S. export controls on advanced chips to China, while playing down the risk of retaliation from Beijing. ‘I’ll Sign It’ Trump told reporters in Palm Beach, Florida, that he had seen the bill, which had just been delivere…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T01:49:03+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T03:10:15.621544+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "01e38b540be0": {
+    "id": "01e38b540be0",
+    "headline": "Centrus Energy vs. Nano Nuclear: Which Nuclear Stock Has the Clearer Path in 2027?",
+    "summary": "Which of these fallen nuclear stocks has a better shot at a comeback?",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/24/centrus-energy-vs-nano-nuclear-which-nuclear-stock-has-the-clearer-path-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-24T21:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T03:10:15.621544+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
    }
   },
   "story_titles": {},
@@ -14368,6 +14522,24 @@
   "sentiment_avg": null,
   "by_provider": {},
   "market": [
+   {
+    "id": "762ef14161ca",
+    "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
+    "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+    "published": "2026-12-24T23:44:56+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "d244282a156d",
+    "headline": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world - Reuters",
+    "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
+    "published": "2026-12-24T21:53:43+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "29484bdb313b",
     "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
@@ -14414,6 +14586,15 @@
     "provider": "finnhub"
    },
    {
+    "id": "eee4d18151e6",
+    "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+    "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+    "published": "2026-12-24T18:56:25+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "06ef4e5d5a1a",
     "headline": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power - Reuters",
     "summary": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power Reuters",
@@ -14447,15 +14628,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQk9BaGdlRC1Ed0VrRlJYRDY3ZUJOM2VxMHB6aHpCNUc5em0yXzVpdzd3X0RRdXFjWVpnRzR6cklTRU4zSzFQNnFDNVpWRFFMWjRSYnd2RWttZGxzcUtteDRISk9CbE80cVY2Y1h2S2VjYzdMOWdUNUpZc0dtUzlKbWFPV3lvVTVEY1l0STZ6bEl2MVJ6YkRMcHQyRldkTkJON0Vz?oc=5",
     "published": "2026-12-24T17:06:33+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d00aa7249ac8",
-    "headline": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
-    "summary": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5",
-    "published": "2026-12-24T16:55:01+00:00",
     "provider": "finnhub"
    },
    {
@@ -14495,21 +14667,21 @@
     "provider": "finnhub"
    },
    {
+    "id": "315fbc206805",
+    "headline": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
+    "summary": "Bombing at funeral in northwest Pakistan kills at least 19, police say Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+    "published": "2026-12-24T14:18:03+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "e837826bda1f",
     "headline": "Business is booming in the year-round Christmas town",
     "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
     "source": "CNBC",
     "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
     "published": "2026-12-24T13:00:02+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "762ef14161ca",
-    "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-    "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-    "published": "2026-12-24T12:17:02+00:00",
     "provider": "finnhub"
    },
    {
@@ -14528,24 +14700,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnVzSmIwYjZWdGVqVDZVS1M4S185Qk9wR1czaFZudTR1TDlLbFZMNDJSdGtKbG1qTXhVRkFDcndZdHE5M2ppMDd2ZmEwNnlsMTZ5Um5pMjkwOWdXazBkUzZnWlZ4dkFmVmdLZDhJUTJIc0JVa2NaTmU4RXpheGk3al9DSzQyZ0RoamZ0ZmZ3ZDVteHJhZExhVkNzRmJMeEx1eVRDaWFLei1wYllXTjNud0ZB?oc=5",
     "published": "2026-12-24T10:09:43+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "7882b7ff9827",
-    "headline": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
-    "summary": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
-    "published": "2026-12-24T08:45:36+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "633e3b956c15",
-    "headline": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks - Reuters",
-    "summary": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
-    "published": "2026-12-24T07:58:18+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14938,9 +15092,9 @@
  "usage": {
   "today": {
    "date": "2026-12-25",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 7,
+   "filtered_headlines": 10,
    "briefs_written": 0
   }
  },
