@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-25T03:10:15.621544+00:00",
+ "updated_at": "2026-12-25T10:39:11.947485+00:00",
  "daily_done": "2026-12-25",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": "Christmas",
-  "checked": "2026-12-25T03:10:15.618922+00:00"
+  "checked": "2026-12-25T10:39:11.943376+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -14149,8 +14149,14 @@
     "published": "2026-12-24T23:27:17+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c45c3911a9f2": {
     "id": "c45c3911a9f2",
@@ -14181,8 +14187,14 @@
     "published": "2026-12-24T22:36:22+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8553bd69d089": {
     "id": "8553bd69d089",
@@ -14194,8 +14206,14 @@
     "published": "2026-12-24T22:24:47+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c9e9fc31fd2d": {
     "id": "c9e9fc31fd2d",
@@ -14207,8 +14225,14 @@
     "published": "2026-12-24T22:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "dba6a6d0a72b": {
     "id": "dba6a6d0a72b",
@@ -14220,8 +14244,14 @@
     "published": "2026-12-24T22:17:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "86663f30838a": {
     "id": "86663f30838a",
@@ -14233,8 +14263,14 @@
     "published": "2026-12-24T22:11:26+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4217011c3b56": {
     "id": "4217011c3b56",
@@ -14303,8 +14339,14 @@
     "published": "2026-12-24T21:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "c3d0566ea5fb": {
     "id": "c3d0566ea5fb",
@@ -14316,8 +14358,14 @@
     "published": "2026-12-24T21:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "262ddae84e21": {
     "id": "262ddae84e21",
@@ -14348,8 +14396,14 @@
     "published": "2026-12-24T20:36:18+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "29dff80c66f7": {
     "id": "29dff80c66f7",
@@ -14361,8 +14415,14 @@
     "published": "2026-12-24T20:02:34+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "2f1171e307cd": {
     "id": "2f1171e307cd",
@@ -14412,8 +14472,14 @@
     "published": "2026-12-24T14:10:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7969ef8c8e0f": {
     "id": "7969ef8c8e0f",
@@ -14425,8 +14491,14 @@
     "published": "2026-12-24T12:27:24+00:00",
     "provider": "google",
     "first_seen": "2026-12-25T00:01:58.799143+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "33d8a7f6cf32": {
     "id": "33d8a7f6cf32",
@@ -14439,7 +14511,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T03:10:15.621544+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "73be561463b6": {
     "id": "73be561463b6",
@@ -14490,7 +14562,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T03:10:15.621544+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "01e38b540be0": {
     "id": "01e38b540be0",
@@ -14510,6 +14582,308 @@
     "importance": "low",
     "topic": "other",
     "story": "filtered"
+   },
+   "d1c3c7af492f": {
+    "id": "d1c3c7af492f",
+    "headline": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+    "summary": "Two companies that check AI chips for flaws could be among the biggest winners as chipmakers spend more in 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T10:29:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "cb9d83ea2f04": {
+    "id": "cb9d83ea2f04",
+    "headline": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street",
+    "summary": "Despite the recent sell-off in the stock market, analysts are bullish on several AI stocks.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/artificial-intelligence-ai-stocks-with-upside-wall-street-nvidia-marvell/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T10:29:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "aa848907ffaf": {
+    "id": "aa848907ffaf",
+    "headline": "Here's How Much McDonald's Stock You Would Need to Collect $1,200 in Dividends in 2027",
+    "summary": "The stock’s been a subpar performer so far this year, but its ability to dish out reliable dividend payments hasn’t changed.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/here-s-how-much-mcdonald-s-stock-you-would-need-to-collect-usd1-200-in-dividends-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T10:29:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "bf8b066e77b4": {
+    "id": "bf8b066e77b4",
+    "headline": "Nvidia Stock Cut Puts AI Data Center Financing In Focus",
+    "summary": "Nvidia’s credit rating cut has thrown a spotlight on something investors rarely read about in earnings slides, the quiet web of guarantees and vendor financing that helps power AI data centers and neocloud infrastructure. Those contingent promises can become very real risks or support levers. This…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-cut-puts-ai-100701480.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T10:07:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "fa84126c55dd": {
+    "id": "fa84126c55dd",
+    "headline": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
+    "summary": "Key TakeawaysPresident Trump said he will sign the chip export bill. Congress passed it amid allegations that Nvidia chips reached China illegally, and China has threatened retaliation.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/trump-will-sign-the-chip-bill-lumentums-115-billion-marvell-deal-still-needs-beijings-approval?ref=yahoofinance&tlnk=yf-261225-68w39447&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T09:49:25+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "6b80993c1453": {
+    "id": "6b80993c1453",
+    "headline": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
+    "summary": "Key TakeawaysAnthropic closed at a record high on Dec. 24 and is now worth about $2.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T09:48:19+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "006f6b48c43c": {
+    "id": "006f6b48c43c",
+    "headline": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
+    "summary": "Some of America's most valuable technology stocks are more attractive than others heading into the new year.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T09:30:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "987d82a1c8d6": {
+    "id": "987d82a1c8d6",
+    "headline": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+    "summary": "Fed Chair Kevin Warsh and the Federal Open Market Committee (FOMC) have been left with no choice but to get tough on Trumpflation.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/donald-trump-told-fed-there-is-no-inflation-economists-link-2-of-3-biggest-inflation-drivers-to-president/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T09:26:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "de76fe1cdb6a": {
+    "id": "de76fe1cdb6a",
+    "headline": "NVIDIA Stock And 2 AI Infrastructure Picks For Data Center Growth",
+    "summary": "Fresh limits on China’s access to elite U.S. AI chips have jolted the market’s view of where future computing power gets built and who supplies it. Money can shift quickly when one of the world’s biggest buyers faces new restrictions, and that can reward investors who understand the ripple effects.…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-2-ai-infrastructure-091130534.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T09:11:30+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "e456c144032c": {
+    "id": "e456c144032c",
+    "headline": "Should Export Curbs Require Action From Nvidia (NVDA) Investors?",
+    "summary": "Nvidia is confronting tighter oversight after the Export Controls Modernization Act passed in Washington, while S&P Global Ratings cut its long-term credit rating to AA- with a negative outlook over concerns about internal controls, governance and potential export-control issues. Shareholder activi…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/export-curbs-require-action-nvidia-091122771.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T09:11:22+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "93b161aa6dda": {
+    "id": "93b161aa6dda",
+    "headline": "Asian markets mixed as US-China trade truce offsets chip tensions",
+    "summary": "Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin.Markets in Hong Kong, Seoul and several other Asian financial hubs were closed for Christmas,…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-mixed-us-china-030233380.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T08:58:59+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f90a5c107ffe": {
+    "id": "f90a5c107ffe",
+    "headline": "Bitcoin Has Never Done This Before. Could This Be the Biggest \"Buy\" Signal Ever?",
+    "summary": "Could Bitcoin recover in 2027?",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/bitcoin-has-never-done-this-before-could-this-be-the-biggest-buy-signal-ever/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T08:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "4dc84af87f27": {
+    "id": "4dc84af87f27",
+    "headline": "Nvidia Will Release a “Flagship Larger 2 Trillion-ish” Model, Says an Nvidia Researcher. Now It Competes With Its Customers",
+    "summary": "Key TakeawaysNvidia’s George Grigorev said on the MTS podcast that Nvidia will release a flagship model of about 2 trillion parameters, 100 billion of them active, later next year. The model puts Nvidia up against Anthropic and Alphabet, two AI model makers that use its systems.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/nvidia-will-release-a-flagship-larger-2-trillion-ish-model-says-an-nvidia-researcher-now-it-competes-with-its-customers?ref=yahoofinance&tlnk=yf-261225-6f64m94c&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T07:34:40+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "3615580ee3d5": {
+    "id": "3615580ee3d5",
+    "headline": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+    "summary": "If the investor is right about artificial intelligence, who's going to fuel the chipmaker's growth?",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T06:31:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "c0f3ca71994b": {
+    "id": "c0f3ca71994b",
+    "headline": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+    "summary": "Nvidia Corp. (NASDAQ:NVDA) has bounced from its December low after testing its rising 200-week moving average for the first time since the artificial intelligence bull market began, Futurum Equities’ Shay Boloor noted on Thursday. Revenue Doubles, Valuation Shrinks “You’re essentially paying 60% le…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T06:18:25+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "68f8f4e7a419": {
+    "id": "68f8f4e7a419",
+    "headline": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
+    "summary": "Some Wall Street analysts view the recent crypto sell-off as a buying opportunity.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T04:50:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "5f94570fe02a": {
+    "id": "5f94570fe02a",
+    "headline": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+    "summary": "Investing.com-- Softbank Group has put plans to publicly list its AI data center unit SB Energy on hold, Bloomberg reported on Friday, amid increasing questions over the financing of more AI infrastructure construction in the United States.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T04:22:05+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "6417e757d788": {
+    "id": "6417e757d788",
+    "headline": "Treasuries Pay 5% and SCHD Yields 2.98%. Why Own the Dividend ETF?",
+    "summary": "Bonds look like the better income choice today, but the math changes over a longer holding period.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/24/treasuries-pay-5-and-schd-yields-2-98-why-own-the-dividend-etf/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T04:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "b2fcf2d7c3c0": {
+    "id": "b2fcf2d7c3c0",
+    "headline": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
+    "summary": "Rising interest rates typically spell trouble for stocks, but Berkshire’s business model may be immune to this dynamic.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T03:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "b84fd9a18049": {
+    "id": "b84fd9a18049",
+    "headline": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+    "image": null,
+    "published": "2026-12-18T16:18:40+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-25T10:39:11.947485+00:00",
+    "sorted": false,
+    "sort_attempts": 1
    }
   },
   "story_titles": {},
@@ -14523,12 +14897,12 @@
   "by_provider": {},
   "market": [
    {
-    "id": "762ef14161ca",
-    "headline": "Trump signs first US farm bill since 2018 as growers struggle with high costs - Reuters",
-    "summary": "Trump signs first US farm bill since 2018 as growers struggle with high costs Reuters",
+    "id": "c4372e01d880",
+    "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
+    "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-    "published": "2026-12-24T23:44:56+00:00",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
+    "published": "2026-12-25T08:39:43+00:00",
     "provider": "finnhub"
    },
    {
@@ -14537,7 +14911,16 @@
     "summary": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
-    "published": "2026-12-24T21:53:43+00:00",
+    "published": "2026-12-25T03:03:01+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "d5588cca4b40",
+    "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
+    "summary": "Five killed in Iraq militia incident, cause disputed Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
+    "published": "2026-12-24T23:42:21+00:00",
     "provider": "finnhub"
    },
    {
@@ -14685,21 +15068,12 @@
     "provider": "finnhub"
    },
    {
-    "id": "fa1f5772f5d0",
-    "headline": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-    "published": "2026-12-24T11:12:14+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "0e38654de1da",
-    "headline": "Turkey and Iraq sign agreement on transport project, ministry says - Reuters",
-    "summary": "Turkey and Iraq sign agreement on transport project, ministry says Reuters",
+    "id": "d74c481a023d",
+    "headline": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire - Reuters",
+    "summary": "PODCAST: Trade truce extension, rare earths and Russia-Ukraine Christmas ceasefire Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnVzSmIwYjZWdGVqVDZVS1M4S185Qk9wR1czaFZudTR1TDlLbFZMNDJSdGtKbG1qTXhVRkFDcndZdHE5M2ppMDd2ZmEwNnlsMTZ5Um5pMjkwOWdXazBkUzZnWlZ4dkFmVmdLZDhJUTJIc0JVa2NaTmU4RXpheGk3al9DSzQyZ0RoamZ0ZmZ3ZDVteHJhZExhVkNzRmJMeEx1eVRDaWFLei1wYllXTjNud0ZB?oc=5",
-    "published": "2026-12-24T10:09:43+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUkhheW93cDJ5MEZyRVA2TVRRRndNV2w0emd2UldJdTR2RnZCeXFvZjJ4NHFnMUYwNUd6aHRselhib2VNQjRvX1ZfRFRKeUdmR2w4T3NQZldWVFpjMGNMMUI2dDl6LUM4elRXQUJITy0xNFlNd2VuYW5VNVdiUXB4TUdSY3JCSXh0bnBBZ0NvTzVGeWFIWVFfcUtFeDNfM2hFNFV3bE41MFdkeGYtTDA5Zy1qbw?oc=5",
+    "published": "2026-12-24T11:46:17+00:00",
     "provider": "finnhub"
    }
   ]
@@ -15092,9 +15466,9 @@
  "usage": {
   "today": {
    "date": "2026-12-25",
-   "runs": 2,
+   "runs": 3,
    "ai_tokens": 0,
-   "filtered_headlines": 10,
+   "filtered_headlines": 17,
    "briefs_written": 0
   }
  },
