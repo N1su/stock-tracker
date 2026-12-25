@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-25T19:15:27.470620+00:00",
+ "updated_at": "2026-12-25T23:50:22.875897+00:00",
  "daily_done": "2026-12-25",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": "Christmas",
-  "checked": "2026-12-25T19:15:27.466352+00:00"
+  "checked": "2026-12-25T23:50:22.871278+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -21,30 +21,30 @@
   "ipo": "1999-01-22"
  },
  "quote": {
-  "price": 141.86,
-  "change": 1.05,
-  "change_pct": 0.7457,
+  "price": 141.83,
+  "change": 1.02,
+  "change_pct": 0.7244,
   "high": 143.5684,
   "low": 139.88,
-  "open": 140.03,
+  "open": 140.02,
   "prev_close": 140.81,
   "time": "2026-12-24T21:00:00+00:00"
  },
  "range_52w": {
   "high": 243.37,
   "low": 118.25,
-  "position_pct": 18.9,
+  "position_pct": 18.8,
   "from_high_pct": -41.7
  },
  "benchmarks": {
   "QQQ": {
-   "price": 680.88,
-   "change_pct": 0.5345,
-   "relative_pct": 0.21
+   "price": 680.84,
+   "change_pct": 0.5286,
+   "relative_pct": 0.2
   },
   "SOXX": {
-   "price": 141.79,
-   "change_pct": -0.9362,
+   "price": 141.76,
+   "change_pct": -0.9572,
    "relative_pct": 1.68
   }
  },
@@ -54,20 +54,20 @@
  },
  "peers": {
   "AMD": {
-   "price": 481.14,
-   "change_pct": -1.3289
+   "price": 481.1,
+   "change_pct": -1.3371
   },
   "AVGO": {
-   "price": 398.42,
-   "change_pct": -0.3078
+   "price": 398.38,
+   "change_pct": -0.3178
   },
   "TSM": {
-   "price": 348.15,
-   "change_pct": -0.4859
+   "price": 348.11,
+   "change_pct": -0.4974
   },
   "GOOGL": {
-   "price": 292.95,
-   "change_pct": 1.2197
+   "price": 292.91,
+   "change_pct": 1.2059
   }
  },
  "valuation": {
@@ -277,7 +277,7 @@
   },
   {
    "date": "2026-12-25",
-   "price": 141.86,
+   "price": 141.83,
    "forward_pe": 8.9
   }
  ],
@@ -4560,7 +4560,7 @@
     ],
     [
      "2026-12-24",
-     680.88
+     680.84
     ]
    ],
    "SOXX": [
@@ -5074,7 +5074,7 @@
     ],
     [
      "2026-12-24",
-     141.79
+     141.76
     ]
    ]
   }
@@ -15004,8 +15004,14 @@
     "published": "2026-12-25T18:17:22+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "cb32e0d5f3f4": {
     "id": "cb32e0d5f3f4",
@@ -15017,8 +15023,14 @@
     "published": "2026-12-25T18:17:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a239286ca713": {
     "id": "a239286ca713",
@@ -15030,8 +15042,14 @@
     "published": "2026-12-25T18:03:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "36cf7e245038": {
     "id": "36cf7e245038",
@@ -15062,8 +15080,14 @@
     "published": "2026-12-25T17:55:56+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "3733654ef38b": {
     "id": "3733654ef38b",
@@ -15075,8 +15099,14 @@
     "published": "2026-12-25T16:05:12+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "253823c7bf22": {
     "id": "253823c7bf22",
@@ -15088,8 +15118,14 @@
     "published": "2026-12-25T15:57:38+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "18f3306e0920": {
     "id": "18f3306e0920",
@@ -15215,8 +15251,14 @@
     "published": "2026-12-25T14:37:09+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "3c22b7c59277": {
     "id": "3c22b7c59277",
@@ -15228,8 +15270,14 @@
     "published": "2026-12-25T14:36:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "5218ad2510cd": {
     "id": "5218ad2510cd",
@@ -15241,8 +15289,14 @@
     "published": "2026-12-25T14:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "50488b3129eb": {
     "id": "50488b3129eb",
@@ -15254,8 +15308,14 @@
     "published": "2026-12-25T14:00:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "eee1fa440da2": {
     "id": "eee1fa440da2",
@@ -15267,8 +15327,14 @@
     "published": "2026-12-25T06:54:01+00:00",
     "provider": "google",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8122d607785e": {
     "id": "8122d607785e",
@@ -15280,8 +15346,14 @@
     "published": "2026-12-24T09:00:22+00:00",
     "provider": "google",
     "first_seen": "2026-12-25T18:44:40.477170+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "fbf6d85e1801": {
     "id": "fbf6d85e1801",
@@ -15313,7 +15385,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T19:15:27.470620+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0c5d1fdfa9bd": {
     "id": "0c5d1fdfa9bd",
@@ -15326,7 +15398,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-25T19:15:27.470620+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1aa432823141": {
     "id": "1aa432823141",
@@ -15338,6 +15410,146 @@
     "published": "2026-12-25T18:20:32+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T19:15:27.470620+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "596ddca1029f": {
+    "id": "596ddca1029f",
+    "headline": "Here's What $10,000 in NextEra Energy Would Pay You in Dividends in 2027",
+    "summary": "Offering a solid yield and consistent dividend growth, NextEra remains a standout among utility stocks.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/heres-what-10000-in-nextera-energy-would-pay-you-in-dividends-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T22:50:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "af6b44d10458": {
+    "id": "af6b44d10458",
+    "headline": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+    "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T22:25:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "fc8b0a9a58b7": {
+    "id": "fc8b0a9a58b7",
+    "headline": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+    "summary": "You could see your investment grow to over $450,000.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T22:25:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "c106534a8d51": {
+    "id": "c106534a8d51",
+    "headline": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+    "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T20:32:44+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "dad24826288a": {
+    "id": "dad24826288a",
+    "headline": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+    "summary": "Buffett believed that most people shouldn’t pick stocks as he did. Instead, try a low-cost index fund like this one.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T19:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "5cac1227f573": {
+    "id": "5cac1227f573",
+    "headline": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+    "summary": "The AI-driven memory boom is still going. Here's what Micron's latest results, customer deals, and low valuation could mean for long-term investors.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T19:26:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "57e8e0401161": {
+    "id": "57e8e0401161",
+    "headline": "1 Bold Prediction for GE Vernova in 2027",
+    "summary": "GE Vernova's backlog could grow faster than expected.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T19:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "6ed6c85661e9": {
+    "id": "6ed6c85661e9",
+    "headline": "Singapore Will Charge Megaspeed, Which Bought $4.8 Billion of Nvidia Chips. A Senator Wants Nvidia’s Tax Answers by Jan",
+    "summary": "Key TakeawaysMegaspeed is a Singapore cloud firm that bought $4. 8 billion of Nvidia chips from June 2024 to June 2025, according to a New York Times investigation.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/singapore-will-charge-megaspeed-which-bought-4-8-billion-of-nvidia-chips-a-senator-wants-nvidias-tax-answers-by-jan?ref=yahoofinance&tlnk=yf-261225-hjmxx3vh&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-25T18:36:31+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-25T23:50:22.875897+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -15353,39 +15565,111 @@
   "by_provider": {},
   "market": [
    {
+    "id": "0804a11caa32",
+    "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
+    "summary": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
+    "published": "2026-12-25T21:23:14+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "2961a053b5e7",
+    "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
+    "summary": "Sudan's military and rival RSF battle near Ethiopian border Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+    "published": "2026-12-25T21:20:09+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "cf190ceb0e49",
+    "headline": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree - Reuters",
+    "summary": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+    "published": "2026-12-25T20:49:29+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "3a02bd52e98a",
+    "headline": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+    "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+    "published": "2026-12-25T20:32:24+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "4898d91d297f",
+    "headline": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say - Reuters",
+    "summary": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
+    "published": "2026-12-25T20:18:51+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "2e779324180e",
+    "headline": "US military says no major long-range attacks reported during Ukraine ceasefire - Reuters",
+    "summary": "US military says no major long-range attacks reported during Ukraine ceasefire Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+    "published": "2026-12-25T17:15:02+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "ffc5e42e79b8",
+    "headline": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported - Reuters",
+    "summary": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnE2Ny1qQW9vdkFkNFBmZWJpcDVzMjFJYi1lRjFfTm1tM0ZqU3d3WkdFRFNpR284bVp1UnlkdUpNeHNObUctTFh3UWN0WW1Kc0Qyd0hfSGFZRXhlMXExVnhaSkFjdW1xMVVQVnZ2ZWNRWXVjLUhuSGpRRjdGQkk1RVlyMnVNZUtFZG9vN2pKVkN1MWdkTF92dWU1c2xTOEIwTFJJZHdfZGpCbHVHRXdVT0p0RlhUTmJCWTMyUE1jaw?oc=5",
+    "published": "2026-12-25T16:24:03+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "9ec2064089e4",
+    "headline": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks - Reuters",
+    "summary": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
+    "published": "2026-12-25T15:55:06+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "a3c42e7eb0ad",
+    "headline": "King Charles warns AI must not eclipse humanity in Christmas message - Reuters",
+    "summary": "King Charles warns AI must not eclipse humanity in Christmas message Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+    "published": "2026-12-25T15:42:49+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "e72d085b0783",
+    "headline": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence - Reuters",
+    "summary": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS0pCdVdtM1hrTW1rdVpaeFczSjZQSTZVclBvbGMzVnpRZ1JjZzdhcldKMGZaS1cxblI4aDdZWVAxODhZbmJoUWFNTUZjNHlZRF9POUNoTTZ3T2hYdlRRRDF3N0pTOEtEMTgtTHNWZHBTeWpiSFFOVXp3clFIdzJjbEhkS2lfZWVZaGtDc2NpOXZoRl9zdjBGeUhiR2diM2ZsX1A3UlNpa2hjR0Y1elNNNXJfUU5BNndiM2d3R1pJX1pmaG4yU1FNSVFpRQ?oc=5",
+    "published": "2026-12-25T14:45:09+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "e6d35ac0f558",
+    "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
+    "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+    "published": "2026-12-25T14:31:36+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "ccb825d3259d",
     "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
     "summary": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
     "published": "2026-12-25T13:41:43+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "4898d91d297f",
-    "headline": "Vessel struck at Yemen's Ras Isa port, military sources say - Reuters",
-    "summary": "Vessel struck at Yemen's Ras Isa port, military sources say Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-    "published": "2026-12-25T13:15:12+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "9ec2064089e4",
-    "headline": "Ousted Bangladeshi PM Hasina to return on December 28, party says - Reuters",
-    "summary": "Ousted Bangladeshi PM Hasina to return on December 28, party says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-    "published": "2026-12-25T13:10:44+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "a3c42e7eb0ad",
-    "headline": "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
-    "summary": "King Charles leads royal family to Christmas church service without flu-hit Camilla Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-    "published": "2026-12-25T11:37:43+00:00",
     "provider": "finnhub"
    },
    {
@@ -15398,12 +15682,12 @@
     "provider": "finnhub"
    },
    {
-    "id": "e6d35ac0f558",
-    "headline": "Why is Sheikh Hasina's planned return to Bangladesh contentious? - Reuters",
-    "summary": "Why is Sheikh Hasina's planned return to Bangladesh contentious? Reuters",
+    "id": "aa5af472677a",
+    "headline": "Japan agrees record $10 bln in US troop hosting payment - Reuters",
+    "summary": "Japan agrees record $10 bln in US troop hosting payment Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
-    "published": "2026-12-25T09:27:51+00:00",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFFvcXM4Y1ZrZC1Cc3hENkF2bktLNjl6amN3bTBZNktZODRUS2tkZjN1UVdGM3BCVDBRNGVkZDctcFNCUTZHX2o0Z0l1dENXTkZGa3M4bEhTMmttMUF6LTJtT1NadVhCMzE1RTBNS2g3WDJDOUNGSUxJN2pnRXZudFlpSW5ZbjNjQTUzQWNfcF9yWXdabzJ3dA?oc=5",
+    "published": "2026-12-25T10:00:59+00:00",
     "provider": "finnhub"
    },
    {
@@ -15413,15 +15697,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaUVMUVZ1WTZTbEt2c2k4QlFiRFhfNG9yVENPdkJ5V09JNk9xNmNBM1ktN254a0ZrdV9iWDJ2TUtHQjFPS3ZWRDNyRmNDLW9iTHpXUVYzNks0cm5NNjlZTDZNY2VUMzRRemYyWmw3cmNsN2c0UEc5a2tLSGpuYjRyVVRiWWNLNmZJS3J3YXZHN3dHVXRRWkNVYVlzNU5zVV9YaWtic1JzWWZXQWNXSEpDXzVUVm4zUQ?oc=5",
     "published": "2026-12-25T08:40:47+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "c4372e01d880",
-    "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters",
-    "summary": "Ukraine and Russia trade blame over violations as Christmas truce begins Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-    "published": "2026-12-25T08:39:43+00:00",
     "provider": "finnhub"
    },
    {
@@ -15467,69 +15742,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbDIyeXhiQkVOaVJUUWlUaDVNaXI0MUZ6X1NDa2h1dG9ITTVVcExiU2I1dldnSWw3LVRsMGlSNDVncjFqazUtZUlfVi16anh0WTZFRU9wWGlfek04Q21kWTNQU1NaNDFxblhsWFRTZDRMYi1UdlpGUk9wZUFUUEh5SEFRcEdtVEFpVGJWVFAydlk2WEpCUks2NU9rNUY?oc=5",
     "published": "2026-12-25T03:03:01+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d5588cca4b40",
-    "headline": "Five killed in Iraq militia incident, cause disputed - Reuters",
-    "summary": "Five killed in Iraq militia incident, cause disputed Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDdCdGVPUkI3ejV6QTI2NWVxU0s0cXBnZEx0QklJdjU0ZzE5NmxvY29MNFdSRGpiZHIzLXJrYnlVRl9Mb3BRNkxfeUdHMEc0R2tRY0lxQ2dOUlJwZWRLSEdkODV2WFFFa3lrS3dmcFI0bGQ1YUdLVFVVMzJTZDA4ZVBneGh5ZzdiU25DeThMalBydWVnTWhtTEpuWm5Rd1VvS0hOeQ?oc=5",
-    "published": "2026-12-24T23:42:21+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "29484bdb313b",
-    "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-    "published": "2026-12-24T21:23:37+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "362b105e65fe",
-    "headline": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say - Reuters",
-    "summary": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWmp2WUlYcVlsXzRMNGtZV2c4M1NHS2NPdnZvN0IzYTVRdlRoRzRzQUlRd2lKdno2RnBiOTBzcnQ2SFpfSXp4WjVQcVdTSUVHMHhDSU1JcTVMeVBMUmpWWEhBVV9yNVd5VjdneWRSQ005YXgtTGc1TktPbGtLX3p5QzJTWHk4MzM5VkFuS0ZqOW1sX21zZHVFZWFxTC1KUnUxMFNLaW9YMG9DMk1OcVB3SjdkcmdfdHRraGFOU1pZQ2stcnhB?oc=5",
-    "published": "2026-12-24T20:52:38+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "59929a48ff76",
-    "headline": "Libyan authorities reopen Tripoli International Airport after 12 years of closure - Reuters",
-    "summary": "Libyan authorities reopen Tripoli International Airport after 12 years of closure Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS0dISUpoUk1PN2liSGdFZjgwY3FvQzE3bVlCcHYzX2xwcnZ6RVVBYktrRWdwbllSbVBBWTVoeGtUUFA2ZVlEV2tOVW1qd21vTzFPNEd5bFRXYmJ1ZnBPMHBXZ0wxR0ROMnVERHhFZlFXRUJJTUlDT0c2WTNLYXZQNVh2a3FDeHlQZk9mTG1yN3hmN2ROUmNKcU9DVjhocDVySXZMSWM1a2RBOEhnN1p0SDF2UEVOZWxTejdUNHdyNTB2ckgxQlE?oc=5",
-    "published": "2026-12-24T19:45:03+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "f8b8618c74fe",
-    "headline": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say - Reuters",
-    "summary": "EXCLUSIVE: White House hopeful Khanna to propose Medicare for All, tax hikes on wealthy, sources say Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
-    "published": "2026-12-24T19:36:17+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "3340671a558f",
-    "headline": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers - Reuters",
-    "summary": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0l4YmxFWlE1QUxSMWp1UUtYaGpoVWlrb0M5RTFLUi12M05vbVRmV3FQU0lQTG5WVWMwTG5IaUNNck5SMmVHNWVWYXI3dkZTM2MySm81VnFReFpuTXJyRVBLV2FCWUN4TkR1ZE90U1duUXdUWFVoeXlrM3h0TTgzbVNsRHJkbDhGWFR3emxnMVI3WDNxa1N0dGVLV21EbHFMc0xoal9CSE1lZS05Z05tSC1TZU1nek9NenpiZmozYkM?oc=5",
-    "published": "2026-12-24T19:27:35+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "eee4d18151e6",
-    "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-    "summary": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-    "published": "2026-12-24T18:56:25+00:00",
     "provider": "finnhub"
    }
   ]
@@ -15922,9 +16134,9 @@
  "usage": {
   "today": {
    "date": "2026-12-25",
-   "runs": 5,
+   "runs": 6,
    "ai_tokens": 0,
-   "filtered_headlines": 26,
+   "filtered_headlines": 32,
    "briefs_written": 0
   }
  },
