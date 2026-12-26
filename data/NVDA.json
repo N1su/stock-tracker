@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-26T17:41:50.138798+00:00",
+ "updated_at": "2026-12-26T20:05:50.796926+00:00",
  "daily_done": "2026-12-26",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-12-26T17:41:50.136031+00:00"
+  "checked": "2026-12-26T20:05:50.792897+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -14087,8 +14087,14 @@
     "published": "2026-12-26T09:39:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "5cbbaa7ce4f4": {
     "id": "5cbbaa7ce4f4",
@@ -14157,8 +14163,14 @@
     "published": "2026-12-26T08:50:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ef348ab19afe": {
     "id": "ef348ab19afe",
@@ -14189,8 +14201,14 @@
     "published": "2026-12-26T07:19:53+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "31545017c99e": {
     "id": "31545017c99e",
@@ -14202,8 +14220,14 @@
     "published": "2026-12-26T06:06:11+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "2a9dbfeadc15": {
     "id": "2a9dbfeadc15",
@@ -14215,8 +14239,14 @@
     "published": "2026-12-26T06:00:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "de6ecbbe3bfa": {
     "id": "de6ecbbe3bfa",
@@ -14228,8 +14258,14 @@
     "published": "2026-12-26T05:24:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6ac1fdfb066c": {
     "id": "6ac1fdfb066c",
@@ -14260,8 +14296,14 @@
     "published": "2026-12-26T01:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-26T10:05:02.695195+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "afce596d1709": {
     "id": "afce596d1709",
@@ -14274,7 +14316,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1cda16e2d8ad": {
     "id": "1cda16e2d8ad",
@@ -14306,7 +14348,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7b87c8dd1e2b": {
     "id": "7b87c8dd1e2b",
@@ -14319,7 +14361,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "b16db54a81ff": {
     "id": "b16db54a81ff",
@@ -14370,7 +14412,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "5243df228c2e": {
     "id": "5243df228c2e",
@@ -14383,7 +14425,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "5089f6bdb51c": {
     "id": "5089f6bdb51c",
@@ -14434,7 +14476,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "bd7803b2873f": {
     "id": "bd7803b2873f",
@@ -14447,7 +14489,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1077f3f77adb": {
     "id": "1077f3f77adb",
@@ -14460,7 +14502,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "255d800cfcc8": {
     "id": "255d800cfcc8",
@@ -14492,7 +14534,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "d92b41501b2a": {
     "id": "d92b41501b2a",
@@ -14505,7 +14547,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "17cc6c6bf98f": {
     "id": "17cc6c6bf98f",
@@ -14518,7 +14560,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9869c4fd418c": {
     "id": "9869c4fd418c",
@@ -14550,6 +14592,128 @@
     "provider": "google",
     "first_seen": "2026-12-26T17:41:50.138798+00:00",
     "sorted": false,
+    "sort_attempts": 2
+   },
+   "b5df028fed44": {
+    "id": "b5df028fed44",
+    "headline": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here’s Who I Think Is Right.",
+    "summary": "One analyst is worried about demand; the other says Nvidia can't produce enough chips to keep up.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-according-to-2-wall-street-analysts-heres-who-i-think-is-right/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T19:38:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "b80cda24fa0e": {
+    "id": "b80cda24fa0e",
+    "headline": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
+    "summary": "This year’s stunning market reversal shows why putting everything behind one investing style could backfire.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/growth-stocks-vs-value-stocks-which-should-you-buy-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T19:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "2895ce03c4c3": {
+    "id": "2895ce03c4c3",
+    "headline": "5 Bullish Developments for Hyperliquid Heading Into 2027",
+    "summary": "Hyperliquid heads into 2027 with OpenAI trading, rising HYPE ETF inflows and $85 million in buybacks as the altcoin outperforms Bitcoin.",
+    "source": "Yahoo Finance",
+    "url": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T19:02:09+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "48e3ea58bacf": {
+    "id": "48e3ea58bacf",
+    "headline": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
+    "summary": "Quick Read Hugging Face CEO Clément Delangue pushed back against Sen. Elizabeth Warren’s call for DOJ scrutiny of Nvidia’s proposed $12.93 billion acquisition, arguing that more regulatory delays could hurt open-source AI development. Warren and other Democratic senators warn that...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T19:00:05+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "fa03098c9f3b": {
+    "id": "fa03098c9f3b",
+    "headline": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
+    "summary": "Government bonds are giving stocks a run for their money.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T18:20:03+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "30494e1dc2d0": {
+    "id": "30494e1dc2d0",
+    "headline": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
+    "summary": "Over the past five years, Broadcom has raised its dividend by an average of 13% per year.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T17:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "849bf927b97f": {
+    "id": "849bf927b97f",
+    "headline": "SCHD Doesn’t Own Apple or Nvidia. Fidelity’s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
+    "summary": "Retirees love SCHD for its steady payers, yet one lesser-known dividend fund quietly holds the market's biggest tech names and paid off over five years. Before switching, weigh the fee, the swings, and one surprising twist in the long-term record.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T17:33:15+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "d51de8b89ff5": {
+    "id": "d51de8b89ff5",
+    "headline": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+    "summary": "Four tech giants are pouring hundreds of billions into AI data centers while one rival spends almost nothing and watches its cash pile grow. Investors now face a puzzling question about which strategy the market is actually rewarding.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T15:38:40+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T20:05:50.796926+00:00",
+    "sorted": false,
     "sort_attempts": 1
    }
   },
@@ -14564,21 +14728,30 @@
   "by_provider": {},
   "market": [
    {
+    "id": "8d4678e83694",
+    "headline": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
+    "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+    "published": "2026-12-26T17:16:45+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "a09cbaad73ce",
     "headline": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
     "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
-    "published": "2026-12-26T15:40:59+00:00",
+    "published": "2026-12-26T17:11:21+00:00",
     "provider": "finnhub"
    },
    {
     "id": "c5b69d905119",
-    "headline": "Iraq puts nationwide security forces on highest alert after militia threat - Reuters",
-    "summary": "Iraq puts nationwide security forces on highest alert after militia threat Reuters",
+    "headline": "Iraq puts security forces on highest alert after militia threat - Reuters",
+    "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-    "published": "2026-12-26T15:21:16+00:00",
+    "published": "2026-12-26T17:11:03+00:00",
     "provider": "finnhub"
    },
    {
@@ -14732,15 +14905,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
     "published": "2026-12-25T14:31:36+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "ccb825d3259d",
-    "headline": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
-    "summary": "Russian government says new equipment at oil plants will boost fuel supply Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
-    "published": "2026-12-25T13:41:43+00:00",
     "provider": "finnhub"
    }
   ]
@@ -15133,9 +15297,9 @@
  "usage": {
   "today": {
    "date": "2026-12-26",
-   "runs": 3,
+   "runs": 4,
    "ai_tokens": 0,
-   "filtered_headlines": 17,
+   "filtered_headlines": 20,
    "briefs_written": 0
   }
  },
