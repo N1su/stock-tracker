@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-26T03:03:54.335237+00:00",
+ "updated_at": "2026-12-26T10:05:02.695195+00:00",
  "daily_done": "2026-12-26",
  "market": {
   "is_open": false,
   "session": null,
-  "holiday": "Christmas",
-  "checked": "2026-12-26T03:03:54.332084+00:00"
+  "holiday": null,
+  "checked": "2026-12-26T10:05:02.689955+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -13794,8 +13794,14 @@
     "published": "2026-12-25T22:25:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T23:50:22.875897+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "fc8b0a9a58b7": {
     "id": "fc8b0a9a58b7",
@@ -13902,8 +13908,14 @@
     "published": "2026-12-25T18:36:31+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-25T23:50:22.875897+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "91d4fdc5cf61": {
     "id": "91d4fdc5cf61",
@@ -13954,7 +13966,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T03:03:54.335237+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "f229fd4aa0cd": {
     "id": "f229fd4aa0cd",
@@ -13967,7 +13979,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T03:03:54.335237+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "fcfd2bd8d887": {
     "id": "fcfd2bd8d887",
@@ -13999,7 +14011,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-26T03:03:54.335237+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0815f860d430": {
     "id": "0815f860d430",
@@ -14038,6 +14050,192 @@
     "importance": "low",
     "topic": "other",
     "story": "filtered"
+   },
+   "8f836945fb6c": {
+    "id": "8f836945fb6c",
+    "headline": "Where Will Anthropic Stock Be in 5 Years?",
+    "summary": "Claude may be one of the best businesses in AI, but I think Anthropic's unusual structure gives shareholders less say and a smaller slice of the upside than they might expect.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/where-will-anthropic-stock-be-in-5-years/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T09:39:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "5cbbaa7ce4f4": {
+    "id": "5cbbaa7ce4f4",
+    "headline": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now",
+    "summary": "SpaceX's massive investments in computing power could pay off nicely, but investors are already paying a hefty premium for the stock.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/prediction-this-is-where-spacex-shares-will-trade-2-years-from-now/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T09:39:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "54f98811a801": {
+    "id": "54f98811a801",
+    "headline": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+    "summary": "Wall Street’s $1.5 trillion powder keg looks ready to blow.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T09:26:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "609c5f0ac7c8": {
+    "id": "609c5f0ac7c8",
+    "headline": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
+    "summary": "The price is right for these stocks.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T09:22:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "47359c12dd22": {
+    "id": "47359c12dd22",
+    "headline": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off",
+    "summary": "Orbital computing could be worth hundreds of billions of dollars for SpaceX.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/spacex-could-be-worth-this-much-if-its-nvidia-powered-space-data-centers-take-off/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T08:50:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ef348ab19afe": {
+    "id": "ef348ab19afe",
+    "headline": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
+    "summary": "All four of these stocks have held up unusually well during market sell-offs, but only two look like buys to me.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/the-4-best-stocks-to-hold-if-the-market-gets-rough-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T07:46:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "68cb1e5d5e66": {
+    "id": "68cb1e5d5e66",
+    "headline": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+    "summary": "Burry has turned more optimistic about Broadcom, citing shifting dynamics in the artificial intelligence chip market.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-warns-netflix-big-dumb-deal-warner-bros-setback-bullish-broadcom/cNd8Ck4RaB4?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T07:19:53+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "31545017c99e": {
+    "id": "31545017c99e",
+    "headline": "Chips Are “Forecast to Have Somewhere Around 80% Growth” Next Year, Says CIO. Micron Can’t Be the One That Misses",
+    "summary": "Key TakeawaysA Bloomberg guest said the chip sector is forecast to grow around 80% next year. Micron’s fiscal 2027 earnings estimate calls for 139%.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/chips-are-forecast-to-have-somewhere-around-80-growth-next-year-says-cio-micron-cant-be-the-one-that-misses?ref=yahoofinance&tlnk=yf-261226-hg4xxj3v&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T06:06:11+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "2a9dbfeadc15": {
+    "id": "2a9dbfeadc15",
+    "headline": "Opinion: Chip Stocks Are “Way Oversold” Against the AI Build-Out, per Dan Ives. Time to Buy Nvidia?",
+    "summary": "Key TakeawaysOn Christmas Eve, Dan Ives called chip stocks “way oversold. ” Days earlier, Dan Niles warned that estimates were likely too high, after selling all his Nvidia stock.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/opinion-chip-stocks-are-way-oversold-against-the-ai-build-out-per-dan-niles-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261226-3h9pv462&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T06:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "de6ecbbe3bfa": {
+    "id": "de6ecbbe3bfa",
+    "headline": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+    "summary": "The retail giant could grow its earnings at a healthy clip for years and still deliver disappointing returns for investors.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T05:24:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "6ac1fdfb066c": {
+    "id": "6ac1fdfb066c",
+    "headline": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+    "summary": "The specialty glass maker can easily afford a dividend increase, but management has other plans for the company's growing cash flow.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T04:12:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "cfb061a161a7": {
+    "id": "cfb061a161a7",
+    "headline": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+    "summary": "Raymond James’ Simon Leopold has the Street’s highest price target on Nvidia. His record on the stock tells a more complicated story.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-26T01:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-26T10:05:02.695195+00:00",
+    "sorted": false,
+    "sort_attempts": 1
    }
   },
   "story_titles": {},
@@ -14620,9 +14818,9 @@
  "usage": {
   "today": {
    "date": "2026-12-26",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 5,
+   "filtered_headlines": 10,
    "briefs_written": 0
   }
  },
