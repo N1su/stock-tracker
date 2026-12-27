@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-27T18:05:37.639286+00:00",
+ "updated_at": "2026-12-27T20:37:30.922198+00:00",
  "daily_done": "2026-12-27",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": null,
-  "checked": "2026-12-27T18:05:37.635396+00:00"
+  "checked": "2026-12-27T20:37:30.917921+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -13808,8 +13808,14 @@
     "published": "2026-12-27T09:30:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "43f335f56ca4": {
     "id": "43f335f56ca4",
@@ -13840,8 +13846,14 @@
     "published": "2026-12-27T09:26:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e02a5c6b3a03": {
     "id": "e02a5c6b3a03",
@@ -13872,8 +13884,14 @@
     "published": "2026-12-27T08:57:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "29fa9f3b4e41": {
     "id": "29fa9f3b4e41",
@@ -13904,8 +13922,14 @@
     "published": "2026-12-27T07:29:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7ee7e5897924": {
     "id": "7ee7e5897924",
@@ -13917,8 +13941,14 @@
     "published": "2026-12-27T06:40:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "4708124dd023": {
     "id": "4708124dd023",
@@ -13930,8 +13960,14 @@
     "published": "2026-12-27T05:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ca153015f3d1": {
     "id": "ca153015f3d1",
@@ -13943,8 +13979,14 @@
     "published": "2026-12-27T04:53:40+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6108c0f39bf7": {
     "id": "6108c0f39bf7",
@@ -14032,8 +14074,14 @@
     "published": "2026-12-27T02:52:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "22ac78401493": {
     "id": "22ac78401493",
@@ -14045,8 +14093,14 @@
     "published": "2026-12-27T00:05:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "94a6164ff805": {
     "id": "94a6164ff805",
@@ -14058,8 +14112,14 @@
     "published": "2026-12-23T15:36:32+00:00",
     "provider": "google",
     "first_seen": "2026-12-27T10:21:40.829531+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "b9e1c338079a": {
     "id": "b9e1c338079a",
@@ -14072,7 +14132,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "95376821ade1": {
     "id": "95376821ade1",
@@ -14085,7 +14145,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "07d3fc8b1033": {
     "id": "07d3fc8b1033",
@@ -14155,7 +14215,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3da48cff04a3": {
     "id": "3da48cff04a3",
@@ -14168,7 +14228,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e65c3bfc53c3": {
     "id": "e65c3bfc53c3",
@@ -14181,7 +14241,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "27284b9904a8": {
     "id": "27284b9904a8",
@@ -14194,7 +14254,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "683f91667141": {
     "id": "683f91667141",
@@ -14207,7 +14267,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e4553f83953e": {
     "id": "e4553f83953e",
@@ -14220,7 +14280,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "cee5551a3fc4": {
     "id": "cee5551a3fc4",
@@ -14233,7 +14293,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "83c8392b05b2": {
     "id": "83c8392b05b2",
@@ -14246,7 +14306,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7263b5e315b1": {
     "id": "7263b5e315b1",
@@ -14259,7 +14319,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "d02760961a47": {
     "id": "d02760961a47",
@@ -14291,7 +14351,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "4234f2d229af": {
     "id": "4234f2d229af",
@@ -14304,7 +14364,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "becf7c1f48da": {
     "id": "becf7c1f48da",
@@ -14317,7 +14377,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "5a8891390374": {
     "id": "5a8891390374",
@@ -14349,7 +14409,7 @@
     "provider": "google",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c0b12bfcc0f0": {
     "id": "c0b12bfcc0f0",
@@ -14361,6 +14421,179 @@
     "published": "2026-12-21T15:00:03+00:00",
     "provider": "google",
     "first_seen": "2026-12-27T18:05:37.639286+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "92b5514a5774": {
+    "id": "92b5514a5774",
+    "headline": "Prediction: These 2 Biotech Stocks Will Deliver Market-Beating Returns Over the Next 5 Years",
+    "summary": "One thing they have in common: They have attractive pipelines.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/27/prediction-these-2-biotech-stocks-will-deliver-market-beating-returns-over-the-next-5-years/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T20:05:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "a35719bfe336": {
+    "id": "a35719bfe336",
+    "headline": "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
+    "summary": "Alphabet's investments in two of the market's hottest stocks are worth around $365 billion. I crunched the numbers to see how much they could actually move the needle for my portfolio.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/27/i-own-alphabet-stock-do-i-really-need-to-buy-spacex-and-anthropic-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T19:53:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "89796ba50070": {
+    "id": "89796ba50070",
+    "headline": "SK Hynix Has Begun Mass Production of HBM4E, Before Samsung’s Reported March Start. So Where Does That Leave Micron?",
+    "summary": "Key TakeawaysSK hynix said on Dec. 27 that it has started mass production of HBM4E.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/sk-hynix-has-begun-mass-production-of-hbm4e-before-samsungs-reported-march-start-so-where-does-that-leave-micron?ref=yahoofinance&tlnk=yf-261227-746q6px5&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T19:37:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "e47ff9b2d1e1": {
+    "id": "e47ff9b2d1e1",
+    "headline": "Is Anthropic Stock a Buy Before 2027?",
+    "summary": "Anthropic's growth should continue into next year.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/27/is-anthropic-stock-a-buy-before-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T19:27:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "dad52178f599": {
+    "id": "dad52178f599",
+    "headline": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027.",
+    "summary": "How much of a premium can the e-commerce stock command as growth slows?",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T19:07:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "41a756259039": {
+    "id": "41a756259039",
+    "headline": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+    "summary": "Key TakeawaysBernstein sees server CPUs becoming a $223 billion market by 2030 as AI data centers move toward one CPU for every GPU. That’s great news for AMD, whose management sees about the same market, and for Arm, which Masayoshi Son says is becoming a chip producer.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T19:01:49+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "2380adec92cb": {
+    "id": "2380adec92cb",
+    "headline": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy?",
+    "summary": "SK hynix stock trades at half its average target. See why analysts say buy, and why Samsung could still pull ahead.",
+    "source": "Yahoo Finance",
+    "url": "https://beincrypto.com/sk-hynix-stock-ai-memory-lead/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T19:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "38f4622bce30": {
+    "id": "38f4622bce30",
+    "headline": "Nvidia Or Anthropic? Own Both, But Not Equally",
+    "summary": "Today's big story: The AI Build-Out.",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T18:50:05+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "16c40be1edd5": {
+    "id": "16c40be1edd5",
+    "headline": "The Great Rotation Into Old-Economy Stocks Is a Myth",
+    "summary": "Investors who fled tech for the safety of blue chips this year might have picked the wrong shelter.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/27/the-great-rotation-into-old-economy-stocks-is-a-myth/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T18:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "aef869de5b12": {
+    "id": "aef869de5b12",
+    "headline": "Where Will Micron Stock Be in 5 Years?",
+    "summary": "A record quarter and a new deal with Apple raised the bar for Micron, but memory prices move in cycles.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-27T18:23:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "ed71f0bec5be": {
+    "id": "ed71f0bec5be",
+    "headline": "Prediction: A $25,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027",
+    "summary": "",
+    "source": "Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnhwTUkycmpTblZLMzdreXd2ZDFzbUlmRm5ndWhVMk83OEdJenN5V1BXRVhhUDhkXzJpcXQ2YjhZZDZnUzJobWFESTg5TjBPTWtzMnJmMmpfbFRWd2xudVhTcnNqaHhNUktpSDNnZkk4Z3hYUklLc1ExbTh0SnNUT055M1JLbXFPSTlMYVhDU1lGbTd0SGhhTGdFdERYSVhsZ180WkRB?oc=5",
+    "image": null,
+    "published": "2026-12-27T12:41:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-27T20:37:30.922198+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -14377,11 +14610,29 @@
   "market": [
    {
     "id": "13891cd64d8a",
-    "headline": "Israel's central bank governor to step down early in March after eight years - Reuters",
-    "summary": "Israel's central bank governor to step down early in March after eight years Reuters",
+    "headline": "Israel central bank chief to step down nearly two years early - Reuters",
+    "summary": "Israel central bank chief to step down nearly two years early Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-    "published": "2026-12-27T16:45:43+00:00",
+    "published": "2026-12-27T19:31:52+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "01ab82413ab7",
+    "headline": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+    "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+    "published": "2026-12-27T19:22:39+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "8be333510f38",
+    "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
+    "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+    "published": "2026-12-27T17:17:21+00:00",
     "provider": "finnhub"
    },
    {
@@ -14403,6 +14654,15 @@
     "provider": "finnhub"
    },
    {
+    "id": "21f1f5914168",
+    "headline": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
+    "summary": "Haiti omits former president from candidate list for 2027 presidential election Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
+    "published": "2026-12-27T16:02:58+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "75d01d5f5bd6",
     "headline": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia - Reuters",
     "summary": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia Reuters",
@@ -14418,6 +14678,15 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5",
     "published": "2026-12-27T15:35:44+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "0fcfa4df442c",
+    "headline": "Japan's SMFG plans to buy India's Yes Bank, sources say - Reuters",
+    "summary": "Japan's SMFG plans to buy India's Yes Bank, sources say Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFQ5a3lJVTdjMW1jZkJsSFZ3LVhweGtiWHJBbTctUTV6TkxEVUtaRlFRdzlQeHdYWUxEOERvRlpYNHl2RGRJeXYxd1dURmw5cU1uRGZ3WE5jSkFBdVZPbDhCaVlZMFJSSUF3MkYzSnAzRGdOOGFSR3QyOFlRZHZQN29yZGhrWTlBNHE1VnI3bXB0QWU3THhhaDIwTWhvUQ?oc=5",
+    "published": "2026-12-27T14:18:05+00:00",
     "provider": "finnhub"
    },
    {
@@ -14475,15 +14744,6 @@
     "provider": "finnhub"
    },
    {
-    "id": "8be333510f38",
-    "headline": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
-    "summary": "Indian state promises security for Sheikh Hasina's planned Bangladesh return Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-    "published": "2026-12-27T13:09:43+00:00",
-    "provider": "finnhub"
-   },
-   {
     "id": "3ad91cbc8f6e",
     "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
     "summary": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
@@ -14526,33 +14786,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWV9MNnpJZFNhM2p1em1PYkhpYWl1ZV85b1h2Zy1pUlNveUFXd0V3WFphNkxEUkNwTndDRWFJejZ0NGJraDlOWmZjS2lmMGt1M19IZEg3N0wySjNrVWNEUkVudDVwQkJCcUpBeUxHSjZOVUpOQlNyYnhvOG9FU2daQnZXWW9ha1pIQ0RQWGdPc2FGZjJleHVQOTVkalp0MWR5VjAtXzVZUlVHb3ZnQ2V0Q1gtUF9GRUtuM1UwYQ?oc=5",
     "published": "2026-12-27T08:37:15+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "91367be407cb",
-    "headline": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
-    "summary": "Russia says it struck cargo vessel near Ukraine's Odesa Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
-    "published": "2026-12-27T07:27:12+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "58358895b220",
-    "headline": "Three children, one woman stabbed to death in Florida - Reuters",
-    "summary": "Three children, one woman stabbed to death in Florida Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
-    "published": "2026-12-27T01:29:46+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "b119725a1c8c",
-    "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
-    "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
-    "published": "2026-12-27T00:42:33+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14945,9 +15178,9 @@
  "usage": {
   "today": {
    "date": "2026-12-27",
-   "runs": 3,
+   "runs": 4,
    "ai_tokens": 0,
-   "filtered_headlines": 14,
+   "filtered_headlines": 19,
    "briefs_written": 0
   }
  },
