@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-28T22:31:22.790861+00:00",
+ "updated_at": "2026-12-28T23:18:07.952747+00:00",
  "daily_done": "2026-12-28",
  "market": {
   "is_open": false,
   "session": "post-market",
   "holiday": null,
-  "checked": "2026-12-28T22:31:22.787566+00:00"
+  "checked": "2026-12-28T23:18:07.948854+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -14115,8 +14115,14 @@
     "published": "2026-12-28T11:19:29+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "000150929dcf": {
     "id": "000150929dcf",
@@ -14128,8 +14134,14 @@
     "published": "2026-12-28T10:33:16+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "fa2cb88d8722": {
     "id": "fa2cb88d8722",
@@ -14160,8 +14172,14 @@
     "published": "2026-12-28T10:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "8c12850f0f98": {
     "id": "8c12850f0f98",
@@ -14230,8 +14248,14 @@
     "published": "2026-12-28T09:01:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "3f37f5123b61": {
     "id": "3f37f5123b61",
@@ -14262,8 +14286,14 @@
     "published": "2026-12-28T08:11:42+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "243e5e02174b": {
     "id": "243e5e02174b",
@@ -14275,8 +14305,14 @@
     "published": "2026-12-28T08:05:50+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "2a1b16084600": {
     "id": "2a1b16084600",
@@ -14288,8 +14324,14 @@
     "published": "2026-12-28T07:48:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f9a743d4bd1b": {
     "id": "f9a743d4bd1b",
@@ -14339,8 +14381,14 @@
     "published": "2026-12-28T06:31:56+00:00",
     "provider": "google",
     "first_seen": "2026-12-28T11:37:23.243041+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "065323fe619b": {
     "id": "065323fe619b",
@@ -14353,7 +14401,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9dc73ce4d39d": {
     "id": "9dc73ce4d39d",
@@ -14366,7 +14414,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1f94432466ec": {
     "id": "1f94432466ec",
@@ -14379,7 +14427,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "d977e77c7064": {
     "id": "d977e77c7064",
@@ -14392,7 +14440,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "aa0e6a55f761": {
     "id": "aa0e6a55f761",
@@ -14405,7 +14453,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "897da0d6e449": {
     "id": "897da0d6e449",
@@ -14418,7 +14466,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "48c286814f08": {
     "id": "48c286814f08",
@@ -14469,7 +14517,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "405ca0e9b764": {
     "id": "405ca0e9b764",
@@ -14482,7 +14530,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "53cf1c8249e2": {
     "id": "53cf1c8249e2",
@@ -14495,7 +14543,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e1d512323c74": {
     "id": "e1d512323c74",
@@ -14546,7 +14594,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7f336761b491": {
     "id": "7f336761b491",
@@ -14559,7 +14607,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "46e8209a822c": {
     "id": "46e8209a822c",
@@ -14591,7 +14639,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7c7d5540665d": {
     "id": "7c7d5540665d",
@@ -14604,7 +14652,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "dd7124c264c9": {
     "id": "dd7124c264c9",
@@ -14617,7 +14665,7 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "80b53897f15c": {
     "id": "80b53897f15c",
@@ -14630,7 +14678,7 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "4b2b966faed8": {
     "id": "4b2b966faed8",
@@ -14643,7 +14691,7 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "ba33522b1a0b": {
     "id": "ba33522b1a0b",
@@ -14656,7 +14704,7 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "063a88655771": {
     "id": "063a88655771",
@@ -14669,7 +14717,7 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0574b4c1f492": {
     "id": "0574b4c1f492",
@@ -14682,7 +14730,7 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "b74aac666650": {
     "id": "b74aac666650",
@@ -14695,7 +14743,58 @@
     "provider": "google",
     "first_seen": "2026-12-28T22:31:22.790861+00:00",
     "sorted": false,
+    "sort_attempts": 2
+   },
+   "c6165170028f": {
+    "id": "c6165170028f",
+    "headline": "SITM Stock's Dip Pays Only If The Cash Follows",
+    "summary": "Buying SiTime after a sharp fall has usually paid off, so a slip from its December high can look like another chance. The stock closed at about $158 on December 24, about 10% below its December 17 close. SiTime's past falls paid off while its sales were growing, and its sales are growing faster now…",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/sitm/articles/638925/sitm-stock-s-dip-pays-only-if-the-cash-follows/2026-12-28?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-28T22:53:17+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-28T23:18:07.952747+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "51536dd56c6e": {
+    "id": "51536dd56c6e",
+    "headline": "Risky business: Amazon’s purported $80B chip loan deal with Nvidia set to open",
+    "summary": "Investing.com -- Starting Friday, Amazon can tap a loan of up to $80 billion to help pay for the machines behind its artificial intelligence push.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/risky-business-amazon-purported-80b-224232958.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-28T22:42:32+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-28T23:18:07.952747+00:00",
+    "sorted": false,
     "sort_attempts": 1
+   },
+   "d6ed4b36b752": {
+    "id": "d6ed4b36b752",
+    "headline": "Why VB's 7% Dip Matters Less Than Your Stake",
+    "summary": "When a fund you trust slips below its high, adding to it can feel like buying on sale. The Vanguard Small-Cap ETF (VB), which holds smaller US companies, closed on Christmas Eve about 7% below its high of the past year, counting dividends. That came after a fall into late November and a small bounc…",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/vb/articles/639019/is-vanguard-s-small-cap-etf-vb-worth-buying-on-this-dip/2026-12-28?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-28T22:38:30+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-28T23:18:07.952747+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
    }
   },
   "story_titles": {},
@@ -14708,6 +14807,42 @@
   "sentiment_avg": null,
   "by_provider": {},
   "market": [
+   {
+    "id": "c93635d6f915",
+    "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
+    "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+    "published": "2026-12-28T22:55:25+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "0f9553dc92eb",
+    "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
+    "summary": "US stock bull market under pressure as 2027 kicks off Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+    "published": "2026-12-28T22:43:11+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "8b1bb021b5d4",
+    "headline": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
+    "summary": "One dead, five wounded, after shooting at Sikh temple in California Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
+    "published": "2026-12-28T22:20:42+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "895055555e0d",
+    "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+    "summary": "World stocks under pressure, dollar gains after US strike on Cuba Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+    "published": "2026-12-28T21:58:25+00:00",
+    "provider": "finnhub"
+   },
    {
     "id": "2b0b595e716d",
     "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
@@ -14724,15 +14859,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
     "published": "2026-12-28T21:30:53+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "c93635d6f915",
-    "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-    "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-    "published": "2026-12-28T21:29:40+00:00",
     "provider": "finnhub"
    },
    {
@@ -14763,12 +14889,12 @@
     "provider": "finnhub"
    },
    {
-    "id": "895055555e0d",
-    "headline": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
-    "summary": "US attack on Cuba pressures world stocks, lifts dollar Reuters",
+    "id": "09bca8891cf3",
+    "headline": "Reuters | Breaking International News & Views - Reuters",
+    "summary": "Reuters | Breaking International News & Views Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-    "published": "2026-12-28T18:35:06+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+    "published": "2026-12-28T18:35:03+00:00",
     "provider": "finnhub"
    },
    {
@@ -14787,15 +14913,6 @@
     "source": "CNBC",
     "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
     "published": "2026-12-28T16:59:21+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "8b1bb021b5d4",
-    "headline": "Six wounded in shooting at Sikh temple in California - Reuters",
-    "summary": "Six wounded in shooting at Sikh temple in California Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
-    "published": "2026-12-28T16:58:39+00:00",
     "provider": "finnhub"
    },
    {
@@ -14823,15 +14940,6 @@
     "source": "CNBC",
     "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
     "published": "2026-12-28T16:39:30+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "0f9553dc92eb",
-    "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
-    "summary": "US stock bull market under pressure as 2027 kicks off Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-    "published": "2026-12-28T16:11:24+00:00",
     "provider": "finnhub"
    },
    {
@@ -14877,15 +14985,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
     "published": "2026-12-28T14:33:30+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "dda74a74e112",
-    "headline": "World reacts to US military strikes on Cuba - Reuters",
-    "summary": "World reacts to US military strikes on Cuba Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-    "published": "2026-12-28T14:22:16+00:00",
     "provider": "finnhub"
    }
   ]
@@ -15278,9 +15377,9 @@
  "usage": {
   "today": {
    "date": "2026-12-28",
-   "runs": 3,
+   "runs": 4,
    "ai_tokens": 0,
-   "filtered_headlines": 24,
+   "filtered_headlines": 26,
    "briefs_written": 0
   }
  },
