@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-29T04:39:47.866097+00:00",
+ "updated_at": "2026-12-29T15:04:30.803068+00:00",
  "daily_done": "2026-12-29",
  "market": {
-  "is_open": false,
-  "session": "overnight",
+  "is_open": true,
+  "session": "regular",
   "holiday": null,
-  "checked": "2026-12-29T04:39:47.862077+00:00"
+  "checked": "2026-12-29T15:04:30.800490+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -21,31 +21,31 @@
   "ipo": "1999-01-22"
  },
  "quote": {
-  "price": 141.85,
-  "change": 0.02,
-  "change_pct": 0.0141,
-  "high": 142.29,
-  "low": 137.71,
-  "open": 138.655,
-  "prev_close": 141.83,
-  "time": "2026-12-28T21:00:00+00:00"
+  "price": 141.54,
+  "change": -0.31,
+  "change_pct": -0.2185,
+  "high": 143.1506,
+  "low": 141.075,
+  "open": 142.33,
+  "prev_close": 141.85,
+  "time": "2026-12-29T15:04:04+00:00"
  },
  "range_52w": {
   "high": 243.37,
   "low": 118.25,
-  "position_pct": 18.9,
-  "from_high_pct": -41.7
+  "position_pct": 18.6,
+  "from_high_pct": -41.8
  },
  "benchmarks": {
   "QQQ": {
-   "price": 678.67,
-   "change_pct": -0.3187,
-   "relative_pct": 0.33
+   "price": 678.23,
+   "change_pct": -0.0648,
+   "relative_pct": -0.15
   },
   "SOXX": {
-   "price": 142.61,
-   "change_pct": 0.5996,
-   "relative_pct": -0.59
+   "price": 141.47,
+   "change_pct": -0.7994,
+   "relative_pct": 0.58
   }
  },
  "benchmark_names": {
@@ -54,20 +54,20 @@
  },
  "peers": {
   "AMD": {
-   "price": 484.13,
-   "change_pct": 0.6298
+   "price": 480.54,
+   "change_pct": -0.7415
   },
   "AVGO": {
-   "price": 404.12,
-   "change_pct": 1.4408
+   "price": 403.95,
+   "change_pct": -0.0421
   },
   "TSM": {
-   "price": 348.03,
-   "change_pct": -0.023
+   "price": 346.43,
+   "change_pct": -0.4597
   },
   "GOOGL": {
-   "price": 290.16,
-   "change_pct": -0.9389
+   "price": 288.47,
+   "change_pct": -0.5824
   }
  },
  "valuation": {
@@ -80,7 +80,7 @@
   "peg": 0.11643621806859877,
   "fcf_yield_pct": 4.37,
   "ev_ebitda": 12.375855642892363,
-  "target_upside_pct": 65.2,
+  "target_upside_pct": 65.6,
   "target_last_month_avg": 198.8,
   "target_last_month_count": 5
  },
@@ -297,7 +297,7 @@
   },
   {
    "date": "2026-12-29",
-   "price": 141.85,
+   "price": 141.54,
    "forward_pe": 8.9
   }
  ],
@@ -4617,6 +4617,10 @@
     [
      "2026-12-28",
      678.67
+    ],
+    [
+     "2026-12-29",
+     678.23
     ]
    ],
    "SOXX": [
@@ -5139,6 +5143,10 @@
     [
      "2026-12-28",
      142.61
+    ],
+    [
+     "2026-12-29",
+     141.47
     ]
    ]
   }
@@ -13757,8 +13765,14 @@
     "published": "2026-12-28T22:42:32+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-28T23:18:07.952747+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "d6ed4b36b752": {
     "id": "d6ed4b36b752",
@@ -13790,7 +13804,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "2c6ce180aa4e": {
     "id": "2c6ce180aa4e",
@@ -13803,7 +13817,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "72cf58074394": {
     "id": "72cf58074394",
@@ -13816,7 +13830,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "617d0be13a9a": {
     "id": "617d0be13a9a",
@@ -13829,7 +13843,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "26ecf9034c1a": {
     "id": "26ecf9034c1a",
@@ -13842,7 +13856,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "748d17a01325": {
     "id": "748d17a01325",
@@ -13855,7 +13869,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "58a515aaa4c5": {
     "id": "58a515aaa4c5",
@@ -13868,7 +13882,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "2cdaa86120ab": {
     "id": "2cdaa86120ab",
@@ -13919,7 +13933,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3e1f0f65d5b9": {
     "id": "3e1f0f65d5b9",
@@ -13970,7 +13984,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9b079d91f066": {
     "id": "9b079d91f066",
@@ -14002,7 +14016,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "c22a6051d6bc": {
     "id": "c22a6051d6bc",
@@ -14015,7 +14029,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "759b171e3fe6": {
     "id": "759b171e3fe6",
@@ -14027,6 +14041,291 @@
     "published": "2026-12-28T01:53:52+00:00",
     "provider": "google",
     "first_seen": "2026-12-29T04:39:47.866097+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "2ccec360002b": {
+    "id": "2ccec360002b",
+    "headline": "Wall Street Sees 167% Upside for SanDisk Despite Chip Trade Risks",
+    "summary": "Renewed trade tensions and AI spending concerns are weighing on semiconductor stocks.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-167-upside-145242092.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:52:42+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "b201ee822891": {
+    "id": "b201ee822891",
+    "headline": "USA Rare Earth Is Up 7% Today and 43% in a Week on China Export Fears. What Will It Take to Get USAR Stock Back to $12?",
+    "summary": "Beijing has threatened retaliation over new U.S. chip controls, and one rare earth stock sits squarely on China's export control list. A rally this sharp leaves bulls cheering and bears pointing to the numbers underneath it.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/29/usa-rare-earth-is-up-7-today-and-43-in-a-week-on-china-export-fears-what-will-it-take-to-get-usar-stock-back-to-12/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:51:59+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "6cb9411b0671": {
+    "id": "6cb9411b0671",
+    "headline": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
+    "summary": "Huang's latest charitable donation puts his enormous holdings in focus.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:51:24+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "1277b8b72f78": {
+    "id": "1277b8b72f78",
+    "headline": "The stock market's geopolitical blind spot may cost it a year-end rally",
+    "summary": "Yahoo Finance Executive Editor Brian Sozzi makes the case for why investors shouldn't act surprised when the blowback of geopolitical events — US airstrikes on Cuba, growing trade tensions with China over chip export controls — comes back to haunt the market's year-end rally (^DJI, ^IXIC, ^GSPC).",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/video/the-stock-markets-geopolitical-blind-spot-may-cost-it-a-year-end-rally-145342596.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:45:40+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "8a4762063076": {
+    "id": "8a4762063076",
+    "headline": "IonQ to Join S&P MidCap 400 Index; Xerox Up on Cyberattack Concerns | Stock Movers",
+    "summary": "On this episode of Stock Movers: - IonQ (IONQ) shares are higher as it's set to replace Equitable holdings in the S&P MidCap 400. - Nvidia (NVDA) shares are holding steady as other tech stocks waver amid uncertainty on the AI trade and data center buildout. - Eastman Kodak (KODK) shares are looking…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/video/ionq-join-p-midcap-400-143014607.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:30:14+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f562a0b7c9ad": {
+    "id": "f562a0b7c9ad",
+    "headline": "Musk pushes back on report of special treatment from Nvidia",
+    "summary": "Elon Musk pushed back on Tuesday against a report that Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) was giving SpaceX Corp (NASDAQ:SPCX) special treatment, citing the artificial intelligence chipmaker’s approach to pricing. “As far as I know, we're paying the same price as everyone else,” Musk wrote...",
+    "source": "Yahoo Finance",
+    "url": "https://www.proactiveinvestors.com/companies/news/1104124/musk-pushes-back-on-report-of-special-treatment-from-nvidia-1104124.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:29:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "4e407232176a": {
+    "id": "4e407232176a",
+    "headline": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+    "summary": "Money keeps fleeing tech just as a new chip export law lands, while a surprisingly calm VIX hides a deeper shift underneath. Before the final week of 2026 unfolds, find out who is quietly winning and why.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/29/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-4/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:28:57+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "27cf1b65a960": {
+    "id": "27cf1b65a960",
+    "headline": "NVDA: Jensen Huang Gifts a Massive 933,000 Nvidia Shares",
+    "summary": "Nvidia CEO Jensen Huang Gifts 933,000 Shares to Charitable Vehicles",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-jensen-huang-gifts-massive-142753597.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:27:53+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "b264c619647f": {
+    "id": "b264c619647f",
+    "headline": "TSMC Stock Is Having Its Worst Quarter Since 2002, Worse Than 2008",
+    "summary": "TSMC just posted record profit and raised its growth forecast, yet its shares are sinking toward a historic loss. Ownership shifts, Washington, and three trading sessions could decide whether this quarter earns a place in the record books.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/29/tsmc-stock-is-having-its-worst-quarter-since-2002-worse-than-2008/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:22:26+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "eaeaf6013780": {
+    "id": "eaeaf6013780",
+    "headline": "Is AMD Stock a Buy for 2027?",
+    "summary": "AMD had a great 2026, and it's primed for a strong 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/29/is-amd-stock-a-buy-for-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "0aee394fd89d": {
+    "id": "0aee394fd89d",
+    "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "summary": "Nvidia is dragging the indexes into the final week of the year, yet one sector keeps pulling in buyers while the fear gauge sleeps. Find out who is quietly winning as Washington keeps chip stocks guessing.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/29/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-14/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:18:57+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "df7d3e9a7f50": {
+    "id": "df7d3e9a7f50",
+    "headline": "‘At Least Four Neocloud Acquisitions Next Year,’ Says SemiAnalysis’ Abhilash Jain. IREN Has Plunged 63% This Year. Is It a Target or a Buyer?",
+    "summary": "A SemiAnalysis consultant expects a wave of GPU cloud takeovers, and one beaten-down stock fits the profile better than any other. Contracts with Microsoft and NVIDIA complicate the picture, and a February deadline may settle which side of the deal IREN lands on.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/29/at-least-four-neocloud-acquisitions-next-year-says-semianalysis-abhilash-jain-iren-has-plunged-63-this-year-is-it-a-target-or-a-buyer/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T14:12:38+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "d70666e6e68b": {
+    "id": "d70666e6e68b",
+    "headline": "TUM and SimForge to Open-Source Munich Digital Twin and 10,000 Autonomous Driving Scenarios Built on NVIDIA Open Models and Libraries",
+    "summary": "The Technical University of Munich (TUM) and SimForge, a member of the NVIDIA Inception program for startups, today announced plans to open-source a digital twin covering 12 square kilometers of Munich, its high-definition semantic map, NVIDIA Omniverse NuRec datasets reconstructed from EDGAR drive…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:58:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "df4667504d96": {
+    "id": "df4667504d96",
+    "headline": "Jefferies: SpaceX Adding 37% of New US Data Center Capacity. “Where the AI Trade Goes Next Year Hinges on SpaceX”",
+    "summary": "Key TakeawaysJefferies estimates SpaceX could add 10 gigawatts of data center capacity in 2027, about 37% of the 27 gigawatts expected across the US. For now, the evidence suggests SpaceX can keep renting at a premium, which matters for Nvidia, Anthropic, CoreWeave and IREN too.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/jefferies-spacex-adding-37-of-new-us-data-center-capacity-where-the-ai-trade-goes-next-year-hinges-on-spacex?ref=yahoofinance&tlnk=yf-261229-3gp282x9&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:51:18+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "a5c6863bbea3": {
+    "id": "a5c6863bbea3",
+    "headline": "Opinion: Nvidia Will Be “the Top Performing” Megacap of 2027, per Gene Munster. Time to Buy the Dip?",
+    "summary": "Key TakeawaysNvidia (NVDA) could outperform its megacap peers in the first half of 2027, according to Deepwater Asset Management’s Gene Munster. Microsoft (MSFT) and Apple (AAPL) traded at 22.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/opinion-nvidia-will-be-the-top-performing-megacap-of-2027-per-gene-munster-time-to-buy-the-dip?ref=yahoofinance&tlnk=yf-261229-wpj7g27r&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:51:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "391e8545b0db": {
+    "id": "391e8545b0db",
+    "headline": "Opinion: AI Stocks Have “a Slow Leak Out of the Balloon.” Nvidia’s Strong Earnings Won’t Patch It",
+    "summary": "Key TakeawaysNvidia trades at 9. 8x forward earnings as of Dec.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/opinion-ai-stocks-have-a-slow-leak-out-of-the-balloon-nvidias-strong-earnings-wont-patch-it?ref=yahoofinance&tlnk=yf-261229-v6v2x9cv&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:50:56+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "8845f08ec42e": {
+    "id": "8845f08ec42e",
+    "headline": "Intel's Cash Can Outlast A Year-Long PC Slump",
+    "summary": "Intel stock has lost about half its value since late September, and the fear now is a PC slump that lasts all of 2027. That would hurt, because PC chips are still Intel's biggest business. But Intel holds more cash than debt, so a long slump looks like a cost it can pay, not a threat to the company…",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/intc/articles/639806/intel-s-cash-can-outlast-a-year-long-pc-slump/2026-12-29?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:50:43+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "43a112a79738": {
+    "id": "43a112a79738",
+    "headline": "Michael Burry Spots a Big Problem With Nvidia Stock",
+    "summary": "Nvidia's dependence on Jensen Huang raises uncomfortable questions.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-spots-big-problem-134833004.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:48:33+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "0ad5a86bab3e": {
+    "id": "0ad5a86bab3e",
+    "headline": "Opinion: Beware “an Abrupt End to the AI Investment Cycle,” per Morgan Stanley. Oracle’s Bonds Would Sell Off First",
+    "summary": "Key TakeawaysMorgan Stanley’s Serena Tang said an “abrupt end to the AI investment cycle” would hurt stocks, and credit would sell off along with them. Oracle’s bonds look the most exposed, with $187.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/opinion-beware-an-abrupt-end-to-the-ai-investment-cycle-per-morgan-stanley-oracles-bonds-would-sell-off-first?ref=yahoofinance&tlnk=yf-261229-63988gg4&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T13:37:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "0fa2e71659d1": {
+    "id": "0fa2e71659d1",
+    "headline": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+    "summary": "",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+    "image": null,
+    "published": "2026-12-29T10:01:06+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "8809bcad9c8d": {
+    "id": "8809bcad9c8d",
+    "headline": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+    "summary": "",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+    "image": null,
+    "published": "2026-12-28T06:07:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-29T15:04:30.803068+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -14042,30 +14341,93 @@
   "by_provider": {},
   "market": [
    {
-    "id": "c93635d6f915",
-    "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-    "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-    "published": "2026-12-29T04:18:52+00:00",
+    "id": "40f93eed0498",
+    "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+    "published": "2026-12-29T14:59:31+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "46bbf19f5cc3",
-    "headline": "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
-    "summary": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
-    "published": "2026-12-29T03:13:40+00:00",
+    "id": "029e4a9283a5",
+    "headline": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+    "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+    "published": "2026-12-29T14:12:06+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "b8d0e224fe53",
-    "headline": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-    "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
+    "id": "fe0aea536bce",
+    "headline": "Our top 10 things to watch in the stock market Tuesday",
+    "summary": "Stock futures are muted this morning as Wall Street heads into the final few trading days of the year.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+    "published": "2026-12-29T14:10:06+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "868ea78186af",
+    "headline": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+    "published": "2026-12-29T14:03:05+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "ab449240cd8b",
+    "headline": "Oil prices steady, though Hormuz tanker attacks revive supply concerns - Reuters",
+    "summary": "Oil prices steady, though Hormuz tanker attacks revive supply concerns Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
-    "published": "2026-12-29T03:01:44+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+    "published": "2026-12-29T13:54:37+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "32a2030ca8b0",
+    "headline": "Burnham says UK has not seen the evidence to back US strike on Cuba - Reuters",
+    "summary": "Burnham says UK has not seen the evidence to back US strike on Cuba Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQjluTHFFMFBpRTV5NWEwcmRIc3d6cTFPYmw3X054OTg1WEVmLTBZVE0yUHZjUWo3SENoY3d2LUNfN1dxdGpVSXZiMWlvSHRZYThfd0xDTXhCQjJFaTBEbk1BaFpkVENtWWZWbERqYmdfZHpZZEc1UkxIT3phQ1I0TFlJSHFJdjFtUC1ucHpkY2xtbTBaQl93d2VVMmpiSXp3cXVZY19wOWRXY2lfNE5ZMQ?oc=5",
+    "published": "2026-12-29T13:54:08+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "90adef4738af",
+    "headline": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts - Reuters",
+    "summary": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
+    "published": "2026-12-29T13:30:59+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "90c565280f4a",
+    "headline": "Blackstone's global co-head of real estate David Levine on what he's buying now",
+    "summary": "CNBC's Diana Olick talks with Blackstone's global co-head of real estate David Levine about data centers, entertainment real estate and what he's buying now.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/blackstones-global-co-head-of-real-estate-on-what-hes-buying-now.html",
+    "published": "2026-12-29T13:02:12+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "4bb0ae779c37",
+    "headline": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
+    "summary": "Dollar pauses after rally as investors take Cuba strike in stride Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+    "published": "2026-12-29T12:33:54+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "a82ac3780d91",
+    "headline": "Three Dutch banks limit service due to cybersecurity threats - Reuters",
+    "summary": "Three Dutch banks limit service due to cybersecurity threats Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBmM05xS1BpVklPdDktcTNTc1NhQWQyVktGZDNVOG8zVWcwazlSVGVUQ1h6QXM0dmhqYzk5MG81T1BJbGt2bXNNWmlfRG45NXdRVWNFUzAtTmJsdnV4UjBrRnBtTGRuSUEydVA5UUlCUDNVZWdqMnpfVWh5YzNaTzh3OUZwTkljZnZoOGJfYllxVXNoRW02aG9HTEJITmlOempUT2o2Z0JmbzB3VFo0?oc=5",
+    "published": "2026-12-29T12:09:45+00:00",
     "provider": "finnhub"
    },
    {
@@ -14074,124 +14436,7 @@
     "summary": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
-    "published": "2026-12-29T02:23:45+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "ab449240cd8b",
-    "headline": "Oil edges up as Hormuz attacks stoke supply concern - Reuters",
-    "summary": "Oil edges up as Hormuz attacks stoke supply concern Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-    "published": "2026-12-29T01:44:51+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "4bb0ae779c37",
-    "headline": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers - Reuters",
-    "summary": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-    "published": "2026-12-29T01:05:08+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "b598b5add7a8",
-    "headline": "US prepared for Cuba retaliation that never came - Reuters",
-    "summary": "US prepared for Cuba retaliation that never came Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5",
-    "published": "2026-12-28T23:49:25+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "33fca7786827",
-    "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-    "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-    "published": "2026-12-28T23:42:23+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "35639b2fa101",
-    "headline": "Explainer: Is the US attack on Cuba legal? - Reuters",
-    "summary": "Explainer: Is the US attack on Cuba legal? Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
-    "published": "2026-12-28T22:48:22+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "0f9553dc92eb",
-    "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
-    "summary": "US stock bull market under pressure as 2027 kicks off Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-    "published": "2026-12-28T22:43:11+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "8b1bb021b5d4",
-    "headline": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
-    "summary": "One dead, five wounded, after shooting at Sikh temple in California Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
-    "published": "2026-12-28T22:20:42+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "895055555e0d",
-    "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-    "summary": "World stocks under pressure, dollar gains after US strike on Cuba Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-    "published": "2026-12-28T21:58:25+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d4b1e4c4b197",
-    "headline": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says - Reuters",
-    "summary": "Two tankers struck by projectiles near Oman while transiting Hormuz, UKMTO says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTU45RTZ6ZDlZNnNxX0RiWWxDbUpBSktnT0RsX2hXRWdIcDRyY3hBdXFMR0stdTYzcFJPVHFTTzhaT295SU5teUVlTkJfcUhUX3VIaWNteUFxQWoyQmhzT0V3WFdTZ1gtSExYOVYzY2p1MVU2czJ6aGVSLXl3enNLc3VkdWtvQlE1S01jeGtHWk9LTUZyX0FaRWpwMVRJcDBMSWNIbkJDTTEyVkg5NldEbGd1cWUyb1hNX2FTWjZyYXJ2QXRyRVB5cEx6MVY?oc=5",
-    "published": "2026-12-28T21:51:53+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "2b0b595e716d",
-    "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
-    "summary": "Cuba strikes spur Democrats to seek limits on Trump's war powers Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-    "published": "2026-12-28T21:41:01+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "7bdc85ac1121",
-    "headline": "Pennsylvania measles cases rise to 2,040 this year, state health department says - Reuters",
-    "summary": "Pennsylvania measles cases rise to 2,040 this year, state health department says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSmhUWGJEWlFBWmRRdHlZdlF3Vm15UDZFMGdUVjdBOFA1dU53dk5idVpEWFhoTkhmbVNXaWdlbnp1LUs2NnE1TFp5b0dpY2lpZHpra1lMVDBDRkJNeXpnUFhLZmVoUW9QYnlKRnNqbWJrak9xdFY4MjhWdllreXUzSkcwZ0V1MHVxVXMxb1M1WWVhTUtXdHp1Y0FZSHN0N0hQVkZmV0lFM3E3Z09ocjlLdjBVUzdXQkU3UF9hWGJoeTJDdERHUlQ0?oc=5",
-    "published": "2026-12-28T20:19:14+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "1552838fcf43",
-    "headline": "Macron calls US strikes on Cuba a violation of international law - Reuters",
-    "summary": "Macron calls US strikes on Cuba a violation of international law Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
-    "published": "2026-12-28T19:23:52+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d7b25c26784c",
-    "headline": "The housing market is still struggling, but prices keep rising. Here's why",
-    "summary": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-    "published": "2026-12-28T18:35:11+00:00",
+    "published": "2026-12-29T12:04:05+00:00",
     "provider": "finnhub"
    },
    {
@@ -14200,25 +14445,79 @@
     "summary": "Trump's Cuba strikes defy voters' midterm rebuke Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
-    "published": "2026-12-28T18:25:07+00:00",
+    "published": "2026-12-29T11:56:37+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "45b5d1402208",
-    "headline": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen - Reuters",
-    "summary": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen Reuters",
+    "id": "7712930f9ee5",
+    "headline": "Ivory Coast sends 750 troops to Haiti for anti-gang force - Reuters",
+    "summary": "Ivory Coast sends 750 troops to Haiti for anti-gang force Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5",
-    "published": "2026-12-28T18:00:11+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVExLZzcwTklycFpMaTlqLWFQT21fZzdEb3gtUUwyMGJwTzdvblF5ejlyRkU5dC15WE40ZGd4UDE4V0tHZWxZa0FROG1lVUxOSFpmY3lISzlEaHkxc2FaVnhCOVU1VHFSQmw5YVAxSV9DbU1ZYjVGeS03VUpfclhBOUVuanJrMjU0djkzcEdtbmw0TlB6bHctTlVuOVF6dk95Ql9v?oc=5",
+    "published": "2026-12-29T11:48:33+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "74287a3a59ed",
-    "headline": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-    "summary": "Nvidia could be the surprise 'contrarian' pick of 2027",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-    "published": "2026-12-28T16:59:21+00:00",
+    "id": "b8d0e224fe53",
+    "headline": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
+    "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+    "published": "2026-12-29T11:41:29+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "75511ffd4c93",
+    "headline": "South Korea says 398,000 foreigners' personal information leaked in website hacks - Reuters",
+    "summary": "South Korea says 398,000 foreigners' personal information leaked in website hacks Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWWFyeGQ0aHZYUWlOSDJfQWc5XzktNE9tZVJFN1p1eHhKNDl1M09DU0VCejlwWlhkS1BoT3N6YTBWY1Y2UmNaZVJiZW4wUEJaNFdiQzlIUWRuX3dSeU1EdlQ3NFRnWUJtODVSQ2FoNU5felF5THM5dm9wXzJhZ25kQWdUcHJRS3M0cU12cmZDN0ZnN1RWYkUzcnZoZUFHSlZQRzlJcDZIV0FuZ0hrOWJHSVMxUGZEWU8ya0Jkcm1ma0JzRE9mVWFMR2Iwbw?oc=5",
+    "published": "2026-12-29T11:26:43+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "47b9853bc496",
+    "headline": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+    "summary": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
+    "published": "2026-12-29T11:11:25+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "f69a37158b4b",
+    "headline": "COMMENTARY: Which key trends will define energy markets in 2027? - Reuters",
+    "summary": "COMMENTARY: Which key trends will define energy markets in 2027? Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5",
+    "published": "2026-12-29T11:02:18+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "0bdb8d324709",
+    "headline": "Slovakia says EU statement on Cuba not strong enough - Reuters",
+    "summary": "Slovakia says EU statement on Cuba not strong enough Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU9SdnFDSXhLUThydlAxeGZFekxJTHd6ckcyTlZQVDU1a0dsY3g3dTJDRjg2aGVOckxqUjNEUC14dkZWWXcyLXkyeTI1U25vX1c4MWZvckFyMm44LVNBRGt4QU9UY211dXlMRXd3ekJVU19ZMm9tRkhtby1Ob3lrZ2Vfa3hTbmpXU21VZzZqUFBOaVJqZHphQlczc3YxVVVoRnc?oc=5",
+    "published": "2026-12-29T10:52:10+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "d7f5086d9683",
+    "headline": "German rescuers search for six people in rubble of collapsed building - Reuters",
+    "summary": "German rescuers search for six people in rubble of collapsed building Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
+    "published": "2026-12-29T10:51:30+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "35639b2fa101",
+    "headline": "Is the US attack on Cuba legal? - Reuters",
+    "summary": "Is the US attack on Cuba legal? Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
+    "published": "2026-12-29T10:32:27+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14611,9 +14910,9 @@
  "usage": {
   "today": {
    "date": "2026-12-29",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 5,
+   "filtered_headlines": 7,
    "briefs_written": 0
   }
  },
