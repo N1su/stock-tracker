@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-30T01:49:56.822319+00:00",
+ "updated_at": "2026-12-30T03:32:35.517800+00:00",
  "daily_done": "2026-12-30",
  "market": {
   "is_open": false,
-  "session": null,
+  "session": "overnight",
   "holiday": null,
-  "checked": "2026-12-30T01:49:56.817522+00:00"
+  "checked": "2026-12-30T03:32:35.513768+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -13171,8 +13171,14 @@
     "published": "2026-12-29T20:25:38+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "b93fe7782046": {
     "id": "b93fe7782046",
@@ -13203,8 +13209,14 @@
     "published": "2026-12-29T19:59:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "869a5d1017de": {
     "id": "869a5d1017de",
@@ -13235,8 +13247,14 @@
     "published": "2026-12-29T19:57:25+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "941e1310a2af": {
     "id": "941e1310a2af",
@@ -13267,8 +13285,14 @@
     "published": "2026-12-29T19:55:44+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "d876d824f707": {
     "id": "d876d824f707",
@@ -13299,8 +13323,14 @@
     "published": "2026-12-29T19:41:19+00:00",
     "provider": "google",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "78948d751417": {
     "id": "78948d751417",
@@ -13312,8 +13342,14 @@
     "published": "2026-12-29T19:38:57+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a9950af2fecf": {
     "id": "a9950af2fecf",
@@ -13344,8 +13380,14 @@
     "published": "2026-12-29T19:20:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6ae1e99c423b": {
     "id": "6ae1e99c423b",
@@ -13376,8 +13418,14 @@
     "published": "2026-12-29T18:56:51+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "347898df5466": {
     "id": "347898df5466",
@@ -13408,8 +13456,14 @@
     "published": "2026-12-29T18:50:28+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "d8aef05d74c9": {
     "id": "d8aef05d74c9",
@@ -13421,8 +13475,14 @@
     "published": "2026-12-29T18:44:46+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "025cbae13dca": {
     "id": "025cbae13dca",
@@ -13434,8 +13494,14 @@
     "published": "2026-12-29T18:40:45+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a6dce8a4934a": {
     "id": "a6dce8a4934a",
@@ -13447,8 +13513,14 @@
     "published": "2026-12-29T18:36:21+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7918b9b8be18": {
     "id": "7918b9b8be18",
@@ -13460,8 +13532,14 @@
     "published": "2026-12-29T12:35:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-29T20:42:31.926878+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "2aa26b0851c0": {
     "id": "2aa26b0851c0",
@@ -13474,7 +13552,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "0ed6d3a9abd2": {
     "id": "0ed6d3a9abd2",
@@ -13544,7 +13622,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "96f5b1826b92": {
     "id": "96f5b1826b92",
@@ -13557,7 +13635,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "66fe815f97d0": {
     "id": "66fe815f97d0",
@@ -13608,7 +13686,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "f0f66e5af19e": {
     "id": "f0f66e5af19e",
@@ -13621,7 +13699,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "38386c3b2e6a": {
     "id": "38386c3b2e6a",
@@ -13634,7 +13712,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "76a3f8a9f3c8": {
     "id": "76a3f8a9f3c8",
@@ -13685,7 +13763,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e253910c2f28": {
     "id": "e253910c2f28",
@@ -13698,7 +13776,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "6b492ae7cc60": {
     "id": "6b492ae7cc60",
@@ -13711,7 +13789,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "f0caf6ea6812": {
     "id": "f0caf6ea6812",
@@ -13724,7 +13802,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7ae112be287a": {
     "id": "7ae112be287a",
@@ -13756,7 +13834,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "e8f8a01a6ebf": {
     "id": "e8f8a01a6ebf",
@@ -13769,7 +13847,7 @@
     "provider": "google",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "a942038f2dc7": {
     "id": "a942038f2dc7",
@@ -13782,7 +13860,7 @@
     "provider": "google",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "ace3c3c7659a": {
     "id": "ace3c3c7659a",
@@ -13794,6 +13872,122 @@
     "published": "2026-12-23T09:48:01+00:00",
     "provider": "google",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "e1e80b590282": {
+    "id": "e1e80b590282",
+    "headline": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
+    "summary": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T03:24:07+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "a7a1ea119f21": {
+    "id": "a7a1ea119f21",
+    "headline": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
+    "summary": "NAVER D2SF, NAVER's in-house corporate venture capital arm, has made a new investment in OpenGraph Labs (CEO, Julia Kim), a physical AI data startup.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/naver-d2sf-invests-opengraph-labs-023400375.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T02:34:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "ed283237e43f": {
+    "id": "ed283237e43f",
+    "headline": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal",
+    "summary": "On 16 December 2026, Rapid7 announced a collaboration with NVIDIA to integrate NVIDIA garak, an open source LLM vulnerability scanner, into the Metasploit Framework to centralise AI security testing and findings within a single offensive security workflow. The move pushes Rapid7 deeper into AI secu…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/rapid7-stock-gets-ai-testing-021109924.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T02:11:09+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "3282123d386f": {
+    "id": "3282123d386f",
+    "headline": "AWS Raises Nvidia B200 Rental Rates By 10% — What's Driving The Hikes",
+    "summary": "Amazon Web Services will raise Nvidia B200 chip rental rates from Jan. 7, amid strong AI demand.",
+    "source": "Yahoo Finance",
+    "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T02:05:34+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "503dc9a90ac4": {
+    "id": "503dc9a90ac4",
+    "headline": "Why NGL Energy Partners Stock Soared 12% Higher Today",
+    "summary": "It reached a deal to sell about $500 million in crude oil transport assets.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/29/why-ngl-energy-partners-stock-soared-12-higher-today/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-29T23:31:17+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "3858ab3f183f": {
+    "id": "3858ab3f183f",
+    "headline": "Should You Buy Nvidia Stock Before Jan. 5?",
+    "summary": "",
+    "source": "The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFBuSWhKWHlIVEZDdmQxWHJJbGRLQkNfaWRLV1RvTm8yZWNVVkJUei1SSWJfanhoTkxianlYbl9URElGSHRrTHpEZWZ4d2loTzhVOWJmQlhSREZWdjNKVFJ0bktiS0dtYXNGVW9oenBncXpCS3lWTWF2WGxHUXJZN1Fxd1VQd2lLcEVR?oc=5",
+    "image": null,
+    "published": "2026-12-29T11:17:01+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f42db81afff9": {
+    "id": "f42db81afff9",
+    "headline": "The Real Story Behind the Nvidia Chip Scandal",
+    "summary": "",
+    "source": "Washington Monthly",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSlNVaS1PTEp3djdPa1lna3VkS19iR0RQMElWb21WTDZldEtmQ2NlQ3N6eDlXbkRGN2FXQUNZVm8ycGZ0SW5mTmUzZzFWMkFPNERvcW1OUC0yUVZ6XzdxbmNLckRvbFFtdTBsSTVWQmJTRmVCTmp4cG9vRl95T3dtSHduSHJsTFV3eWlj?oc=5",
+    "image": null,
+    "published": "2026-12-28T10:00:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "67e79d027e39": {
+    "id": "67e79d027e39",
+    "headline": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+    "summary": "",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+    "image": null,
+    "published": "2026-12-23T04:34:53+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T03:32:35.517800+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -13869,15 +14063,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
     "published": "2026-12-29T22:37:57+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "ab449240cd8b",
-    "headline": "Oil prices dip despite Gulf tanker attacks - Reuters",
-    "summary": "Oil prices dip despite Gulf tanker attacks Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-    "published": "2026-12-29T22:33:19+00:00",
     "provider": "finnhub"
    },
    {
@@ -13986,6 +14171,15 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
     "published": "2026-12-29T18:57:46+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "7ca350ad6832",
+    "headline": "For most Cubans, day-to-day survival remains the priority - Reuters",
+    "summary": "For most Cubans, day-to-day survival remains the priority Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR?oc=5",
+    "published": "2026-12-29T18:36:10+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14378,9 +14572,9 @@
  "usage": {
   "today": {
    "date": "2026-12-30",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 8,
+   "filtered_headlines": 10,
    "briefs_written": 0
   }
  },
