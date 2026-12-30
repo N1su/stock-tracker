@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2026-12-30T03:32:35.517800+00:00",
+ "updated_at": "2026-12-30T14:23:51.842281+00:00",
  "daily_done": "2026-12-30",
  "market": {
   "is_open": false,
-  "session": "overnight",
+  "session": "pre-market",
   "holiday": null,
-  "checked": "2026-12-30T03:32:35.513768+00:00"
+  "checked": "2026-12-30T14:23:51.838150+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -13551,8 +13551,14 @@
     "published": "2026-12-30T01:32:01+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "0ed6d3a9abd2": {
     "id": "0ed6d3a9abd2",
@@ -13621,8 +13627,14 @@
     "published": "2026-12-29T23:48:47+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "96f5b1826b92": {
     "id": "96f5b1826b92",
@@ -13634,8 +13646,14 @@
     "published": "2026-12-29T23:25:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "66fe815f97d0": {
     "id": "66fe815f97d0",
@@ -13685,8 +13703,14 @@
     "published": "2026-12-29T23:07:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f0f66e5af19e": {
     "id": "f0f66e5af19e",
@@ -13698,8 +13722,14 @@
     "published": "2026-12-29T22:53:25+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "38386c3b2e6a": {
     "id": "38386c3b2e6a",
@@ -13711,8 +13741,14 @@
     "published": "2026-12-29T22:51:06+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "76a3f8a9f3c8": {
     "id": "76a3f8a9f3c8",
@@ -13762,8 +13798,14 @@
     "published": "2026-12-29T21:54:11+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e253910c2f28": {
     "id": "e253910c2f28",
@@ -13775,8 +13817,14 @@
     "published": "2026-12-29T21:48:40+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "6b492ae7cc60": {
     "id": "6b492ae7cc60",
@@ -13788,8 +13836,14 @@
     "published": "2026-12-29T21:48:33+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "f0caf6ea6812": {
     "id": "f0caf6ea6812",
@@ -13801,8 +13855,14 @@
     "published": "2026-12-29T21:47:57+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "7ae112be287a": {
     "id": "7ae112be287a",
@@ -13833,8 +13893,14 @@
     "published": "2026-12-29T21:40:47+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e8f8a01a6ebf": {
     "id": "e8f8a01a6ebf",
@@ -13846,8 +13912,14 @@
     "published": "2026-12-28T06:00:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "a942038f2dc7": {
     "id": "a942038f2dc7",
@@ -13859,8 +13931,14 @@
     "published": "2026-12-27T10:41:02+00:00",
     "provider": "google",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ace3c3c7659a": {
     "id": "ace3c3c7659a",
@@ -13872,8 +13950,14 @@
     "published": "2026-12-23T09:48:01+00:00",
     "provider": "google",
     "first_seen": "2026-12-30T01:49:56.822319+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e1e80b590282": {
     "id": "e1e80b590282",
@@ -13886,7 +13970,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T03:32:35.517800+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "a7a1ea119f21": {
     "id": "a7a1ea119f21",
@@ -13918,7 +14002,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T03:32:35.517800+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3282123d386f": {
     "id": "3282123d386f",
@@ -13931,7 +14015,7 @@
     "provider": "yahoo",
     "first_seen": "2026-12-30T03:32:35.517800+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "503dc9a90ac4": {
     "id": "503dc9a90ac4",
@@ -13963,7 +14047,7 @@
     "provider": "google",
     "first_seen": "2026-12-30T03:32:35.517800+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "f42db81afff9": {
     "id": "f42db81afff9",
@@ -13976,7 +14060,7 @@
     "provider": "google",
     "first_seen": "2026-12-30T03:32:35.517800+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "67e79d027e39": {
     "id": "67e79d027e39",
@@ -13988,6 +14072,303 @@
     "published": "2026-12-23T04:34:53+00:00",
     "provider": "google",
     "first_seen": "2026-12-30T03:32:35.517800+00:00",
+    "sorted": false,
+    "sort_attempts": 2
+   },
+   "f75a5ef0f416": {
+    "id": "f75a5ef0f416",
+    "headline": "Broadcom reportedly lending Oracle $15.7B to buy OpenAI chips",
+    "summary": "Yahoo Finance's Julie Hyman and Jake Conley welcome Interactive Brokers Chief Strategist Steve Sosnick to \"The 8:30\" to discuss The Information reporting that Broadcom (AVGO) is the lender behind the $15.7 billion Oracle (ORCL) is borrowing to buy OpenAI (OPAI.PVT)-designed chips.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/video/broadcom-reportedly-lending-oracle-157b-to-buy-openai-chips-141846467.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T14:18:46+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "99da7722a9c5": {
+    "id": "99da7722a9c5",
+    "headline": "Could Anthropic Stock Hit $1,000? Dan Ives Didn’t Say No",
+    "summary": "Dan Ives never ruled out a four-figure Anthropic share price, but the math behind that number gets stranger the closer you look. Share count, a cooling growth rate, and a looming lockup all shape what the stock would have to become.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/30/could-anthropic-stock-hit-1000-dan-ives-didnt-say-no/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T14:07:30+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "bc4fc78cc242": {
+    "id": "bc4fc78cc242",
+    "headline": "Oracle said to be exploring $15.7 billion Broadcom loan for OpenAI's Jalapeño chips",
+    "summary": "Oracle Corp (NYSE:ORCL, XETRA:ORC), the cloud computing company, has arranged to borrow up to $15.7 billion from chipmaker Broadcom to buy Jalapeño chips, which Broadcom developed with OpenAI, The Information reported. Oracle could then lease the chips to OpenAI, and the total purchase could...",
+    "source": "Yahoo Finance",
+    "url": "https://www.proactiveinvestors.com/companies/news/1104145/oracle-said-to-be-exploring-15-7-billion-broadcom-loan-for-openai-s-jalapeno-chips-1104145.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:57:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "bb236e97f809": {
+    "id": "bb236e97f809",
+    "headline": "Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations",
+    "summary": "A single unnamed executive says buyers are pulling back at the edge of Nvidia's sales channel, just as the chipmaker has $390 billion in supply promises to honor. Does the weakest Magnificent Seven stock have a real problem, or a bargain price?",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/30/nvidia-stock-is-still-down-25-in-2026-and-now-its-distributors-are-seeing-cancellations/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:37:34+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "530097393504": {
+    "id": "530097393504",
+    "headline": "VBR ETF: What $100,000 From 2016 Is Worth Today",
+    "summary": "Many people own the Vanguard Small-Cap Value ETF (VBR) on a patient belief that smaller, cheaply priced companies could in time earn more than the famous giants. Over the past ten years that has not happened. $100,000 put into VBR in late December 2016 was worth about $238,000 at the December 29, 2…",
+    "source": "Yahoo Finance",
+    "url": "https://www.trefis.com/stock/vbr/articles/639872/vbr-etf-what-100-000-from-2016-is-worth-today/2026-12-30?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:35:35+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "cc4cda03f844": {
+    "id": "cc4cda03f844",
+    "headline": "46.3% of Berkshire Hathaway's Portfolio Is Parked in 3 Stocks That Paid the Conglomerate $1.6 Billion in Dividends During 2026",
+    "summary": "Berkshire uses dividends to fund other investments, which compounds its returns.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/30/46-3-berkshire-hathaway-s-portfolio-parked-3-stocks-paid-conglomerate-usd1-6-billion-dividends-2026/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:35:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "d57e4eb838d6": {
+    "id": "d57e4eb838d6",
+    "headline": "2 Beaten-Down AI Chip Stocks That Could Help Make You a Fortune",
+    "summary": "Wall Street has been quick to punish AI chip stocks this fall, but I think two beaten-down names are still growing fast enough to reward patient investors.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/30/2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:35:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ae2b8698fcad": {
+    "id": "ae2b8698fcad",
+    "headline": "Nvidia Could Double Even After Growth Slows, Demmert Says",
+    "summary": "James Demmert, chief investment officer of Main Street Research, sees opportunity in semiconductor stocks while arguing against an oversized technology allocation.",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/video/nvidia-could-double-even-growth-132500059.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:25:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "b761c7a17d7d": {
+    "id": "b761c7a17d7d",
+    "headline": "This Is the Largest Stock in the S&P 500 Index With a 5%+ Dividend Yield",
+    "summary": "Many of the largest stocks in the S&P 500 are high-growth artificial intelligence names, but not this one.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/30/this-is-the-largest-stock-in-the-s-and-p-500-index-with-a-5-dividend-yield/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:24:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "ef8170544f0e": {
+    "id": "ef8170544f0e",
+    "headline": "Down Nearly 30% From Its High, This Is My Favorite Way to Invest in the AI Chip Boom in 2027.",
+    "summary": "One of the biggest beneficiaries of the AI chip boom has become considerably more attractive following a sharp decline in its stock price.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/30/down-nearly-30-from-its-high-this-is-my-favorite-way-to-invest-in-the-ai-chip-boom-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:24:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "106bcbc634a7": {
+    "id": "106bcbc634a7",
+    "headline": "We May Be Witnessing a Historic Rotation Into Healthcare Stocks (and I'm Not Talking About Eli Lilly)",
+    "summary": "Tech stocks have been getting sold like they're going out of style, and healthcare stocks could benefit.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/30/we-may-be-witnessing-a-historic-rotation-into-healthcare-stocks-and-im-not-talking-about-eli-lilly/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:24:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "45323d84751b": {
+    "id": "45323d84751b",
+    "headline": "Opinion: Analysts’ Estimates Make 2026 the Peak for Nvidia. That’s a Warning for Anyone Buying the Dip",
+    "summary": "Key TakeawaysNvidia (NVDA:NASDAQ) nearly doubled its revenue in 2026, yet trades at 9. 7x forward earnings, against a 3-year average of 29x.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/nvidia-stock-2026-peak-growth-buy-the-dip?ref=yahoofinance&tlnk=yf-261230-gqcpg63x&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:20:56+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f570dbf36d47": {
+    "id": "f570dbf36d47",
+    "headline": "Why Broadcom Bankrolling Oracle’s Chip Purchases for OpenAI Would Matter",
+    "summary": "A $15.7 billion credit line sits untouched, and the filings never name the lender or the chips. Reports point to a supplier funding its own customer, and the real story is what that arrangement says about Oracle's appetite for outside money.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:11:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "82d8f69ca315": {
+    "id": "82d8f69ca315",
+    "headline": "EXCLUSIVE: Michael Burry Says the AI Bubble Has Burst, but This Cloud CEO Says Demand Is ‘Insatiable’",
+    "summary": "Michael Burry thinks the AI bubble has burst, but Chris Miglino, CEO of cloud computing company Axe Compute (NASDAQ:AGPU), told Benzinga on Monday that demand for computing power was \"definitely insatiable,\" before adding, \"for now.\" In an interview The New Yorker published Monday, Burry said troub…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-michael-burry-says-ai-130737574.html?.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:07:37+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "5712ac824c0e": {
+    "id": "5712ac824c0e",
+    "headline": "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Estimates",
+    "summary": "Key TakeawaysSpaceX is reportedly on track to buy about $250 billion of Nvidia’s chips in 2027, and CNBC’s David Faber called it Nvidia’s largest single customer. That’s about a third of the $727 billion analysts expect Nvidia to bring in over its year to January 2028, so one buyer’s plans now move…",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/spacex-is-the-largest-single-customer-of-nvidia-per-david-faber-one-buyer-now-swings-nvidias-estimates?ref=yahoofinance&tlnk=yf-261230-82f462q7&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:06:55+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "d14de83421f8": {
+    "id": "d14de83421f8",
+    "headline": "Opinion: “Too Much Is Priced Into the Downside” on Micron and Nvidia Earnings, per Jim Lebenthal. Time to Buy?",
+    "summary": "Key TakeawaysMicron and Nvidia are under pressure again as China headlines pile up, and Jim Lebenthal argued on CNBC’s Halftime Report that chip stocks price in too much of a 2027 earnings miss. Micron traded at 3.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/opinion-too-much-is-priced-into-the-downside-on-micron-and-nvidia-earnings-per-jim-lebenthal-time-to-buy?ref=yahoofinance&tlnk=yf-261230-43c763fp&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:06:46+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "26b0f0b104e3": {
+    "id": "26b0f0b104e3",
+    "headline": "Musk: SpaceX Has “Plenty of Excess Compute”; the Bottleneck Is NVLink and Ethernet. That’s Where Nvidia’s Next Edge Is",
+    "summary": "Key TakeawaysElon Musk said NVLink and Ethernet throughput are major limits on SpaceX’s latest AI training run, which has compute to spare. Nvidia’s networking revenue reached $21 billion in its October quarter, and its NVLink domains are set to grow from 72 GPUs to as many as 1,152.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/musk-spacex-has-plenty-of-excess-compute-the-bottleneck-is-nvlink-and-ethernet-thats-where-nvidias-next-edge-is?ref=yahoofinance&tlnk=yf-261230-6r2cq8ww&.tsrc=rss",
+    "image": null,
+    "published": "2026-12-30T13:06:32+00:00",
+    "provider": "yahoo",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "fc5cb04bb936": {
+    "id": "fc5cb04bb936",
+    "headline": "Prediction: Nvidia Will Be Worth This Much by Year-End 2027",
+    "summary": "",
+    "source": "The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc2h4ZTUtZEEtaWhtRlJ0X2Z6U0JzWk95MG9aVDVVazd4dFExX0I1RThaSENUU19jZmVoZHU1UXR1Z0ZUWmlXNDFMMmMwSlpudjRsRHhZNTVnRDFMYnZfMHZBUEJfcmRpblF1am5FVFozcVl3X2hrMkJ4czZDQ0NBc25rU2poQVpGWFFuaVBRMDlPbU1t?oc=5",
+    "image": null,
+    "published": "2026-12-30T12:43:01+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "657239f1bca0": {
+    "id": "657239f1bca0",
+    "headline": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+    "summary": "",
+    "source": "The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVExzcUVFMGV2OVEzLXI1QXpaeUU0ZXZNTEdteWR3SWxWVHdiYWZqS2U5ZXIzcW9zU0NRZXdJbGwwLXNGMnd2bDdIQ0xwWEQwS05fVE01QTBDUFhROEo2ZjkwMS1GZnpaVkd3VDdEeWRmR0pjbFhUNlJBUjZwTERLRlpGSGp0Z1FuMEJFZDdKOVlaZGk1QWRBX214bVgwYVVMLWtZSU15YTl5SXE5UWhNY1FrdEE2bFRTNWJwcnhqc1hVWkdHeEhMUS1Qaw?oc=5",
+    "image": null,
+    "published": "2026-12-30T06:00:02+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "27263ff939b8": {
+    "id": "27263ff939b8",
+    "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "summary": "",
+    "source": "TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5",
+    "image": null,
+    "published": "2026-12-29T16:05:00+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "fa051b611eb8": {
+    "id": "fa051b611eb8",
+    "headline": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+    "summary": "",
+    "source": "Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3hkNG1kZHdIZHlrd3NXZEpnNm5HWVlSQXZzMjhDUHRXcThDZldDdXZYZUsxc0lHaTlYcUl3cTlBczJQZHlsN3RWUTRtVW5mdEpseGxMZEFZdjJOemszbmhhVExIOS1RZFNMQmdMU1JRSGhIb2ltWTIxVnFrczlLNEtJbXhEeDZIcXkwR3R1NHNRbFZMa2VlSVFleE9VZWhqeGdqSjIzOVVac0tlMXFTOTFaWjI0TXBrTGNoSHhWMWg4X3RlU09RUm9teGxoQXhq?oc=5",
+    "image": null,
+    "published": "2026-12-29T12:36:58+00:00",
+    "provider": "google",
+    "first_seen": "2026-12-30T14:23:51.842281+00:00",
     "sorted": false,
     "sort_attempts": 1
    }
@@ -14003,183 +14384,183 @@
   "by_provider": {},
   "market": [
    {
-    "id": "10b91727f9bf",
-    "headline": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-    "summary": "FAA eases Cuba airspace restrictions for US airlines after military strikes Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-    "published": "2026-12-30T00:35:40+00:00",
+    "id": "06519a471ef7",
+    "headline": "Our top 10 things to watch in the stock market Wednesday",
+    "summary": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+    "published": "2026-12-30T14:11:04+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "6c8fbfde4474",
-    "headline": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-    "summary": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
+    "id": "6f5abf3213ac",
+    "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+    "summary": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
-    "published": "2026-12-30T00:22:04+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "59756a288af5",
-    "headline": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-    "summary": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
-    "published": "2026-12-29T23:40:15+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "4af35ec85089",
-    "headline": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport - Reuters",
-    "summary": "Bomb threat prompts evacuation of Frontier Airlines plane at New York airport Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUkzSjFkaFZGV1NzSGFReFJBU29walg2dGFlTk5SNnVTX3F4Mk02NDBnUnRlZjVvQWYxQlN0ZGRQQXNhSU95UW5RajdYZFNIX29pQ1VmUW9FMzdUOFFTVHlDRWdBSmloc1lxb2hxdnJlYm9KOEF2MWRVRnZwcGVQdUxiQkswd1QyZklEX0RNUXB3YjhPcW0xV1dqTk5Td2lqR3NvYjl1TU5TdFdpanQwZVJNeVJpQVk?oc=5",
-    "published": "2026-12-29T23:20:52+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "e3d4d2a02a5a",
-    "headline": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-    "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-    "published": "2026-12-29T22:50:13+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "0c7146e00e99",
-    "headline": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac - Reuters",
-    "summary": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
-    "published": "2026-12-29T22:41:01+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "ba2890bedfb9",
-    "headline": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
-    "summary": "Cuba arrests dissident hours after US attack, activist group says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
-    "published": "2026-12-29T22:37:57+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "0c09aaa1ad28",
-    "headline": "Trump faces mounting questions over Cuba strikes as US considers next moves - Reuters",
-    "summary": "Trump faces mounting questions over Cuba strikes as US considers next moves Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
-    "published": "2026-12-29T22:26:15+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d8b77fd51a2c",
-    "headline": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' - Reuters",
-    "summary": "More than 100 law experts say in letter US attack on Cuba was 'manifestly unlawful' Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
-    "published": "2026-12-29T22:21:58+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "c077de9dd466",
-    "headline": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
-    "summary": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
-    "published": "2026-12-29T21:48:15+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+    "published": "2026-12-30T13:31:53+00:00",
     "provider": "finnhub"
    },
    {
     "id": "3ce7f62f5520",
-    "headline": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say - Reuters",
-    "summary": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say Reuters",
+    "headline": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+    "summary": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
-    "published": "2026-12-29T21:43:43+00:00",
+    "published": "2026-12-30T12:30:30+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "490f7223730d",
-    "headline": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says - Reuters",
-    "summary": "At least five people killed in Russian strikes on Ukraine's Zaporizhzhia, governor says Reuters",
+    "id": "628dd30b7495",
+    "headline": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says - Reuters",
+    "summary": "Projectile hits vehicle carrier in Gulf of Oman, UKMTO says Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWhUb2ZmcnFxb2VyVFhlaU5JYk1EaGxtQ29IRGJicmltcUlHcm11SVhJQktrX2FqTUk3aENiZ2xSZm5UU3ZsdnA2b05sa0tBMTFyaHlPT0w1Tk0zX01VeWxJV3drSFRUZVlpY2h5VWoxdXJjM3hCMG44cXRXZ0EtWUlzd1JIY1BTeUl4eV9YVzRIUXljOGZYXzdsVmxVUDc2X3Y4anYzSWRuTXh4UnhmZHJUam5nUjV0Um9rdUFaZU12UlE?oc=5",
-    "published": "2026-12-29T21:34:10+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlppOGdCTFpuRGRIY19MYS1DY0Y5eVRkVWlqYm1RZGlkU1hhbkp6Z3k1WUVLMTQ3WjVMVFA5TGJvdHB0MnRVUnZPT2xpakpJLWdKTm5jbjkydUsxNm9raDdNWFQtRldyN1VOV09wMGhFRU1IbGl4d1JuQlJuU2loTTREWjVuMExrN2VoRkgteVNnZUxVekRzY2JtOUNPWkxhN1FrY2M1UW1jdw?oc=5",
+    "published": "2026-12-30T12:13:43+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "b8d0e224fe53",
-    "headline": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
-    "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
-    "published": "2026-12-29T20:38:45+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "90adef4738af",
-    "headline": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts - Reuters",
-    "summary": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
-    "published": "2026-12-29T20:01:44+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "cd910aad8b31",
-    "headline": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+    "id": "786eb5964605",
+    "headline": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
     "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/29/what-new-memory-price-forecasts-mean-for-micron-plus-starbucks-experiments.html",
-    "published": "2026-12-29T19:27:36+00:00",
+    "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+    "published": "2026-12-30T12:00:01+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "aab856243e67",
-    "headline": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says - Reuters",
-    "summary": "North Korea stole virtual assets worth $6.9 billion in 2026, Seoul says Reuters",
+    "id": "0c858d0e11b2",
+    "headline": "PODCAST: Cuba, Israeli intelligence and a holy Chow - Reuters",
+    "summary": "PODCAST: Cuba, Israeli intelligence and a holy Chow Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWloTm95WVl5TC1UUV9xVVB1cHFIX3JJX08zbEVwZG5LYVRCWWt6MDVNSXE4aFlvZlh1eFVWM01abjFmbG5fNWg2WlplRkx0SGhLNXUxSkppU0VRTV9kRlFac1I4S2IxR3NzV3lxdVU3eTRJMktnd3otQjdpUmJFYU02d25ISkpkZzhtUFl5bWg1NkN4SE1ZQ0d4WmJNWmQtbnZBUTFyZXBBTjlYak9hOHE0c0dXTERJSUE?oc=5",
-    "published": "2026-12-29T19:27:18+00:00",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFlfMjV1MWFzS09CbUFtQnZWT2FxTm1LcW8zN3pBalg2NmpiOVpMOHExNDdYUHZFWHhjbXN2dWZXY2M5TXFjRXdnZlVUSnptdUQtUGZtZEo4NlprNklBUU1tdzdRMkZLU0M2N3FvSGlRSzM0N1I5MVptY2laWEZNVnU2QlVidUU?oc=5",
+    "published": "2026-12-30T11:57:22+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "47b9853bc496",
-    "headline": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
-    "summary": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha Reuters",
+    "id": "1c97cd3f2476",
+    "headline": "Iranian scientist was assassinated by Israel, Tasnim news agency reports - Reuters",
+    "summary": "Iranian scientist was assassinated by Israel, Tasnim news agency reports Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
-    "published": "2026-12-29T19:10:08+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5",
+    "published": "2026-12-30T11:51:31+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "6f1e4326c1c1",
-    "headline": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says - Reuters",
-    "summary": "Strikes 'significantly reduced' Russian military use of Crimea, Ukraine's drone forces chief says Reuters",
+    "id": "91da44b0000c",
+    "headline": "Gold steadies as firm dollar limits upside - Reuters",
+    "summary": "Gold steadies as firm dollar limits upside Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUVUzakRmSmtOY3I5T0lSU2NBd2VQMm5lY3FwSWJTQ09mdFdUX3hmSkpDZWk4QUtDMEZuMTFhUkktMGhkaS1ramxWdGIzT2VadjlSQTlGQzVHWlpSSUZTYnc5Wmt5ZV83TWN4Rm5wMFVUbG1yRWZ4RENLWHZiVDlMV2NwY2h4bEI4SGN0dWVId2trLTRrSXBkV2VicHF2LTg1cW4xejBPVmFSRHptb1U0ZWJjSF9BbTQ?oc=5",
-    "published": "2026-12-29T18:59:06+00:00",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+    "published": "2026-12-30T11:29:05+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "67edca6c348c",
-    "headline": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows - Reuters",
-    "summary": "Two LNG tankers change course away from Florida Straits after US strikes on Cuba, data shows Reuters",
+    "id": "e6bf2e3e9d6b",
+    "headline": "Spain arrests man suspected of AI-powered cyberattack on traffic authority - Reuters",
+    "summary": "Spain arrests man suspected of AI-powered cyberattack on traffic authority Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNek9RREVzZ2FINFZMdVdZTzZYMmlvMno3NFRIM1docHZPZFM5Vk04SlV3NXJ6VS1mbm14MzJNbDFLZHJ3VFpPS3ExMEh4bmtUVjlkX0xwVjhvVWdsN1FzanJpbUlQcjAyT2VZUGZOREJDTEExVmhqQVJscDl1YnE5Mk5HcGo1VkFXTHRYTkNIdWxNZ19VbXY2QzhRVlRLQnB5N2VSaFl3SXI1VVY3RjRsQV9hV3BSU0EybWZ1ckhxeEpSN3lWckk1Uw?oc=5",
-    "published": "2026-12-29T18:57:46+00:00",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSUNzMklHNWJyVVlWSDlTbFdhYXpCSUdsOEd2M0dzRzdWQ2Y5WkFLWGNYc3o2VENDQzdKVUI3R3BjYWtYeldFVk14c01OdU9UTWdHV05MRnVvSDV3WW1vLXM2ZTJ1bUk3d0xuUWExZGtLRFRWZE5OSjlLTi1FUkVicUx1ZXBVWkJUaWVLbHZac0w2bkxBR05ZdmkwUVZpNkUxcW5XTkpOVXJTdzRkd1o5M18zVzIxQQ?oc=5",
+    "published": "2026-12-30T11:23:49+00:00",
     "provider": "finnhub"
    },
    {
-    "id": "7ca350ad6832",
-    "headline": "For most Cubans, day-to-day survival remains the priority - Reuters",
-    "summary": "For most Cubans, day-to-day survival remains the priority Reuters",
+    "id": "a4be06460bde",
+    "headline": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
+    "summary": "Turkey says its Russian S-400 defence systems have left the country Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR?oc=5",
-    "published": "2026-12-29T18:36:10+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
+    "published": "2026-12-30T11:19:29+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "570d58e82386",
+    "headline": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
+    "summary": "German prosecutors intensify probe into suspected Russia-led arson plot Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
+    "published": "2026-12-30T10:52:00+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "1b0351a5a9d8",
+    "headline": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML - Reuters",
+    "summary": "SK Hynix to buy $6.9 billion worth of DUV chipmaking tools from ASML Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQUprS1UxWGJiZFhDWXo5LU5DLVJYbGdzNnVkR2M0Q214a1lkZzA2bFVWTmczNExDZDV5cmdTcDJDdXExZVhqWmtncGtHa0p4TGZYbTVaM0U5eFdqRlNlMEVXZEJJZXJjSnptZ1F1ZFRzYW9KSk9ZMlJkeldkRDNpT2dxSlFOMVBRdmpwSzhxZWtSYXdOaVB3LTRzejhyY1dHMUdUeTF6WVlHMzBYMWdCVWJvNA?oc=5",
+    "published": "2026-12-30T10:32:01+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "948fad1fa800",
+    "headline": "World stocks, dollar steady ahead of Fed minutes - Reuters",
+    "summary": "World stocks, dollar steady ahead of Fed minutes Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+    "published": "2026-12-30T10:28:09+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "4414af058e7a",
+    "headline": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
+    "summary": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+    "published": "2026-12-30T10:26:54+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "61f3534332c6",
+    "headline": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia - Reuters",
+    "summary": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+    "published": "2026-12-30T10:23:23+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "149d9e19e694",
+    "headline": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil - Reuters",
+    "summary": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
+    "published": "2026-12-30T10:20:57+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "f1affb33eb99",
+    "headline": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters",
+    "summary": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5",
+    "published": "2026-12-30T10:13:20+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "4c072ae92a68",
+    "headline": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million - Reuters",
+    "summary": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+    "published": "2026-12-30T10:07:18+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "00dc32c2a774",
+    "headline": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India - Reuters",
+    "summary": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
+    "published": "2026-12-30T10:04:54+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "633f5079e334",
+    "headline": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
+    "summary": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
+    "published": "2026-12-30T09:45:30+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14572,9 +14953,9 @@
  "usage": {
   "today": {
    "date": "2026-12-30",
-   "runs": 2,
+   "runs": 3,
    "ai_tokens": 0,
-   "filtered_headlines": 10,
+   "filtered_headlines": 14,
    "briefs_written": 0
   }
  },
