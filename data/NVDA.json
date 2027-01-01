@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2027-01-01T14:59:43.155126+00:00",
+ "updated_at": "2027-01-01T20:46:11.406929+00:00",
  "daily_done": "2027-01-01",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": "New Year's Day",
-  "checked": "2027-01-01T14:59:43.152382+00:00"
+  "checked": "2027-01-01T20:46:11.404330+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -13286,8 +13286,14 @@
     "published": "2027-01-01T02:30:05+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T03:49:56.456228+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "772ae1dc43e4": {
     "id": "772ae1dc43e4",
@@ -13318,8 +13324,14 @@
     "published": "2027-01-01T01:57:01+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T03:49:56.456228+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "42bcaa8ed96d": {
     "id": "42bcaa8ed96d",
@@ -13331,8 +13343,14 @@
     "published": "2027-01-01T01:30:04+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T03:49:56.456228+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "782c8b70955c": {
     "id": "782c8b70955c",
@@ -13364,7 +13382,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "71d371013e64": {
     "id": "71d371013e64",
@@ -13377,7 +13395,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "fd0e509a2bb8": {
     "id": "fd0e509a2bb8",
@@ -13447,7 +13465,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "2db8cecda5a0": {
     "id": "2db8cecda5a0",
@@ -13460,7 +13478,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1821647b2265": {
     "id": "1821647b2265",
@@ -13473,7 +13491,7 @@
     "provider": "finnhub",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "798dbcfc7158": {
     "id": "798dbcfc7158",
@@ -13486,7 +13504,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "fa71f4f2add2": {
     "id": "fa71f4f2add2",
@@ -13537,7 +13555,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "8b9047f42f34": {
     "id": "8b9047f42f34",
@@ -13550,7 +13568,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "6f4b292a376b": {
     "id": "6f4b292a376b",
@@ -13563,7 +13581,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "dace1d4ed980": {
     "id": "dace1d4ed980",
@@ -13576,7 +13594,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "96684c509684": {
     "id": "96684c509684",
@@ -13589,7 +13607,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3822096f05c8": {
     "id": "3822096f05c8",
@@ -13659,6 +13677,319 @@
     "provider": "google",
     "first_seen": "2027-01-01T14:59:43.155126+00:00",
     "sorted": false,
+    "sort_attempts": 2
+   },
+   "0617918fc1dd": {
+    "id": "0617918fc1dd",
+    "headline": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in 2027",
+    "summary": "Nvidia struggled in the final quarter of 2026, but a comeback could be on the horizon.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T19:15:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "1e9595c3806b": {
+    "id": "1e9595c3806b",
+    "headline": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+    "summary": "The leading uranium miner survived a decade-long downturn.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T19:05:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "f5f97191996a": {
+    "id": "f5f97191996a",
+    "headline": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
+    "summary": "China's rare-earth dominance has come into focus amid Congress's recent passage of the Export Controls Modernization Act of 2026.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T19:05:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "5e0f985c3e1e": {
+    "id": "5e0f985c3e1e",
+    "headline": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+    "summary": "Quick Read Some AI cloud customers are beginning to explore alternatives to Nvidia GPUs, according to Axe Compute CEO Chris Miglino, who said the company started hearing requests for other chips in the second half of 2026. AMD is gaining...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T19:00:08+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "959dacf144f6": {
+    "id": "959dacf144f6",
+    "headline": "The Best Growth Stocks to Buy in 2027 With $1,000",
+    "summary": "AI will be a top growth sector to invest in during 2027.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T18:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "21a809c4130c": {
+    "id": "21a809c4130c",
+    "headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+    "summary": "Key TakeawaysBryn Talkington says Broadcom, Micron and Nvidia should do very well in 2027 because that’s where the market’s earnings growth is. Analysts expect Micron’s EPS to more than double in fiscal 2027, and Nvidia’s and Broadcom’s to rise about 70%.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T18:36:24+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "3a870a7a0605": {
+    "id": "3a870a7a0605",
+    "headline": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
+    "summary": "If you’re investing for the long-term future, “today” is almost always a good day to buy the S&P 500.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T18:05:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "9c80e84f3fef": {
+    "id": "9c80e84f3fef",
+    "headline": "How Much Risk is AI Market Concentration Posing?",
+    "summary": "In this excerpt from his new book, \"Investing Through the Storm,\" Martin Pelletier discusses market concentration and emerging valuation risk.",
+    "source": "Yahoo Finance",
+    "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T18:00:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "f4f2e95578d3": {
+    "id": "f4f2e95578d3",
+    "headline": "Everyone Is Chasing Flashy AI While Apple Collects a Toll on Two Billion Devices—I’m Still Buying",
+    "summary": "While investors pour money into AI rockets, one retirement-minded buyer keeps funneling cash into a stock with a 37 times earnings price tag and rising memory costs. The reason has less to do with chips than with who owns the door.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2027/01/01/everyone-is-chasing-flashy-ai-while-apple-collects-a-toll-on-two-billion-devices-im-still-buying/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T17:45:43+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "018bf0d0dbb8": {
+    "id": "018bf0d0dbb8",
+    "headline": "Trump’s Best Big Stock Buy of 2026 Nearly Tripled",
+    "summary": "One disclosed purchase in the president's accounts left dozens of others behind, yet the stock has since shed a third of its peak value. Does the AI server boom still have room to run, or has the easy money already been made?",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2027/01/01/trumps-best-big-stock-buy-of-2026-nearly-tripled/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T17:43:49+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "b1ca7fcb2a91": {
+    "id": "b1ca7fcb2a91",
+    "headline": "3 Quantum Computing Stocks That Could Help Make You a Fortune",
+    "summary": "Quantum computing could become a huge industry, and I think these three companies, each betting on a different kind of quantum machine, give investors three ways to win if it does.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/3-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T17:20:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "5dc75cbe222b": {
+    "id": "5dc75cbe222b",
+    "headline": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+    "summary": "Washington is tightening the screws on advanced chips going to China, and the ripple effects reach far beyond Nvidia and ASML. Supply security for rare earths and other critical minerals suddenly looks less like a niche topic and more like a front line issue. This article walks through three stocks…",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T17:08:58+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "cb58aee24b5e": {
+    "id": "cb58aee24b5e",
+    "headline": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+    "summary": "Key TakeawaysBroadcom has reportedly agreed to lend Oracle up to $15. 7 billion for OpenAI’s custom chips, and Gil Luria says only Nvidia and Broadcom can keep up in financing customers.",
+    "source": "Yahoo Finance",
+    "url": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr&.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T17:07:15+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "e2b5156a4094": {
+    "id": "e2b5156a4094",
+    "headline": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+    "summary": "Revenue more than doubled, yet the stock tumbled, and now a probe, a credit downgrade, and a customer's surprising praise collide. What should someone near retirement do with a pile of NVIDIA shares?",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T17:05:45+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "54a8f6e90b5f": {
+    "id": "54a8f6e90b5f",
+    "headline": "3 Reasons to Buy Viking Therapeutics Before 2027 -- and 1 Reason to Wait",
+    "summary": "Investors need to take a measured view of the company's prospects with VK2735, but that doesn't mean the stock isn't attractive.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/3-reasons-to-buy-viking-therapeutics-before-2027-and-1-reason-to-wait/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T16:50:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "02618574b252": {
+    "id": "02618574b252",
+    "headline": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.",
+    "summary": "The upside potential from Alphabet’s AI investments could far outpace market share declines from Google Search.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-communications-services-stock/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T16:35:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "18daa2f8c75f": {
+    "id": "18daa2f8c75f",
+    "headline": "Britain's Warren Buffett, Chris Hohn, Holds Just 12 Stocks in The Children's Investment Fund. Here Are the Most Interesting Ones.",
+    "summary": "The billionaire investor runs a concentrated portfolio that is ideal for long-term buy-and-hold investors to consider.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/britains-warren-buffett-chris-hohn-holds-just-12-stocks-in-the-childrens-investment-fund-here-are-the-most-interesting-ones/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T16:35:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "bce6aed0b7bc": {
+    "id": "bce6aed0b7bc",
+    "headline": "Wall Street Is Entering 2027 With a $1.5 Trillion Bubble (No, Not AI) Possibly Bursting Before Our Eyes",
+    "summary": "History has an uncanny ability to forecast the future on Wall Street.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2027/01/01/wall-street-entering-2027-with-15-trillion-bubble-not-ai-bursting-before-our-eyes/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T16:26:02+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "f0e1e78844d7": {
+    "id": "f0e1e78844d7",
+    "headline": "These 3 AI Stocks Could Be 2027's Biggest Winners If Nvidia's Woes Continue",
+    "summary": "",
+    "source": "The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1g4UURKSktjLXMyZmVaaEtncW5SMnJvZEdMYnlhbmUtdDQ0amxJS1Q0eG1MSGl1RG0tWG9KeFRxNHRKZWZjaEVzWjdyX1ZOTnJRcGdUVVFSWGRfOUgzeWprdEtNZ2NLaDhkMFoya1M1XzQyUnVSM1FxTzgzajJkYU01VGphZ25Pd05FVTlTb2hUVlRkMTlGYjJuT3lyMm1tVUVaWTdXcWRLVXZVT090LUJySXRyOGNMOFE?oc=5",
+    "image": null,
+    "published": "2027-01-01T15:00:02+00:00",
+    "provider": "google",
+    "first_seen": "2027-01-01T20:46:11.406929+00:00",
+    "sorted": false,
     "sort_attempts": 1
    }
   },
@@ -13673,6 +14004,51 @@
   "by_provider": {},
   "market": [
    {
+    "id": "f2c8bf165243",
+    "headline": "Cuba, Nicaragua depending on China for drone systems, US intelligence says - Reuters",
+    "summary": "Cuba, Nicaragua depending on China for drone systems, US intelligence says Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+    "published": "2027-01-01T17:24:20+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "697fa2f16a11",
+    "headline": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure - Reuters",
+    "summary": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXBDME03ZHpTeHM0SmJ1OEFHWlQ2UlF3VDBTUG5xb2J4dU5fMHNsdkhRZlhrTTRETTZ1TGdydjFCckNtMnJtV2FwRV9nZ3NsUVB4TzF3NERVNXItMldlOXU1dFJLMWJJU3U0NWZ3Z1dvLUstejZxQmV2SC1HdWhyNUlkcjF3LUJmTWRkUXBGejNBbzg5WWh0S2t5dDhnbG5rTmx1MExhWFZVWmdtNEUySEg4aUJPMWxiVzZxWW1yTTlvQjVN?oc=5",
+    "published": "2027-01-01T16:08:07+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "10cda970ea79",
+    "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+    "summary": "PODCAST: British tobacco ban, Canada tariffs and AI hacking Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+    "published": "2027-01-01T15:39:31+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "af8527d2efdc",
+    "headline": "Britain becomes first in Europe to enforce generational tobacco sales ban - Reuters",
+    "summary": "Britain becomes first in Europe to enforce generational tobacco sales ban Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+    "published": "2027-01-01T15:05:15+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "53049fc9e215",
+    "headline": "Lebanon says 24 security personnel were wounded in New Year's Eve protests - Reuters",
+    "summary": "Lebanon says 24 security personnel were wounded in New Year's Eve protests Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
+    "published": "2027-01-01T14:09:12+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "d39c3b972183",
     "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
     "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
@@ -13682,12 +14058,12 @@
     "provider": "finnhub"
    },
    {
-    "id": "a2d3520c010c",
-    "headline": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks - Reuters",
-    "summary": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks Reuters",
+    "id": "82a0c07d4e6d",
+    "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
+    "summary": "India cuts windfall tax on diesel exports to zero Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-    "published": "2027-01-01T12:22:53+00:00",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
+    "published": "2027-01-01T12:07:20+00:00",
     "provider": "finnhub"
    },
    {
@@ -13727,12 +14103,12 @@
     "provider": "finnhub"
    },
    {
-    "id": "02e4dab17f56",
-    "headline": "World welcomes 2027 with fireworks and hopes for peace - Reuters",
-    "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
+    "id": "656f3e96b105",
+    "headline": "China vows countermeasures over US law banning Chinese cars - Reuters",
+    "summary": "China vows countermeasures over US law banning Chinese cars Reuters",
     "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-    "published": "2027-01-01T07:58:53+00:00",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+    "published": "2027-01-01T08:40:18+00:00",
     "provider": "finnhub"
    },
    {
@@ -13742,6 +14118,24 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
     "published": "2027-01-01T07:41:43+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "98a7cb1d7fda",
+    "headline": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark - Reuters",
+    "summary": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
+    "published": "2027-01-01T03:05:02+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "23fc577d7566",
+    "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+    "summary": "Trump urges federal probes using Cold War-era law that outlawed Communist Party Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+    "published": "2027-01-01T02:16:00+00:00",
     "provider": "finnhub"
    },
    {
@@ -13763,6 +14157,15 @@
     "provider": "finnhub"
    },
    {
+    "id": "1fb7a98a36ba",
+    "headline": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN - Reuters",
+    "summary": "Lee Zeldin appointed acting US ambassador to the crisis-stricken UN Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa185OWduNG83VWFpNGRraURCMUdVVkFxRlJ6RDhlelZWbm83VDNBOUx3RlZ2RVlRMHlmRkwyX19uUTdGbk9jV19NMzg2SV9MeFoyeTlfWmxnWUZtV3A5RDlHNThQZ1dhc1hSM2k2LTY2Rjl4V3JicFFwRFUydURyQ0VubnRZQjdSLWRHN1AtX1VOQlAxWFZwTEg1cw?oc=5",
+    "published": "2026-12-31T23:29:14+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "aed78ebaf0b9",
     "headline": "Mary Bell, notorious British child killer, has died, BBC reports - Reuters",
     "summary": "Mary Bell, notorious British child killer, has died, BBC reports Reuters",
@@ -13778,78 +14181,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
     "published": "2026-12-31T22:05:40+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d5640d13801d",
-    "headline": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba - Reuters",
-    "summary": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
-    "published": "2026-12-31T21:43:44+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "87350b338230",
-    "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-    "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-    "published": "2026-12-31T21:18:13+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "495e23f6a56e",
-    "headline": "Oil top gainer among commodities in 2026, precious metals take a beating - Reuters",
-    "summary": "Oil top gainer among commodities in 2026, precious metals take a beating Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-    "published": "2026-12-31T20:21:17+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "9329ca5e6ae4",
-    "headline": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-    "summary": "Oil surges 7% as Trump weighs resuming Iran strikes Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-    "published": "2026-12-31T20:03:15+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "ceedd3bee39a",
-    "headline": "Dollar posts best year in a decade - Reuters",
-    "summary": "Dollar posts best year in a decade Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
-    "published": "2026-12-31T19:52:41+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "af7436972311",
-    "headline": "Palestinian US citizen detained by Israel begins hunger strike, family says - Reuters",
-    "summary": "Palestinian US citizen detained by Israel begins hunger strike, family says Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaE5wdTZ0eXhrUlBrdTY0azljRVphOXJDZ1NsVk5rM05QcEhoUkZTcXN1SEptZWdxWGViVG9HaHBYdmw3M2VNTWZhZmxxNUUzTmtheTR6NDJRVkVGNk9HcDN2TksyaExUN1lvRVloQnRXSkNBUS12dVNrY1U0VWtnUUFEbFl6M05DZi03LVhXd2hRdW5FV2VPT1EwOTItZzNQNEE2YS1kNTlvN1hBb19FejdIT0pJX1NfWUF5OUxHcmh4ZFpyNzRj?oc=5",
-    "published": "2026-12-31T19:45:52+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "e211b21a773f",
-    "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-    "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-    "published": "2026-12-31T19:29:07+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "162b79345a82",
-    "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-    "summary": "Traders expect three Fed rate hikes by June as inflation risks rise Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-    "published": "2026-12-31T19:20:48+00:00",
     "provider": "finnhub"
    }
   ]
@@ -14242,9 +14573,9 @@
  "usage": {
   "today": {
    "date": "2027-01-01",
-   "runs": 3,
+   "runs": 4,
    "ai_tokens": 0,
-   "filtered_headlines": 16,
+   "filtered_headlines": 27,
    "briefs_written": 0
   }
  },
