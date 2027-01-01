@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2027-01-01T01:51:01.943792+00:00",
+ "updated_at": "2027-01-01T03:49:56.456228+00:00",
  "daily_done": "2027-01-01",
  "market": {
   "is_open": false,
   "session": null,
-  "holiday": null,
-  "checked": "2027-01-01T01:51:01.940335+00:00"
+  "holiday": "New Year's Day",
+  "checked": "2027-01-01T03:49:56.450193+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -12545,8 +12545,14 @@
     "published": "2026-12-31T20:12:28+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "1dd633d10312": {
     "id": "1dd633d10312",
@@ -12653,8 +12659,14 @@
     "published": "2026-12-31T19:05:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "b5f95225b5c5": {
     "id": "b5f95225b5c5",
@@ -12666,8 +12678,14 @@
     "published": "2026-12-31T19:03:00+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "75a8d9f5b49d": {
     "id": "75a8d9f5b49d",
@@ -12698,8 +12716,14 @@
     "published": "2026-12-31T18:55:02+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "81154a712aa8": {
     "id": "81154a712aa8",
@@ -12711,8 +12735,14 @@
     "published": "2026-12-31T18:45:34+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "42b71f1dab8b": {
     "id": "42b71f1dab8b",
@@ -12762,8 +12792,14 @@
     "published": "2026-12-31T18:07:48+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "35c743b1e8a7": {
     "id": "35c743b1e8a7",
@@ -12775,8 +12811,14 @@
     "published": "2026-12-31T18:07:16+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "aa07f4b5b537": {
     "id": "aa07f4b5b537",
@@ -12826,8 +12868,14 @@
     "published": "2026-12-31T17:55:08+00:00",
     "provider": "yahoo",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "1cbafe852683": {
     "id": "1cbafe852683",
@@ -12858,8 +12906,14 @@
     "published": "2026-12-31T15:30:02+00:00",
     "provider": "google",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "30098ae5f863": {
     "id": "30098ae5f863",
@@ -12871,8 +12925,14 @@
     "published": "2026-12-31T11:50:00+00:00",
     "provider": "google",
     "first_seen": "2026-12-31T20:28:36.084713+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "cfe8463b3e78": {
     "id": "cfe8463b3e78",
@@ -12923,7 +12983,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "bf3efb323d2f": {
     "id": "bf3efb323d2f",
@@ -12936,7 +12996,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "b03f89260d76": {
     "id": "b03f89260d76",
@@ -12949,7 +13009,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "efccb0574fc4": {
     "id": "efccb0574fc4",
@@ -12981,7 +13041,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "7b767823b58b": {
     "id": "7b767823b58b",
@@ -12994,7 +13054,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "187e9c4918b5": {
     "id": "187e9c4918b5",
@@ -13026,7 +13086,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "dc34385e52c2": {
     "id": "dc34385e52c2",
@@ -13039,7 +13099,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "3a878b854f1b": {
     "id": "3a878b854f1b",
@@ -13052,7 +13112,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "96f860b6e1e3": {
     "id": "96f860b6e1e3",
@@ -13084,7 +13144,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "f286f91bb9bf": {
     "id": "f286f91bb9bf",
@@ -13097,7 +13157,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "eb986131cdd1": {
     "id": "eb986131cdd1",
@@ -13110,7 +13170,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "34fe39c0de1f": {
     "id": "34fe39c0de1f",
@@ -13123,7 +13183,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "a3e5aed42d17": {
     "id": "a3e5aed42d17",
@@ -13135,6 +13195,83 @@
     "published": "2026-12-31T14:18:17+00:00",
     "provider": "google",
     "first_seen": "2027-01-01T01:51:01.943792+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "b138480dee55": {
+    "id": "b138480dee55",
+    "headline": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
+    "summary": "Quick Read Michael Burry compared Broadcom, Marvell Technology and Google as potential beneficiaries of growing demand for custom AI chips, highlighting the competition to supply the infrastructure behind artificial intelligence. The discussion reflects a shift toward custom silicon as major...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T02:30:05+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T03:49:56.456228+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "772ae1dc43e4": {
+    "id": "772ae1dc43e4",
+    "headline": "Quanta Services' $63.7 Billion Backlog, Explained",
+    "summary": "This AI power play still has a bright future.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T01:57:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T03:49:56.456228+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
+   },
+   "9618b665dd9f": {
+    "id": "9618b665dd9f",
+    "headline": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+    "summary": "A look at how chip stocks fared after similarly awful quarters makes a good case for keeping a position in the fund small.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T01:57:01+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T03:49:56.456228+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "42bcaa8ed96d": {
+    "id": "42bcaa8ed96d",
+    "headline": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+    "summary": "Quick Read Michael Burry warned that Nvidia and the broader AI industry could face years of losses as massive infrastructure spending, complex financing arrangements and questions about future demand expose weaknesses in the AI boom. Burry argues that AI companies...",
+    "source": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T01:30:04+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T03:49:56.456228+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "782c8b70955c": {
+    "id": "782c8b70955c",
+    "headline": "Why Savara Stock Flatlined on Thursday",
+    "summary": "A regulatory decision on the biotech's leading drug candidate has been delayed.",
+    "source": "Yahoo Finance",
+    "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T00:24:21+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-01T03:49:56.456228+00:00",
     "sorted": true,
     "filtered": true,
     "relevant": false,
@@ -13161,7 +13298,16 @@
     "summary": "World welcomes 2027 with fireworks and hopes for peace Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-    "published": "2026-12-31T23:30:44+00:00",
+    "published": "2027-01-01T02:10:27+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "bce5f2d20f2b",
+    "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+    "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+    "published": "2027-01-01T00:46:57+00:00",
     "provider": "finnhub"
    },
    {
@@ -13192,15 +13338,6 @@
     "provider": "finnhub"
    },
    {
-    "id": "bce5f2d20f2b",
-    "headline": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
-    "summary": "US stocks stumble to end 2026, down for fourth straight day Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-    "published": "2026-12-31T21:32:04+00:00",
-    "provider": "finnhub"
-   },
-   {
     "id": "87350b338230",
     "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
     "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
@@ -13216,15 +13353,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
     "published": "2026-12-31T20:21:17+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "7cb16f4e54b6",
-    "headline": "New York increases Times Square New Year's Eve security amid overseas conflicts - Reuters",
-    "summary": "New York increases Times Square New Year's Eve security amid overseas conflicts Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-    "published": "2026-12-31T20:15:15+00:00",
     "provider": "finnhub"
    },
    {
@@ -13333,6 +13461,15 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmkzUmlYX1lPUXFNaVlNVEYyWVJxTGZIcElHSmNxeURfNEVvZkxQamtZYjdPZldWRU9wMU9KYVZrdjBBemxMVHRuM1hfUVpYWFlqRDJ4UFNkMXF0Q1FaaGEzODBhQllIRHZTOTNJUDVkNUpsZ0FGVlVEank1LXljN3J1UmxNeGFvRXdVaTZlMnhpQjdyRExPRklzWndzZU9yMnZyLWR5b1J1dXZBTi1HcnhEVHk?oc=5",
     "published": "2026-12-31T15:14:32+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "5e184396ee8b",
+    "headline": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea - Reuters",
+    "summary": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
+    "published": "2026-12-31T14:32:40+00:00",
     "provider": "finnhub"
    }
   ]
@@ -13725,9 +13862,9 @@
  "usage": {
   "today": {
    "date": "2027-01-01",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 6,
+   "filtered_headlines": 8,
    "briefs_written": 0
   }
  },
