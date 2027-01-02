@@ -2,13 +2,13 @@
  "version": 2,
  "ticker": "NVDA",
  "name": "NVIDIA",
- "updated_at": "2027-01-02T01:54:13.967554+00:00",
+ "updated_at": "2027-01-02T03:30:33.646703+00:00",
  "daily_done": "2027-01-02",
  "market": {
   "is_open": false,
   "session": null,
   "holiday": "New Year's Day",
-  "checked": "2027-01-02T01:54:13.964842+00:00"
+  "checked": "2027-01-02T03:30:33.642241+00:00"
  },
  "profile": {
   "name": "Nvidia Corp",
@@ -12616,8 +12616,14 @@
     "published": "2027-01-01T19:15:01+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "1e9595c3806b": {
     "id": "1e9595c3806b",
@@ -12667,8 +12673,14 @@
     "published": "2027-01-01T19:00:08+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "959dacf144f6": {
     "id": "959dacf144f6",
@@ -12699,8 +12711,14 @@
     "published": "2027-01-01T18:36:24+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "3a870a7a0605": {
     "id": "3a870a7a0605",
@@ -12750,8 +12768,14 @@
     "published": "2027-01-01T17:45:43+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "018bf0d0dbb8": {
     "id": "018bf0d0dbb8",
@@ -12801,8 +12825,14 @@
     "published": "2027-01-01T17:08:58+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "cb58aee24b5e": {
     "id": "cb58aee24b5e",
@@ -12814,8 +12844,14 @@
     "published": "2027-01-01T17:07:15+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "e2b5156a4094": {
     "id": "e2b5156a4094",
@@ -12827,8 +12863,14 @@
     "published": "2027-01-01T17:05:45+00:00",
     "provider": "yahoo",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "54a8f6e90b5f": {
     "id": "54a8f6e90b5f",
@@ -12916,8 +12958,14 @@
     "published": "2027-01-01T15:00:02+00:00",
     "provider": "google",
     "first_seen": "2027-01-01T20:46:11.406929+00:00",
-    "sorted": false,
-    "sort_attempts": 2
+    "sorted": true,
+    "sort_attempts": 3,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "unsorted"
    },
    "ba11358a09c3": {
     "id": "ba11358a09c3",
@@ -12968,7 +13016,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-02T01:54:13.967554+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "1c829d8e8e92": {
     "id": "1c829d8e8e92",
@@ -12981,7 +13029,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-02T01:54:13.967554+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "9c497b79af4e": {
     "id": "9c497b79af4e",
@@ -12994,7 +13042,7 @@
     "provider": "yahoo",
     "first_seen": "2027-01-02T01:54:13.967554+00:00",
     "sorted": false,
-    "sort_attempts": 1
+    "sort_attempts": 2
    },
    "71917af4cbd2": {
     "id": "71917af4cbd2",
@@ -13052,6 +13100,38 @@
     "importance": "low",
     "topic": "other",
     "story": "filtered"
+   },
+   "ba6d88608e96": {
+    "id": "ba6d88608e96",
+    "headline": "Cathie Wood dumped Nvidia stock for $1 billion tech bet in 2026",
+    "summary": "She walked away from Wall Street’s biggest winner.",
+    "source": "Yahoo Finance",
+    "url": "https://www.thestreet.com/investing/stocks/cathie-wood-dumped-nvidia-stock-1-billion-tech-bet-2026?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-02T02:17:00+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-02T03:30:33.646703+00:00",
+    "sorted": false,
+    "sort_attempts": 1
+   },
+   "f632f5676137": {
+    "id": "f632f5676137",
+    "headline": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+    "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+    "source": "Yahoo Finance",
+    "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+    "image": null,
+    "published": "2027-01-01T23:07:49+00:00",
+    "provider": "yahoo",
+    "first_seen": "2027-01-02T03:30:33.646703+00:00",
+    "sorted": true,
+    "filtered": true,
+    "relevant": false,
+    "ai_summary": "",
+    "impact": "neutral",
+    "importance": "low",
+    "topic": "other",
+    "story": "filtered"
    }
   },
   "story_titles": {},
@@ -13065,12 +13145,39 @@
   "by_provider": {},
   "market": [
    {
+    "id": "45986e7c535c",
+    "headline": "US-Israel attacks raise question over fate of Iran’s new supreme leader - Reuters",
+    "summary": "US-Israel attacks raise question over fate of Iran’s new supreme leader Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+    "published": "2027-01-02T01:40:04+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "21199855cc1b",
+    "headline": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
+    "summary": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+    "published": "2027-01-02T01:29:32+00:00",
+    "provider": "finnhub"
+   },
+   {
+    "id": "09bca8891cf3",
+    "headline": "Reuters | Breaking International News & Views - Reuters",
+    "summary": "Reuters | Breaking International News & Views Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
+    "published": "2027-01-02T01:23:02+00:00",
+    "provider": "finnhub"
+   },
+   {
     "id": "2eeca85edadd",
     "headline": "US, Israel launch new airstrikes against Iran after months-long lull in fighting - Reuters",
     "summary": "US, Israel launch new airstrikes against Iran after months-long lull in fighting Reuters",
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-    "published": "2027-01-01T23:51:43+00:00",
+    "published": "2027-01-02T00:30:18+00:00",
     "provider": "finnhub"
    },
    {
@@ -13215,33 +13322,6 @@
     "source": "Reuters",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcU5NREhrY2JOY1BObkhvNU10MmtvaU9zeGFNQkxOdkpLYzZCNXBGcUZRUWNURk1Fc1dyR1hNQ1E1NUVwR0RWdEdtSmxiSGhVdU82d0ZzOWdwaDVGYXJUdUhuaGU3eEJ2OUJmTGpybVAzemhUT1VXYjQycThCMmJYbktySklNZ1NvWEk2NXFIWmtOSUxfLTR5ZE4zUVhKSTVnWmxJejcwbWZManRJdHBkdmZoT3ZfQVJMTWhzTFh4N2tCZw?oc=5",
     "published": "2027-01-01T14:09:12+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "d39c3b972183",
-    "headline": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns - Reuters",
-    "summary": "Sales of Chinese cars in Norway rise in 2026, despite some security concerns Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnRUUXhiVk9ZYzNEV0wtQ1FVdFlDai12X1hMZXZydlVWZU9oUDFkRzgtNmM1eU85eHkwbmNHdEE4aGtXTFVvQ05XMjVUN1F1d1JUZ1UwR3BqZnhiaTFleGR2Zk1JZE1CaENHenFuZU5qLXhPalRTSTR3eU1XU29XUk1rT2EzZWxsN180?oc=5",
-    "published": "2027-01-01T13:54:27+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "82a0c07d4e6d",
-    "headline": "India cuts windfall tax on diesel exports to zero - Reuters",
-    "summary": "India cuts windfall tax on diesel exports to zero Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPblMwYXI3d1FkRHV0NmhGMnZnMldoVGdxZTYtOHZ6bmF3MkNQM2V2Y2V0ak1FdHNhTTR0akxrdTdQb01mbXllT3BvWmkycXdrUEZXRmZEbWMwOEx1d2YwUnh4N2dQb2VUZ0JkSDV0Umd1YjduRHpnRGlJeW9DRVNqMDRpaXpSY0l3bnA0Y2JfX1Q3b3ExR3c?oc=5",
-    "published": "2027-01-01T12:07:20+00:00",
-    "provider": "finnhub"
-   },
-   {
-    "id": "4c677821bb2f",
-    "headline": "Pope Leo urges Mozambique to protect Christians after deadly attacks - Reuters",
-    "summary": "Pope Leo urges Mozambique to protect Christians after deadly attacks Reuters",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0FyUjVvbjdjV1NsMUNYNkFfQ2Y0V0VBM1BqNjJNeGhGYVVsb29BQzFsamV2NlI2NllBU0xHY2psMjNhMlpTTDBOSGFSdE03S1NPSWwxX3dqZlp5ZDNkVzRwWUhyTTI1M2M0aHNPREc5OUkwX1BtYTZCYjE5Umw4MEVlaUEzazRpRExqTDJYYWlTMFJucnV0WWUxQllrTEVzV0ZjSmJQUjVBRnpFUU5WWjJmMzc?oc=5",
-    "published": "2027-01-01T12:01:44+00:00",
     "provider": "finnhub"
    }
   ]
@@ -13634,9 +13714,9 @@
  "usage": {
   "today": {
    "date": "2027-01-02",
-   "runs": 1,
+   "runs": 2,
    "ai_tokens": 0,
-   "filtered_headlines": 5,
+   "filtered_headlines": 6,
    "briefs_written": 0
   }
  },
